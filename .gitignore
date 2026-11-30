@@ -1,0 +1,22 @@
+# Binarios compilados y artefactos de build
+*.o
+*.so
+*.bin
+*.npz
+__pycache__/
+*.pyc
+build/
+# Ejecutables compilados de la comparativa (sin extension)
+bench_cublas
+bratu-c-gcc
+bratu-c-icx
+bratu-cpp-gxx
+bratu-cpp-icpx
+bratu-f-gfortran
+bratu-f-ifx
+nbody-c-gcc
+nbody-c-icx
+nbody-cpp-gxx
+nbody-cpp-icpx
+nbody-f-gfortran
+nbody-f-ifx
