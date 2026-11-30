@@ -1,0 +1,933 @@
+{
+  "meta": {
+    "schema_version": 2,
+    "machine": "hal",
+    "hostname": "hal-9000",
+    "env_label": "A",
+    "env_name": "intel-python",
+    "jit": "off",
+    "threads_mode": "ootb",
+    "threads_physical": 6,
+    "round": "1..7",
+    "position": null,
+    "timestamp_utc": "2026-11-29T22:35:16.120193+00:00",
+    "seed": 12345,
+    "smoke": false,
+    "reps": 7,
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz",
+    "nproc": 12,
+    "ram_gb": 20.2,
+    "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "python": "3.11.11",
+    "sys_version": "3.11.11 | Intel Corporation | (main, Mar 31 2025, 23:48:46) [GCC 14.2.0]",
+    "sys_executable": "/home/rixuko/.conda/envs/intel-python/bin/python",
+    "sysconfig": {
+      "CC": "gcc -pthread -B /home/rixuko/.conda/envs/intel-python/compiler_compat",
+      "CFLAGS": "-DNDEBUG -fwrapv -O2 -Wall   -fPIC   -O2 -isystem /home/rixuko/.conda/envs/intel-python/include -Wformat -Wformat-security -fstack-protector-all -D_FORTIFY_SOURCE=2 -fpic -fPIC -O2  -fPIC  -O2   -isystem /home/rixuko/.conda/envs/intel-python/include -Wformat -Wformat-security -fstack-protector-all -D_FORTIFY_SOURCE=2 -fpic -fPIC -O2  ",
+      "Py_GIL_DISABLED": null,
+      "gil_enabled": true
+    },
+    "numpy": "2.3.2",
+    "scipy": "1.16.3",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "numpy_show_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../lib\n    name: mkl-dynamic-ilp64-iomp\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../lib\n    name: mkl-dynamic-ilp64-iomp\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\nCompilers:\n  c:\n    args: -std=c99, -DNDEBUG, -I/home/rixuko/.conda/envs/intel-python/include, -Wl,-rpath,$ORIGIN/../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: /home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/_build_env/bin/x86_64-conda-linux-gnu-cc\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../.., -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed,\n      -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined,\n      -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib,\n      -L/home/rixuko/.conda/envs/intel-python/lib, -Wl,-z,noexecstack,-z,relro,-z,now,\n      -std=c99, -DNDEBUG, -I/home/rixuko/.conda/envs/intel-python/include, -Wl,-rpath,$ORIGIN/../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 15.2.0\n  c++:\n    args: -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell,\n      -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections,\n      -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: x86_64-conda-linux-gnu-c++\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../.., -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed,\n      -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined,\n      -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib,\n      -L/home/rixuko/.conda/envs/intel-python/lib, -Wl,-z,noexecstack,-z,relro,-z,now,\n      -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell,\n      -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections,\n      -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 15.2.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.2.2\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\nPython Information:\n  path: /home/rixuko/.conda/envs/intel-python/bin/python\n  version: '3.11'\nSIMD Extensions:\n  baseline:\n  - SSE\n  - SSE2\n  - SSE3\n  - SSSE3\n  - SSE41\n  - POPCNT\n  - SSE42\n  found:\n  - AVX\n  - F16C\n  - FMA3\n  - AVX2\n  - AVX512F\n  - AVX512CD\n  - AVX512_SKX\n  - AVX512_CLX\n  - AVX512_CNL\n  - AVX512_ICL",
+    "scipy_show_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib\n    name: mkl-sdl\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib\n    name: mkl-sdl\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\n  pybind11:\n    detection method: pkgconfig\n    include directory: /home/rixuko/.conda/envs/intel-python/include\n    name: pybind11\n    version: 3.0.1\nCompilers:\n  c:\n    args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: /home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/bin/x86_64-conda-linux-gnu-cc\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags,\n      -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib, -L/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-z,noexecstack,-z,relro,-z,now, -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 13.4.0\n  c++:\n    args: -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell,\n      -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections,\n      -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: /home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/bin/x86_64-conda-linux-gnu-c++\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags,\n      -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib, -L/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-z,noexecstack,-z,relro,-z,now, -fvisibility-inlines-hidden, -fmessage-length=0,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 13.4.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.2.2\n  fortran:\n    args: -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -I/home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix\n    commands: /home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/bin/x86_64-conda-linux-gnu-gfortran\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags,\n      -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib, -L/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-z,noexecstack,-z,relro,-z,now, -march=nocona, -mtune=haswell, -ftree-vectorize,\n      -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe,\n      -isystem, /home/rixuko/.conda/envs/intel-python/include, -I/home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix\n    name: gcc\n    version: 13.4.0\n  pythran: {}\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\n  cross-compiled: false\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\nPython Information:\n  path: /home/rixuko/.conda/envs/intel-python/bin/python\n  version: '3.11'",
+    "numba_info": {
+      "available": true,
+      "threading_layer_config": "default",
+      "threading_layer_active": "tbb",
+      "num_threads": 12,
+      "disable_intel_svml": false,
+      "libsvml_in_env": true,
+      "libsvml_paths": [
+        "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so"
+      ]
+    },
+    "env_vars": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMBA_NUM_THREADS": null,
+      "NUMBA_THREADING_LAYER": null,
+      "MKL_DYNAMIC": null,
+      "OMP_PROC_BIND": null,
+      "PYTHON_JIT": "0",
+      "NUMBA_CACHE": "0"
+    },
+    "python_jit": {
+      "available": "n/a",
+      "enabled": "n/a"
+    },
+    "hardware": {
+      "uname": "Linux hal-9000 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux",
+      "lscpu": {
+        "Architecture": "x86_64",
+        "CPU(s)": "12",
+        "Model name": "11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz",
+        "Thread(s) per core": "2",
+        "Core(s) per socket": "6",
+        "Socket(s)": "1",
+        "CPU max MHz": "4400.0000",
+        "CPU min MHz": "800.0000",
+        "simd_flags": [
+          "sse4_2",
+          "avx",
+          "avx2",
+          "fma",
+          "avx512f",
+          "avx512dq",
+          "avx512vl"
+        ],
+        "L1d cache": "288 KiB (6 instances)",
+        "L1i cache": "192 KiB (6 instances)",
+        "L2 cache": "7.5 MiB (6 instances)",
+        "L3 cache": "12 MiB (1 instance)"
+      },
+      "governors": [
+        "performance"
+      ],
+      "turbo_boost": "on",
+      "loadavg": [
+        0.994,
+        1.059,
+        1.054
+      ]
+    },
+    "libs_cargadas": [
+      "/home/rixuko/.conda/envs/intel-python/lib/libiomp5.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_avx512.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_core.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_intel_ilp64.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_intel_lp64.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_intel_thread.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_rt.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_tbb_thread.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_vml_avx512.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/libtbb.so.12.17",
+      "/home/rixuko/.conda/envs/intel-python/lib/libtbbmalloc.so.2.17",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl/_mklinit.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl/_py_mkl_service.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_fft/_pydfti.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_umath/_patch.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_umath/_ufuncs.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_umath/libmkl_umath_loops.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/numba/np/ufunc/tbbpool.cpython-311-x86_64-linux-gnu.so"
+    ],
+    "variant": "ootb",
+    "rotation_plan": {
+      "g1_g3": {
+        "1": [
+          "D",
+          "A",
+          "B",
+          "C"
+        ],
+        "2": [
+          "B",
+          "D",
+          "C",
+          "A"
+        ],
+        "3": [
+          "C",
+          "A",
+          "D",
+          "B"
+        ],
+        "4": [
+          "A",
+          "C",
+          "B",
+          "D"
+        ],
+        "5": [
+          "D",
+          "C",
+          "B",
+          "A"
+        ],
+        "6": [
+          "B",
+          "D",
+          "A",
+          "C"
+        ],
+        "7": [
+          "B",
+          "A",
+          "C",
+          "D"
+        ]
+      },
+      "g2": {
+        "1": [
+          "A",
+          "B",
+          "C"
+        ],
+        "2": [
+          "B",
+          "C",
+          "A"
+        ],
+        "3": [
+          "C",
+          "A",
+          "B"
+        ],
+        "4": [
+          "A",
+          "C",
+          "B"
+        ],
+        "5": [
+          "C",
+          "B",
+          "A"
+        ],
+        "6": [
+          "B",
+          "A",
+          "C"
+        ],
+        "7": [
+          "C",
+          "A",
+          "B"
+        ]
+      }
+    }
+  },
+  "results": {
+    "np_matmul": {
+      "group": 3,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        1.471407,
+        1.491045,
+        1.494307,
+        1.495128,
+        1.489196,
+        1.479335,
+        1.478081
+      ],
+      "median": 1.489196,
+      "mean": 1.4855,
+      "stdev": 0.009186,
+      "min": 1.471407,
+      "max": 1.495128,
+      "q1": 1.478708,
+      "q3": 1.492676,
+      "iqr": 0.013968,
+      "cv": 0.006184,
+      "unit": "s",
+      "size": "6000x6000 float64",
+      "checksum": 54014313191.82995,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995
+      ],
+      "temp_c_before": [
+        67.0,
+        76.0,
+        71.0,
+        70.0,
+        70.0,
+        74.0,
+        75.0
+      ],
+      "temp_c_after": [
+        82.0,
+        83.0,
+        82.0,
+        84.0,
+        83.0,
+        83.0,
+        83.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1102.5,
+          "max": 4284.2
+        },
+        {
+          "mean": 1237.8,
+          "max": 4369.6
+        },
+        {
+          "mean": 1146.1,
+          "max": 4362.7
+        },
+        {
+          "mean": 1098.7,
+          "max": 4378.7
+        },
+        {
+          "mean": 1308.6,
+          "max": 4358.9
+        },
+        {
+          "mean": 1120.3,
+          "max": 4351.5
+        },
+        {
+          "mean": 1230.3,
+          "max": 4355.5
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 2626.6,
+          "max": 4000.0
+        },
+        {
+          "mean": 3393.3,
+          "max": 4000.0
+        },
+        {
+          "mean": 2666.5,
+          "max": 4000.0
+        },
+        {
+          "mean": 3095.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 3151.6,
+          "max": 4000.0
+        },
+        {
+          "mean": 2666.9,
+          "max": 4003.2
+        },
+        {
+          "mean": 2653.4,
+          "max": 4000.0
+        }
+      ],
+      "jit_compile_s": null,
+      "jit_compile_s_reps": null,
+      "warmup_s": 1.479012,
+      "extra": {
+        "n": 6000,
+        "flops": 432000000000
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.471407,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 67.0,
+          "temp_c_after": 82.0,
+          "freq_mhz_before": {
+            "mean": 1102.5,
+            "max": 4284.2
+          },
+          "freq_mhz_after": {
+            "mean": 2626.6,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.46598,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:18:49.594468+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 53.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 4,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.491045,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 76.0,
+          "temp_c_after": 83.0,
+          "freq_mhz_before": {
+            "mean": 1237.8,
+            "max": 4369.6
+          },
+          "freq_mhz_after": {
+            "mean": 3393.3,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.486927,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:21:05.541093+00:00",
+          "cooldown": {
+            "waited_s": 25.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.494307,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 71.0,
+          "temp_c_after": 82.0,
+          "freq_mhz_before": {
+            "mean": 1146.1,
+            "max": 4362.7
+          },
+          "freq_mhz_after": {
+            "mean": 2666.5,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.48937,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:22:36.315459+00:00",
+          "cooldown": {
+            "waited_s": 20.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.495128,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 70.0,
+          "temp_c_after": 84.0,
+          "freq_mhz_before": {
+            "mean": 1098.7,
+            "max": 4378.7
+          },
+          "freq_mhz_after": {
+            "mean": 3095.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.485366,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:24:37.102989+00:00",
+          "cooldown": {
+            "waited_s": 35.01,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 4,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.489196,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 70.0,
+          "temp_c_after": 83.0,
+          "freq_mhz_before": {
+            "mean": 1308.6,
+            "max": 4358.9
+          },
+          "freq_mhz_after": {
+            "mean": 3151.6,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.47451,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:28:33.265286+00:00",
+          "cooldown": {
+            "waited_s": 20.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.479335,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 74.0,
+          "temp_c_after": 83.0,
+          "freq_mhz_before": {
+            "mean": 1120.3,
+            "max": 4351.5
+          },
+          "freq_mhz_after": {
+            "mean": 2666.9,
+            "max": 4003.2
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.478898,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:30:54.051322+00:00",
+          "cooldown": {
+            "waited_s": 20.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.478081,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 75.0,
+          "temp_c_after": 83.0,
+          "freq_mhz_before": {
+            "mean": 1230.3,
+            "max": 4355.5
+          },
+          "freq_mhz_after": {
+            "mean": 2653.4,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 1.479012,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:33:24.856320+00:00",
+          "cooldown": {
+            "waited_s": 20.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        }
+      ]
+    },
+    "nb_raycast": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.825407,
+        0.826661,
+        0.830949,
+        0.827736,
+        0.826889,
+        0.826748,
+        0.824948
+      ],
+      "median": 0.826748,
+      "mean": 0.827048,
+      "stdev": 0.00196,
+      "min": 0.824948,
+      "max": 0.830949,
+      "q1": 0.826034,
+      "q3": 0.827313,
+      "iqr": 0.001279,
+      "cv": 0.00237,
+      "unit": "s",
+      "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+      "checksum": 956166055.6714256,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256
+      ],
+      "temp_c_before": [
+        75.0,
+        75.0,
+        76.0,
+        75.0,
+        76.0,
+        75.0,
+        75.0
+      ],
+      "temp_c_after": [
+        84.0,
+        84.0,
+        84.0,
+        86.0,
+        84.0,
+        83.0,
+        84.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1187.9,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1227.2,
+          "max": 4400.0
+        },
+        {
+          "mean": 1611.1,
+          "max": 4384.6
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1228.6,
+          "max": 4400.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 3945.6,
+          "max": 4346.7
+        },
+        {
+          "mean": 3692.3,
+          "max": 4400.0
+        },
+        {
+          "mean": 4033.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 4033.3,
+          "max": 4400.0
+        },
+        {
+          "mean": 3652.7,
+          "max": 4345.5
+        },
+        {
+          "mean": 2942.6,
+          "max": 4368.1
+        },
+        {
+          "mean": 3748.7,
+          "max": 4360.8
+        }
+      ],
+      "jit_compile_s": 0.487097,
+      "jit_compile_s_reps": [
+        0.489258,
+        0.486847,
+        0.488004,
+        0.488201,
+        0.486633,
+        0.487039,
+        0.487097
+      ],
+      "warmup_s": 0.824769,
+      "extra": {
+        "rays": 25200000,
+        "nseg": 64,
+        "max_ref_err": 1.4210854715202004e-14
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.825407,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 75.0,
+          "temp_c_after": 84.0,
+          "freq_mhz_before": {
+            "mean": 1187.9,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3945.6,
+            "max": 4346.7
+          },
+          "jit_compile_s": 0.489258,
+          "warmup_s": 0.843569,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:19:28.489282+00:00",
+          "cooldown": {
+            "waited_s": 10.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.826661,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 75.0,
+          "temp_c_after": 84.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3692.3,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.486847,
+          "warmup_s": 0.84462,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:22:01.422781+00:00",
+          "cooldown": {
+            "waited_s": 10.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.830949,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 76.0,
+          "temp_c_after": 84.0,
+          "freq_mhz_before": {
+            "mean": 1227.2,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 4033.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.488004,
+          "warmup_s": 0.831035,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:24:03.536863+00:00",
+          "cooldown": {
+            "waited_s": 20.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.827736,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 75.0,
+          "temp_c_after": 86.0,
+          "freq_mhz_before": {
+            "mean": 1611.1,
+            "max": 4384.6
+          },
+          "freq_mhz_after": {
+            "mean": 4033.3,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.488201,
+          "warmup_s": 0.824769,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:26:31.088718+00:00",
+          "cooldown": {
+            "waited_s": 20.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.826889,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 76.0,
+          "temp_c_after": 84.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3652.7,
+            "max": 4345.5
+          },
+          "jit_compile_s": 0.486633,
+          "warmup_s": 0.823104,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:29:39.146239+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.826748,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 75.0,
+          "temp_c_after": 83.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2942.6,
+            "max": 4368.1
+          },
+          "jit_compile_s": 0.487039,
+          "warmup_s": 0.822359,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:32:11.665374+00:00",
+          "cooldown": {
+            "waited_s": 10.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.824948,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 75.0,
+          "temp_c_after": 84.0,
+          "freq_mhz_before": {
+            "mean": 1228.6,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3748.7,
+            "max": 4360.8
+          },
+          "jit_compile_s": 0.487097,
+          "warmup_s": 0.821318,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:35:07.058005+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 54.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        }
+      ]
+    }
+  }
+}
