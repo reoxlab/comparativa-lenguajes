@@ -1,0 +1,61 @@
+{
+  "machine": "magi",
+  "bench": "svd",
+  "variant": "jax",
+  "dtype": "float32",
+  "size": {
+    "A": [
+      1000,
+      800
+    ]
+  },
+  "reps": 2,
+  "smoke": true,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": [
+      0.0011383449891582131,
+      0.0013565309927798808
+    ],
+    "t_compute": [
+      0.09334858902730048,
+      0.09315920696826652
+    ],
+    "t_d2h": [
+      0.005187333968933672,
+      0.005109307006932795
+    ],
+    "t_e2e": [
+      0.09967426798539236,
+      0.09962504496797919
+    ]
+  },
+  "medians_s": {
+    "t_h2d": 0.001247437990969047,
+    "t_compute": 0.0932538979977835,
+    "t_d2h": 0.005148320487933233,
+    "t_e2e": 0.09964965647668578
+  },
+  "warmup_s": 0.2881926249829121,
+  "checksums": {
+    "svals_l2": 516.1866006904974,
+    "svals_sum": 6907.695106208324
+  },
+  "versions": {
+    "jax": "0.12.1",
+    "devices": [
+      "cuda:0"
+    ],
+    "x64_enabled": false,
+    "matmul_precision": "float32"
+  },
+  "extra": {},
+  "telemetry": {
+    "pre": "NVIDIA GeForce GTX 1070, 36, 1657 MHz, 4006 MHz, 209 MiB",
+    "post": "NVIDIA GeForce GTX 1070, 44, 1860 MHz, 3802 MHz, 371 MiB"
+  },
+  "governor": "performance",
+  "tf32": "off",
+  "xla_preallocate": "false",
+  "timestamp_utc": "2026-11-30T01:49:01Z"
+}
