@@ -1,0 +1,1 @@
+{"language": "Python", "lambda": 1.0, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [0.000705478], "iterations": 3, "residual": 1.7466028623402963e-12, "converged": true, "umax": 0.14053600577328004, "checksum": 18.744222956505094, "max_abs_err": 3.5221761174319965e-07, "umax_exact": 0.14053921440047173}
