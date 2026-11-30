@@ -1,0 +1,2042 @@
+{
+  "meta": {
+    "schema_version": 2,
+    "machine": "hal",
+    "hostname": "hal-9000",
+    "env_label": "COBRA",
+    "env_name": "cobra",
+    "jit": "off",
+    "threads_mode": "physical",
+    "threads_physical": 6,
+    "round": "1..7",
+    "position": null,
+    "timestamp_utc": "2026-11-29T23:28:23.473354+00:00",
+    "seed": 12345,
+    "smoke": false,
+    "reps": 7,
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz",
+    "nproc": 12,
+    "ram_gb": 20.2,
+    "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "python": "3.14.7",
+    "sys_version": "3.14.7 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 10:21:40) [GCC 14.3.0]",
+    "sys_executable": "/opt/conda/envs/cobra/bin/python",
+    "sysconfig": {
+      "CC": "gcc -pthread -B /opt/conda/envs/cobra/compiler_compat",
+      "CFLAGS": "-fno-strict-overflow -Wsign-compare -DNDEBUG -O2 -Wall    -fPIC   -O2   -isystem /opt/conda/envs/cobra/include          -fPIC   -O2   -isystem /opt/conda/envs/cobra/include      ",
+      "Py_GIL_DISABLED": 0,
+      "gil_enabled": true
+    },
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "numba": "0.66.0",
+    "llvmlite": "0.48.0",
+    "numpy_show_config": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.3.0\",\n      \"commands\": \"/home/task_178034496285501/croot/numpy_and_numpy_base_1780345783641/_build_env/bin/x86_64-conda-linux-gnu-cc\",\n      \"args\": \"-march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178034496285501/croot/numpy_and_numpy_base_1780345783641/work=/usr/local/src/conda/numpy-base-2.4.6, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178034496285501/croot/numpy_and_numpy_base_1780345783641/work=/usr/local/src/conda/numpy-base-2.4.6, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.2.4\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.3.0\",\n      \"commands\": \"/home/task_178034496285501/croot/numpy_and_numpy_base_1780345783641/_build_env/bin/x86_64-conda-linux-gnu-c++\",\n      \"args\": \"-fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178034496285501/croot/numpy_and_numpy_base_1780345783641/work=/usr/local/src/conda/numpy-base-2.4.6, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178034496285501/croot/numpy_and_numpy_base_1780345783641/work=/usr/local/src/conda/numpy-base-2.4.6, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"openblas\",\n      \"found\": true,\n      \"version\": \"0.3.31\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/conda/envs/cobra/include\",\n      \"lib directory\": \"/opt/conda/envs/cobra/lib\",\n      \"openblas configuration\": \"USE_64BITINT=0 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK=0 NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP=0 PRESCOTT MAX_THREADS=128\",\n      \"pc file directory\": \"/opt/conda/envs/cobra/lib/pkgconfig\"\n    },\n    \"lapack\": {\n      \"name\": \"openblas\",\n      \"found\": true,\n      \"version\": \"0.3.31\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/conda/envs/cobra/include\",\n      \"lib directory\": \"/opt/conda/envs/cobra/lib\",\n      \"openblas configuration\": \"USE_64BITINT=0 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK=0 NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP=0 PRESCOTT MAX_THREADS=128\",\n      \"pc file directory\": \"/opt/conda/envs/cobra/lib/pkgconfig\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"/opt/conda/envs/cobra/bin/python\",\n    \"version\": \"3.14\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"X86_V2\"\n    ],\n    \"found\": [\n      \"X86_V3\",\n      \"X86_V4\",\n      \"AVX512_ICL\"\n    ],\n    \"not found\": [\n      \"AVX512_SPR\"\n    ]\n  }\n}",
+    "scipy_show_config": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.3.0\",\n      \"commands\": \"/home/task_178236950808241/croot/scipy_1782369548795/_build_env/bin/x86_64-conda-linux-gnu-cc\",\n      \"args\": \"-march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.2.5\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.3.0\",\n      \"commands\": \"/home/task_178236950808241/croot/scipy_1782369548795/_build_env/bin/x86_64-conda-linux-gnu-c++\",\n      \"args\": \"-fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /opt/conda/envs/cobra/include\"\n    },\n    \"fortran\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.3.0\",\n      \"commands\": \"/home/task_178236950808241/croot/scipy_1782369548795/_build_env/bin/x86_64-conda-linux-gnu-gfortran\",\n      \"args\": \"-march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -I/home/task_178236950808241/croot/scipy_1782369548795/_build_env/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,-rpath,/opt/conda/envs/cobra/lib, -Wl,-rpath-link,/opt/conda/envs/cobra/lib, -L/opt/conda/envs/cobra/lib, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /opt/conda/envs/cobra/include, -I/home/task_178236950808241/croot/scipy_1782369548795/_build_env/include, -fdebug-prefix-map=/home/task_178236950808241/croot/scipy_1782369548795/work=/usr/local/src/conda/scipy-1.18.0, -fdebug-prefix-map=/opt/conda/envs/cobra=/usr/local/src/conda-prefix\"\n    },\n    \"pythran\": {\n      \"version\": \"0.18.1\",\n      \"include directory\": \"../../_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place/lib/python3.14/site-packages/pythran\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    },\n    \"cross-compiled\": false\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"openblas\",\n      \"found\": true,\n      \"version\": \"0.3.31\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/conda/envs/cobra/include\",\n      \"lib directory\": \"/opt/conda/envs/cobra/lib\",\n      \"openblas configuration\": \"USE_64BITINT=0 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK=0 NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP=0 PRESCOTT MAX_THREADS=128\",\n      \"pc file directory\": \"/opt/conda/envs/cobra/lib/pkgconfig\",\n      \"has ilp64\": false,\n      \"cython blas ilp64\": false\n    },\n    \"lapack\": {\n      \"name\": \"openblas\",\n      \"found\": true,\n      \"version\": \"0.3.31\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/conda/envs/cobra/include\",\n      \"lib directory\": \"/opt/conda/envs/cobra/lib\",\n      \"openblas configuration\": \"USE_64BITINT=0 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK=0 NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP=0 PRESCOTT MAX_THREADS=128\",\n      \"pc file directory\": \"/opt/conda/envs/cobra/lib/pkgconfig\",\n      \"has ilp64\": false\n    },\n    \"pybind11\": {\n      \"name\": \"pybind11\",\n      \"version\": \"3.0.4\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/conda/envs/cobra/include\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"/opt/conda/envs/cobra/bin/python\",\n    \"version\": \"3.14\"\n  }\n}",
+    "numba_info": {
+      "available": true,
+      "threading_layer_config": "default",
+      "threading_layer_active": "tbb",
+      "num_threads": 6,
+      "disable_intel_svml": false,
+      "libsvml_in_env": false,
+      "libsvml_paths": []
+    },
+    "env_vars": {
+      "OMP_NUM_THREADS": "6",
+      "MKL_NUM_THREADS": "6",
+      "OPENBLAS_NUM_THREADS": "6",
+      "NUMBA_NUM_THREADS": "6",
+      "NUMBA_THREADING_LAYER": null,
+      "MKL_DYNAMIC": null,
+      "OMP_PROC_BIND": null,
+      "PYTHON_JIT": "0",
+      "NUMBA_CACHE": "0"
+    },
+    "python_jit": {
+      "available": true,
+      "enabled": false
+    },
+    "hardware": {
+      "uname": "Linux hal-9000 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux",
+      "lscpu": {
+        "Architecture": "x86_64",
+        "CPU(s)": "12",
+        "Model name": "11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz",
+        "Thread(s) per core": "2",
+        "Core(s) per socket": "6",
+        "Socket(s)": "1",
+        "CPU max MHz": "4400.0000",
+        "CPU min MHz": "800.0000",
+        "simd_flags": [
+          "sse4_2",
+          "avx",
+          "avx2",
+          "fma",
+          "avx512f",
+          "avx512dq",
+          "avx512vl"
+        ],
+        "L1d cache": "288 KiB (6 instances)",
+        "L1i cache": "192 KiB (6 instances)",
+        "L2 cache": "7.5 MiB (6 instances)",
+        "L3 cache": "12 MiB (1 instance)"
+      },
+      "governors": [
+        "performance"
+      ],
+      "turbo_boost": "on",
+      "loadavg": [
+        0.094,
+        0.038,
+        0.063
+      ]
+    },
+    "libs_cargadas": [
+      "/opt/conda/envs/cobra/lib/libopenblasp-r0.3.31.so",
+      "/opt/conda/envs/cobra/lib/libtbb.so.12.18",
+      "/opt/conda/envs/cobra/lib/libtbbmalloc.so.2.18",
+      "/opt/conda/envs/cobra/lib/python3.14/site-packages/numba/np/ufunc/tbbpool.cpython-314-x86_64-linux-gnu.so"
+    ],
+    "variant": "base",
+    "rotation_plan": {
+      "g1_g3": {
+        "1": [
+          "COBRA"
+        ],
+        "2": [
+          "COBRA"
+        ],
+        "3": [
+          "COBRA"
+        ],
+        "4": [
+          "COBRA"
+        ],
+        "5": [
+          "COBRA"
+        ],
+        "6": [
+          "COBRA"
+        ],
+        "7": [
+          "COBRA"
+        ]
+      },
+      "g2": {
+        "1": [
+          "COBRA"
+        ],
+        "2": [
+          "COBRA"
+        ],
+        "3": [
+          "COBRA"
+        ],
+        "4": [
+          "COBRA"
+        ],
+        "5": [
+          "COBRA"
+        ],
+        "6": [
+          "COBRA"
+        ],
+        "7": [
+          "COBRA"
+        ]
+      }
+    },
+    "svml_audit": {
+      "svml_symbols_found": false,
+      "svml_symbol_count": 0,
+      "svml_unique_symbols": [],
+      "svml_llvm_count": 0,
+      "svml_audit_error": null,
+      "libsvml_in_env": false,
+      "libsvml_paths": []
+    }
+  },
+  "results": {
+    "nb_raycast": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.720716,
+        0.718628,
+        0.718689,
+        0.719293,
+        0.723086,
+        0.720248,
+        0.719054
+      ],
+      "median": 0.719293,
+      "mean": 0.719959,
+      "stdev": 0.001585,
+      "min": 0.718628,
+      "max": 0.723086,
+      "q1": 0.718871,
+      "q3": 0.720482,
+      "iqr": 0.001611,
+      "cv": 0.002202,
+      "unit": "s",
+      "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+      "checksum": 956166055.6714256,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256
+      ],
+      "temp_c_before": [
+        61.0,
+        59.0,
+        68.0,
+        69.0,
+        72.0,
+        65.0,
+        72.0
+      ],
+      "temp_c_after": [
+        70.0,
+        70.0,
+        76.0,
+        77.0,
+        75.0,
+        74.0,
+        83.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1100.1,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4399.9
+        },
+        {
+          "mean": 1224.4,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1284.6,
+          "max": 4400.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1411.0,
+          "max": 4337.9
+        },
+        {
+          "mean": 2715.8,
+          "max": 4346.0
+        },
+        {
+          "mean": 2936.2,
+          "max": 4400.0
+        },
+        {
+          "mean": 3073.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 2747.8,
+          "max": 4400.0
+        },
+        {
+          "mean": 2477.0,
+          "max": 4380.3
+        },
+        {
+          "mean": 2719.0,
+          "max": 4344.3
+        }
+      ],
+      "jit_compile_s": 0.418744,
+      "jit_compile_s_reps": [
+        0.555865,
+        0.420535,
+        0.420197,
+        0.418744,
+        0.417972,
+        0.418605,
+        0.418093
+      ],
+      "warmup_s": 0.738791,
+      "extra": {
+        "rays": 25200000,
+        "nseg": 64,
+        "max_ref_err": 1.4210854715202004e-14
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.720716,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 61.0,
+          "temp_c_after": 70.0,
+          "freq_mhz_before": {
+            "mean": 1100.1,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1411.0,
+            "max": 4337.9
+          },
+          "jit_compile_s": 0.555865,
+          "warmup_s": 0.740874,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:23:33.969261+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 43.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.718628,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 59.0,
+          "temp_c_after": 70.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2715.8,
+            "max": 4346.0
+          },
+          "jit_compile_s": 0.420535,
+          "warmup_s": 0.739087,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:24:12.336319+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 45.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.718689,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 68.0,
+          "temp_c_after": 76.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4399.9
+          },
+          "freq_mhz_after": {
+            "mean": 2936.2,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.420197,
+          "warmup_s": 0.738791,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:24:55.646483+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.719293,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 69.0,
+          "temp_c_after": 77.0,
+          "freq_mhz_before": {
+            "mean": 1224.4,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3073.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.418744,
+          "warmup_s": 0.737673,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:25:38.923498+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.723086,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 72.0,
+          "temp_c_after": 75.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2747.8,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.417972,
+          "warmup_s": 0.73648,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:26:22.163245+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.720248,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 65.0,
+          "temp_c_after": 74.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2477.0,
+            "max": 4380.3
+          },
+          "jit_compile_s": 0.418605,
+          "warmup_s": 0.743352,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:27:05.401778+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 50.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.719054,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 72.0,
+          "temp_c_after": 83.0,
+          "freq_mhz_before": {
+            "mean": 1284.6,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2719.0,
+            "max": 4344.3
+          },
+          "jit_compile_s": 0.418093,
+          "warmup_s": 0.738003,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T23:27:48.571082+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 50.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        }
+      ]
+    },
+    "nb_trascendentes_strict": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.363373,
+        0.360032,
+        0.358898,
+        0.362508,
+        0.36166,
+        0.361865,
+        0.361616
+      ],
+      "median": 0.36166,
+      "mean": 0.361422,
+      "stdev": 0.001504,
+      "min": 0.358898,
+      "max": 0.363373,
+      "q1": 0.360824,
+      "q3": 0.362186,
+      "iqr": 0.001362,
+      "cv": 0.004162,
+      "unit": "s",
+      "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+      "checksum": 89053145.68545792,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792
+      ],
+      "temp_c_before": [
+        58.0,
+        66.0,
+        64.0,
+        64.0,
+        65.0,
+        70.0,
+        72.0
+      ],
+      "temp_c_after": [
+        60.0,
+        70.0,
+        65.0,
+        64.0,
+        66.0,
+        75.0,
+        76.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1168.7,
+          "max": 4400.0
+        },
+        {
+          "mean": 1346.2,
+          "max": 4400.0
+        },
+        {
+          "mean": 1229.4,
+          "max": 4400.0
+        },
+        {
+          "mean": 1629.8,
+          "max": 4290.0
+        },
+        {
+          "mean": 1382.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1123.6,
+          "max": 4346.6
+        },
+        {
+          "mean": 1249.0,
+          "max": 4346.9
+        },
+        {
+          "mean": 1149.4,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1098.7,
+          "max": 4384.5
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        }
+      ],
+      "jit_compile_s": 0.178922,
+      "jit_compile_s_reps": [
+        0.195899,
+        0.178922,
+        0.17811,
+        0.184003,
+        0.180111,
+        0.178596,
+        0.177589
+      ],
+      "warmup_s": 0.373811,
+      "extra": {
+        "n": 30000000,
+        "fastmath": false
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.363373,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 58.0,
+          "temp_c_after": 60.0,
+          "freq_mhz_before": {
+            "mean": 1168.7,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.195899,
+          "warmup_s": 0.382065,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:23:41.564169+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 43.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.360032,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 66.0,
+          "temp_c_after": 70.0,
+          "freq_mhz_before": {
+            "mean": 1346.2,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1123.6,
+            "max": 4346.6
+          },
+          "jit_compile_s": 0.178922,
+          "warmup_s": 0.371531,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:24:19.916445+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 45.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.358898,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 64.0,
+          "temp_c_after": 65.0,
+          "freq_mhz_before": {
+            "mean": 1229.4,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1249.0,
+            "max": 4346.9
+          },
+          "jit_compile_s": 0.17811,
+          "warmup_s": 0.371069,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:25:03.211521+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.362508,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 64.0,
+          "temp_c_after": 64.0,
+          "freq_mhz_before": {
+            "mean": 1629.8,
+            "max": 4290.0
+          },
+          "freq_mhz_after": {
+            "mean": 1149.4,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.184003,
+          "warmup_s": 0.375505,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:25:46.496286+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.36166,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 65.0,
+          "temp_c_after": 66.0,
+          "freq_mhz_before": {
+            "mean": 1382.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.180111,
+          "warmup_s": 0.373806,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:26:29.734965+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.361865,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 70.0,
+          "temp_c_after": 75.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1098.7,
+            "max": 4384.5
+          },
+          "jit_compile_s": 0.178596,
+          "warmup_s": 0.373811,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:27:12.970623+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 49.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.361616,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 72.0,
+          "temp_c_after": 76.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.177589,
+          "warmup_s": 0.374013,
+          "extra": {
+            "n": 30000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T23:27:56.133810+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 49.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        }
+      ]
+    },
+    "nb_trascendentes_fast": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.363531,
+        0.359731,
+        0.362587,
+        0.359,
+        0.368007,
+        0.362807,
+        0.359949
+      ],
+      "median": 0.362587,
+      "mean": 0.36223,
+      "stdev": 0.003093,
+      "min": 0.359,
+      "max": 0.368007,
+      "q1": 0.35984,
+      "q3": 0.363169,
+      "iqr": 0.003329,
+      "cv": 0.008539,
+      "unit": "s",
+      "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+      "checksum": 89053145.68545792,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792,
+        89053145.68545792
+      ],
+      "temp_c_before": [
+        64.0,
+        68.0,
+        69.0,
+        69.0,
+        64.0,
+        71.0,
+        65.0
+      ],
+      "temp_c_after": [
+        61.0,
+        69.0,
+        69.0,
+        73.0,
+        64.0,
+        73.0,
+        66.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1614.7,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1157.7,
+          "max": 4400.0
+        },
+        {
+          "mean": 1506.8,
+          "max": 4400.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1095.4,
+          "max": 4344.2
+        },
+        {
+          "mean": 1375.1,
+          "max": 4345.4
+        },
+        {
+          "mean": 1098.1,
+          "max": 4376.6
+        },
+        {
+          "mean": 1095.7,
+          "max": 4348.8
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1173.9,
+          "max": 4347.4
+        }
+      ],
+      "jit_compile_s": 0.178634,
+      "jit_compile_s_reps": [
+        0.177999,
+        0.179209,
+        0.178198,
+        0.178634,
+        0.179371,
+        0.178303,
+        0.179004
+      ],
+      "warmup_s": 0.374601,
+      "extra": {
+        "n": 30000000,
+        "fastmath": true,
+        "svml_symbols_found": false,
+        "svml_symbol_count": 0,
+        "svml_unique_symbols": [],
+        "svml_llvm_count": 0,
+        "svml_audit_error": null,
+        "libsvml_in_env": false,
+        "libsvml_paths": []
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.363531,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 64.0,
+          "temp_c_after": 61.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.177999,
+          "warmup_s": 0.376138,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:23:49.154117+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 45.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.359731,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 68.0,
+          "temp_c_after": 69.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1095.4,
+            "max": 4344.2
+          },
+          "jit_compile_s": 0.179209,
+          "warmup_s": 0.372388,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:24:27.492734+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 43.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.362587,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 69.0,
+          "temp_c_after": 69.0,
+          "freq_mhz_before": {
+            "mean": 1614.7,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1375.1,
+            "max": 4345.4
+          },
+          "jit_compile_s": 0.178198,
+          "warmup_s": 0.374601,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:25:10.785226+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.359,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 69.0,
+          "temp_c_after": 73.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1098.1,
+            "max": 4376.6
+          },
+          "jit_compile_s": 0.178634,
+          "warmup_s": 0.372361,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:25:54.065274+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.368007,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 64.0,
+          "temp_c_after": 64.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1095.7,
+            "max": 4348.8
+          },
+          "jit_compile_s": 0.179371,
+          "warmup_s": 0.380318,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:26:37.320666+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.362807,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 71.0,
+          "temp_c_after": 73.0,
+          "freq_mhz_before": {
+            "mean": 1157.7,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.178303,
+          "warmup_s": 0.375286,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:27:20.547977+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.359949,
+          "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 89053145.68545792,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 65.0,
+          "temp_c_after": 66.0,
+          "freq_mhz_before": {
+            "mean": 1506.8,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1173.9,
+            "max": 4347.4
+          },
+          "jit_compile_s": 0.179004,
+          "warmup_s": 0.371622,
+          "extra": {
+            "n": 30000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": false,
+            "libsvml_paths": []
+          },
+          "timestamp_utc": "2026-11-29T23:28:03.698560+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 49.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        }
+      ]
+    },
+    "nb_stencil2d": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        1.83326,
+        1.834471,
+        1.839678,
+        1.815909,
+        1.799519,
+        1.783524,
+        1.759486
+      ],
+      "median": 1.815909,
+      "mean": 1.809407,
+      "stdev": 0.030043,
+      "min": 1.759486,
+      "max": 1.839678,
+      "q1": 1.791521,
+      "q3": 1.833865,
+      "iqr": 0.042344,
+      "cv": 0.016604,
+      "unit": "s",
+      "size": "malla 4000x4000 float64, 50 iteraciones",
+      "checksum": 8001269.234697156,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        8001269.234697156,
+        8001269.234697156,
+        8001269.234697156,
+        8001269.234697156,
+        8001269.234697156,
+        8001269.234697156,
+        8001269.234697156
+      ],
+      "temp_c_before": [
+        69.0,
+        65.0,
+        71.0,
+        64.0,
+        70.0,
+        70.0,
+        74.0
+      ],
+      "temp_c_after": [
+        62.0,
+        59.0,
+        66.0,
+        62.0,
+        68.0,
+        69.0,
+        69.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1370.8,
+          "max": 4400.0
+        },
+        {
+          "mean": 1639.1,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1355.3,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1356.1,
+          "max": 4400.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 2699.4,
+          "max": 4400.0
+        },
+        {
+          "mean": 2708.0,
+          "max": 4351.8
+        },
+        {
+          "mean": 2433.3,
+          "max": 4400.0
+        },
+        {
+          "mean": 3505.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 2162.2,
+          "max": 4346.3
+        },
+        {
+          "mean": 2305.8,
+          "max": 4400.0
+        },
+        {
+          "mean": 3201.5,
+          "max": 4400.0
+        }
+      ],
+      "jit_compile_s": 0.450147,
+      "jit_compile_s_reps": [
+        0.462301,
+        0.44969,
+        0.450147,
+        0.45112,
+        0.449972,
+        0.447446,
+        0.450314
+      ],
+      "warmup_s": 1.813241,
+      "extra": {
+        "n": 4000,
+        "iters": 50
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.83326,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 69.0,
+          "temp_c_after": 62.0,
+          "freq_mhz_before": {
+            "mean": 1370.8,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2699.4,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.462301,
+          "warmup_s": 1.827687,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:23:59.918972+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 45.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.834471,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 65.0,
+          "temp_c_after": 59.0,
+          "freq_mhz_before": {
+            "mean": 1639.1,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2708.0,
+            "max": 4351.8
+          },
+          "jit_compile_s": 0.44969,
+          "warmup_s": 1.83592,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:24:38.259392+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.839678,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 71.0,
+          "temp_c_after": 66.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2433.3,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.450147,
+          "warmup_s": 1.837718,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:25:21.546596+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.815909,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 64.0,
+          "temp_c_after": 62.0,
+          "freq_mhz_before": {
+            "mean": 1355.3,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3505.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.45112,
+          "warmup_s": 1.813241,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:26:04.781805+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 49.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.799519,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 70.0,
+          "temp_c_after": 68.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2162.2,
+            "max": 4346.3
+          },
+          "jit_compile_s": 0.449972,
+          "warmup_s": 1.802286,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:26:48.005257+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.783524,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 70.0,
+          "temp_c_after": 69.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 2305.8,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.447446,
+          "warmup_s": 1.779064,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:27:31.194723+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 51.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.759486,
+          "size": "malla 4000x4000 float64, 50 iteraciones",
+          "checksum": 8001269.234697156,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 74.0,
+          "temp_c_after": 69.0,
+          "freq_mhz_before": {
+            "mean": 1356.1,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 3201.5,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.450314,
+          "warmup_s": 1.756223,
+          "extra": {
+            "n": 4000,
+            "iters": 50
+          },
+          "timestamp_utc": "2026-11-29T23:28:14.296992+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 50.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        }
+      ]
+    },
+    "nb_mandelbrot": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        1.056581,
+        1.05522,
+        1.0556,
+        1.055485,
+        1.05532,
+        1.056208,
+        1.082302
+      ],
+      "median": 1.0556,
+      "mean": 1.059531,
+      "stdev": 0.010053,
+      "min": 1.05522,
+      "max": 1.082302,
+      "q1": 1.055403,
+      "q3": 1.056395,
+      "iqr": 0.000992,
+      "cv": 0.009488,
+      "unit": "s",
+      "size": "4000x3000, maxiter 200",
+      "checksum": 456390529,
+      "checksum_kind": "int_sum_iters",
+      "checksums": [
+        456390529,
+        456390529,
+        456390529,
+        456390529,
+        456390529,
+        456390529,
+        456390529
+      ],
+      "temp_c_before": [
+        60.0,
+        68.0,
+        69.0,
+        72.0,
+        70.0,
+        76.0,
+        67.0
+      ],
+      "temp_c_after": [
+        48.0,
+        60.0,
+        60.0,
+        60.0,
+        61.0,
+        66.0,
+        59.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 2016.7,
+          "max": 4400.0
+        },
+        {
+          "mean": 1549.8,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1095.7,
+          "max": 4347.9
+        },
+        {
+          "mean": 1373.7,
+          "max": 4344.9
+        },
+        {
+          "mean": 1095.1,
+          "max": 4340.8
+        },
+        {
+          "mean": 1341.1,
+          "max": 4326.2
+        },
+        {
+          "mean": 1095.0,
+          "max": 4340.0
+        },
+        {
+          "mean": 1095.1,
+          "max": 4341.2
+        },
+        {
+          "mean": 1100.0,
+          "max": 4400.0
+        }
+      ],
+      "jit_compile_s": 0.198606,
+      "jit_compile_s_reps": [
+        0.207536,
+        0.198816,
+        0.197986,
+        0.197332,
+        0.199826,
+        0.198015,
+        0.198606
+      ],
+      "warmup_s": 1.060808,
+      "extra": {
+        "pixels": 12000000,
+        "maxiter": 200
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.056581,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 60.0,
+          "temp_c_after": 48.0,
+          "freq_mhz_before": {
+            "mean": 2016.7,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1095.7,
+            "max": 4347.9
+          },
+          "jit_compile_s": 0.207536,
+          "warmup_s": 1.06275,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:24:08.805180+00:00",
+          "cooldown": {
+            "waited_s": 0.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.05522,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 68.0,
+          "temp_c_after": 60.0,
+          "freq_mhz_before": {
+            "mean": 1549.8,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1373.7,
+            "max": 4344.9
+          },
+          "jit_compile_s": 0.198816,
+          "warmup_s": 1.060501,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:24:47.128390+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 45.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.0556,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 69.0,
+          "temp_c_after": 60.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1095.1,
+            "max": 4340.8
+          },
+          "jit_compile_s": 0.197986,
+          "warmup_s": 1.060948,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:25:30.413525+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.055485,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 72.0,
+          "temp_c_after": 60.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1341.1,
+            "max": 4326.2
+          },
+          "jit_compile_s": 0.197332,
+          "warmup_s": 1.060175,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:26:13.647547+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 48.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.05532,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 70.0,
+          "temp_c_after": 61.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1095.0,
+            "max": 4340.0
+          },
+          "jit_compile_s": 0.199826,
+          "warmup_s": 1.068971,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:26:56.879993+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 49.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.056208,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 76.0,
+          "temp_c_after": 66.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1095.1,
+            "max": 4341.2
+          },
+          "jit_compile_s": 0.198015,
+          "warmup_s": 1.060808,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:27:40.060144+00:00",
+          "cooldown": {
+            "waited_s": 5.0,
+            "temp_c_after_cooldown": 49.0,
+            "policy": "hal_below_55c_or_45s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 1.082302,
+          "size": "4000x3000, maxiter 200",
+          "checksum": 456390529,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 67.0,
+          "temp_c_after": 59.0,
+          "freq_mhz_before": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "freq_mhz_after": {
+            "mean": 1100.0,
+            "max": 4400.0
+          },
+          "jit_compile_s": 0.198606,
+          "warmup_s": 1.060668,
+          "extra": {
+            "pixels": 12000000,
+            "maxiter": 200
+          },
+          "timestamp_utc": "2026-11-29T23:28:23.189179+00:00",
+          "cooldown": null
+        }
+      ]
+    }
+  }
+}
