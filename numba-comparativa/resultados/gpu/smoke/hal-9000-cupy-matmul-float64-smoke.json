@@ -1,0 +1,64 @@
+{
+  "machine": "hal-9000",
+  "bench": "matmul",
+  "variant": "cupy",
+  "dtype": "float64",
+  "size": {
+    "A": [
+      2000,
+      2000
+    ],
+    "B": [
+      2000,
+      2000
+    ]
+  },
+  "reps": 2,
+  "smoke": true,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": [
+      0.013744459982262924,
+      0.01335057002143003
+    ],
+    "t_compute": [
+      0.15901058959960937,
+      0.1591234893798828
+    ],
+    "t_d2h": [
+      0.007380772003671154,
+      0.007005305989878252
+    ],
+    "t_e2e": [
+      0.18014435700024478,
+      0.1794915070058778
+    ]
+  },
+  "medians_s": {
+    "t_h2d": 0.013547515001846477,
+    "t_compute": 0.1590670394897461,
+    "t_d2h": 0.007193038996774703,
+    "t_e2e": 0.1798179320030613
+  },
+  "warmup_s": 0.38259625900536776,
+  "checksums": {
+    "sum": NaN,
+    "fro_norm": NaN
+  },
+  "versions": {
+    "cupy": "14.2.0",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "device_count": 1
+  },
+  "extra": {
+    "cublas_math_mode": 0
+  },
+  "telemetry": {
+    "pre": "NVIDIA GeForce RTX 3050 Laptop GPU, 44, 1740 MHz, 6001 MHz, 1 MiB",
+    "post": "NVIDIA GeForce RTX 3050 Laptop GPU, 46, 1935 MHz, 6001 MHz, 91 MiB"
+  },
+  "governor": "performance",
+  "tf32": "off",
+  "xla_preallocate": "false",
+  "timestamp_utc": "2026-11-30T01:46:10Z"
+}
