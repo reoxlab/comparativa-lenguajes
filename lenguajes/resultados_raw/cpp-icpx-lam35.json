@@ -1,0 +1,1 @@
+{"language": "C++", "lambda": 3.5, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [1.2407e-05], "iterations": 7, "residual": 2.1227020141623143e-11, "converged": true, "max_abs_err": 0.00015323010173995399, "umax": 1.0852801253768112, "umax_exact": 1.085158947794012, "checksum": 140.46857851686943}
