@@ -1,0 +1,259 @@
+=== Bratu campaign HAL 2026-11-29T17:43:38-06:00 ===
+== gcc: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+== g++: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+== gfortran: GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+== octave: GNU Octave (x86_64-pc-linux-gnu) version 11.1.0
+== python-intel: 3.11.11 numpy 2.3.2 scipy 1.16.3 cython 3.3.2
+== icx: Intel(R) oneAPI DPC++/C++ Compiler 2026.1.0 (2026.1.0.20260617)
+== icpx: Intel(R) oneAPI DPC++/C++ Compiler 2026.1.0 (2026.1.0.20260617)
+== ifx: ifx (IFX) 2026.1.0 20260617
+[build] c-gcc: gcc -O3 -march=native -o bratu-c-gcc bratu.c -lm
+[build] c-gcc OK
+[build] c-icx: icx -O3 -xHost -o bratu-c-icx bratu.c -lm
+[build] c-icx OK
+[build] cpp-gxx: g++ -O3 -march=native -o bratu-cpp-gxx bratu.cpp
+[build] cpp-gxx OK
+[build] cpp-icpx: icpx -O3 -xHost -o bratu-cpp-icpx bratu.cpp
+[build] cpp-icpx OK
+[build] f-gfortran: gfortran -O3 -march=native -o bratu-f-gfortran bratu.f90
+[build] f-gfortran OK
+[build] f-ifx: ifx -O3 -xHost -o bratu-f-ifx bratu.f90
+[build] f-ifx OK
+[build] cython: env CC=gcc CFLAGS=-O3 -march=native /home/rixuko/.conda/envs/intel-python/bin/python setup_cython.py build_ext --inplace
+running build_ext
+copying build/lib.linux-x86_64-cpython-311/bratu_cy.cpython-311-x86_64-linux-gnu.so -> 
+[build] cython OK
+[temp] max 79C (waited 45s)
+[run] c-gcc-N200: ./bratu-c-gcc 2.0 200 7
+[run] c-gcc-N200 exit=0 bytes=467
+[temp] max 79C (waited 45s)
+[run] c-gcc-N2000: ./bratu-c-gcc 2.0 2000 7
+[run] c-gcc-N2000 exit=0 bytes=461
+[temp] max 80C (waited 45s)
+[run] c-gcc-lam1: ./bratu-c-gcc 1.0 200 1
+[run] c-gcc-lam1 exit=0 bytes=323
+[temp] max 79C (waited 45s)
+[run] c-gcc-lam35: ./bratu-c-gcc 3.5 200 1
+[run] c-gcc-lam35 exit=0 bytes=321
+[temp] max 80C (waited 45s)
+[run] c-gcc-lam36: ./bratu-c-gcc 3.6 200 1
+[run] c-gcc-lam36 exit=0 bytes=255
+[temp] max 80C (waited 45s)
+[run] c-icx-N200: ./bratu-c-icx 2.0 200 7
+[run] c-icx-N200 exit=0 bytes=466
+[temp] max 79C (waited 45s)
+[run] c-icx-N2000: ./bratu-c-icx 2.0 2000 7
+[run] c-icx-N2000 exit=0 bytes=470
+[temp] max 80C (waited 45s)
+[run] c-icx-lam1: ./bratu-c-icx 1.0 200 1
+[run] c-icx-lam1 exit=0 bytes=323
+[temp] max 79C (waited 45s)
+[run] c-icx-lam35: ./bratu-c-icx 3.5 200 1
+[run] c-icx-lam35 exit=0 bytes=310
+[temp] max 80C (waited 45s)
+[run] c-icx-lam36: ./bratu-c-icx 3.6 200 1
+[run] c-icx-lam36 exit=0 bytes=307
+[temp] max 79C (waited 45s)
+[run] cpp-gxx-N200: ./bratu-cpp-gxx 2.0 200 7
+[run] cpp-gxx-N200 exit=0 bytes=468
+[temp] max 79C (waited 45s)
+[run] cpp-gxx-N2000: ./bratu-cpp-gxx 2.0 2000 7
+[run] cpp-gxx-N2000 exit=0 bytes=464
+[temp] max 88C (waited 45s)
+[run] cpp-gxx-lam1: ./bratu-cpp-gxx 1.0 200 1
+[run] cpp-gxx-lam1 exit=0 bytes=325
+[temp] max 78C (waited 45s)
+[run] cpp-gxx-lam35: ./bratu-cpp-gxx 3.5 200 1
+[run] cpp-gxx-lam35 exit=0 bytes=323
+[temp] max 51C (waited 15s)
+[run] cpp-gxx-lam36: ./bratu-cpp-gxx 3.6 200 1
+[run] cpp-gxx-lam36 exit=0 bytes=257
+[temp] max 51C (waited 0s)
+[run] cpp-icpx-N200: ./bratu-cpp-icpx 2.0 200 7
+[run] cpp-icpx-N200 exit=0 bytes=467
+[temp] max 51C (waited 0s)
+[run] cpp-icpx-N2000: ./bratu-cpp-icpx 2.0 2000 7
+[run] cpp-icpx-N2000 exit=0 bytes=460
+[temp] max 51C (waited 0s)
+[run] cpp-icpx-lam1: ./bratu-cpp-icpx 1.0 200 1
+[run] cpp-icpx-lam1 exit=0 bytes=325
+[temp] max 52C (waited 0s)
+[run] cpp-icpx-lam35: ./bratu-cpp-icpx 3.5 200 1
+[run] cpp-icpx-lam35 exit=0 bytes=312
+[temp] max 52C (waited 0s)
+[run] cpp-icpx-lam36: ./bratu-cpp-icpx 3.6 200 1
+[run] cpp-icpx-lam36 exit=0 bytes=309
+[temp] max 51C (waited 0s)
+[run] f-gfortran-N200: ./bratu-f-gfortran 2.0 200 7
+[run] f-gfortran-N200 exit=0 bytes=530
+[temp] max 52C (waited 0s)
+[run] f-gfortran-N2000: ./bratu-f-gfortran 2.0 2000 7
+[run] f-gfortran-N2000 exit=0 bytes=533
+[temp] max 52C (waited 0s)
+[run] f-gfortran-lam1: ./bratu-f-gfortran 1.0 200 1
+[run] f-gfortran-lam1 exit=0 bytes=374
+[temp] max 52C (waited 0s)
+[run] f-gfortran-lam35: ./bratu-f-gfortran 3.5 200 1
+[run] f-gfortran-lam35 exit=0 bytes=374
+[temp] max 51C (waited 0s)
+[run] f-gfortran-lam36: ./bratu-f-gfortran 3.6 200 1
+[run] f-gfortran-lam36 exit=0 bytes=335
+[temp] max 51C (waited 0s)
+[run] f-ifx-N200: ./bratu-f-ifx 2.0 200 7
+[run] f-ifx-N200 exit=0 bytes=530
+[temp] max 51C (waited 0s)
+[run] f-ifx-N2000: ./bratu-f-ifx 2.0 2000 7
+[run] f-ifx-N2000 exit=0 bytes=533
+[temp] max 52C (waited 0s)
+[run] f-ifx-lam1: ./bratu-f-ifx 1.0 200 1
+[run] f-ifx-lam1 exit=0 bytes=374
+[temp] max 51C (waited 0s)
+[run] f-ifx-lam35: ./bratu-f-ifx 3.5 200 1
+[run] f-ifx-lam35 exit=0 bytes=374
+[temp] max 51C (waited 0s)
+[run] f-ifx-lam36: ./bratu-f-ifx 3.6 200 1
+[run] f-ifx-lam36 exit=0 bytes=336
+[temp] max 52C (waited 0s)
+[run] python-N200: /home/rixuko/.conda/envs/intel-python/bin/python bratu.py 2.0 200 7
+[run] python-N200 exit=0 bytes=424
+[temp] max 52C (waited 0s)
+[run] python-N2000: /home/rixuko/.conda/envs/intel-python/bin/python bratu.py 2.0 2000 7
+[run] python-N2000 exit=0 bytes=433
+[temp] max 50C (waited 5s)
+[run] python-lam1: /home/rixuko/.conda/envs/intel-python/bin/python bratu.py 1.0 200 1
+[run] python-lam1 exit=0 bytes=319
+[temp] max 54C (waited 0s)
+[run] python-lam35: /home/rixuko/.conda/envs/intel-python/bin/python bratu.py 3.5 200 1
+[run] python-lam35 exit=0 bytes=326
+[temp] max 50C (waited 5s)
+[run] python-lam36: /home/rixuko/.conda/envs/intel-python/bin/python bratu.py 3.6 200 1
+[run] python-lam36 exit=0 bytes=295
+[temp] max 50C (waited 0s)
+[run] octave-N200: octave --no-gui --quiet bratu.m 2.0 200 7
+[run] octave-N200 exit=0 bytes=471
+[temp] max 51C (waited 0s)
+[run] octave-N2000: octave --no-gui --quiet bratu.m 2.0 2000 7
+[run] octave-N2000 exit=0 bytes=458
+[temp] max 53C (waited 0s)
+[run] octave-lam1: octave --no-gui --quiet bratu.m 1.0 200 1
+[run] octave-lam1 exit=0 bytes=327
+[temp] max 51C (waited 10s)
+[run] octave-lam35: octave --no-gui --quiet bratu.m 3.5 200 1
+[run] octave-lam35 exit=0 bytes=327
+[temp] max 50C (waited 0s)
+[run] octave-lam36: octave --no-gui --quiet bratu.m 3.6 200 1
+[run] octave-lam36 exit=0 bytes=312
+[temp] max 51C (waited 0s)
+[run] cython-N200: /home/rixuko/.conda/envs/intel-python/bin/python bratu_cy_run.py 2.0 200 7
+[run] cython-N200 exit=0 bytes=435
+[temp] max 51C (waited 0s)
+[run] cython-N2000: /home/rixuko/.conda/envs/intel-python/bin/python bratu_cy_run.py 2.0 2000 7
+[run] cython-N2000 exit=0 bytes=438
+[temp] max 50C (waited 0s)
+[run] cython-lam1: /home/rixuko/.conda/envs/intel-python/bin/python bratu_cy_run.py 1.0 200 1
+[run] cython-lam1 exit=0 bytes=318
+[temp] max 52C (waited 0s)
+[run] cython-lam35: /home/rixuko/.conda/envs/intel-python/bin/python bratu_cy_run.py 3.5 200 1
+[run] cython-lam35 exit=0 bytes=326
+[temp] max 50C (waited 5s)
+[run] cython-lam36: /home/rixuko/.conda/envs/intel-python/bin/python bratu_cy_run.py 3.6 200 1
+[run] cython-lam36 exit=0 bytes=237
+=== campaign done 2026-11-29T17:54:59-06:00 ===
+total 208
+drwxrwxr-x 2 rixuko rixuko 4096 Nov 29 17:54 .
+drwxrwxr-x 4 rixuko rixuko 4096 Nov 29 17:52 ..
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:44 c-gcc-N200.err
+-rw-rw-r-- 1 rixuko rixuko  467 Nov 29 17:44 c-gcc-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:45 c-gcc-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  461 Nov 29 17:45 c-gcc-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:45 c-gcc-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  323 Nov 29 17:45 c-gcc-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:46 c-gcc-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  321 Nov 29 17:46 c-gcc-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:47 c-gcc-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  255 Nov 29 17:47 c-gcc-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:48 c-icx-N200.err
+-rw-rw-r-- 1 rixuko rixuko  466 Nov 29 17:48 c-icx-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:48 c-icx-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  470 Nov 29 17:48 c-icx-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:49 c-icx-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  323 Nov 29 17:49 c-icx-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:50 c-icx-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  310 Nov 29 17:50 c-icx-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:51 c-icx-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  307 Nov 29 17:51 c-icx-lam36.json
+-rw-rw-r-- 1 rixuko rixuko 6739 Nov 29 17:54 campaign-stdout.log
+-rw-rw-r-- 1 rixuko rixuko 6845 Nov 29 17:54 campaign.log
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:51 cpp-gxx-N200.err
+-rw-rw-r-- 1 rixuko rixuko  468 Nov 29 17:51 cpp-gxx-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:52 cpp-gxx-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  464 Nov 29 17:52 cpp-gxx-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:53 cpp-gxx-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  325 Nov 29 17:53 cpp-gxx-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-gxx-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  323 Nov 29 17:54 cpp-gxx-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-gxx-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  257 Nov 29 17:54 cpp-gxx-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-icpx-N200.err
+-rw-rw-r-- 1 rixuko rixuko  467 Nov 29 17:54 cpp-icpx-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-icpx-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  460 Nov 29 17:54 cpp-icpx-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-icpx-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  325 Nov 29 17:54 cpp-icpx-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-icpx-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  312 Nov 29 17:54 cpp-icpx-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cpp-icpx-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  309 Nov 29 17:54 cpp-icpx-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cython-N200.err
+-rw-rw-r-- 1 rixuko rixuko  435 Nov 29 17:54 cython-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cython-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  438 Nov 29 17:54 cython-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cython-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  318 Nov 29 17:54 cython-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cython-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  326 Nov 29 17:54 cython-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 cython-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  237 Nov 29 17:54 cython-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-gfortran-N200.err
+-rw-rw-r-- 1 rixuko rixuko  530 Nov 29 17:54 f-gfortran-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-gfortran-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  533 Nov 29 17:54 f-gfortran-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-gfortran-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  374 Nov 29 17:54 f-gfortran-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-gfortran-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  374 Nov 29 17:54 f-gfortran-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-gfortran-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  335 Nov 29 17:54 f-gfortran-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-ifx-N200.err
+-rw-rw-r-- 1 rixuko rixuko  530 Nov 29 17:54 f-ifx-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-ifx-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  533 Nov 29 17:54 f-ifx-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-ifx-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  374 Nov 29 17:54 f-ifx-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-ifx-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  374 Nov 29 17:54 f-ifx-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 f-ifx-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  336 Nov 29 17:54 f-ifx-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 octave-N200.err
+-rw-rw-r-- 1 rixuko rixuko  471 Nov 29 17:54 octave-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 octave-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  458 Nov 29 17:54 octave-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 octave-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  327 Nov 29 17:54 octave-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 octave-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  327 Nov 29 17:54 octave-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 octave-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  312 Nov 29 17:54 octave-lam36.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 python-N200.err
+-rw-rw-r-- 1 rixuko rixuko  424 Nov 29 17:54 python-N200.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 python-N2000.err
+-rw-rw-r-- 1 rixuko rixuko  433 Nov 29 17:54 python-N2000.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 python-lam1.err
+-rw-rw-r-- 1 rixuko rixuko  319 Nov 29 17:54 python-lam1.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 python-lam35.err
+-rw-rw-r-- 1 rixuko rixuko  326 Nov 29 17:54 python-lam35.json
+-rw-rw-r-- 1 rixuko rixuko    0 Nov 29 17:54 python-lam36.err
+-rw-rw-r-- 1 rixuko rixuko  295 Nov 29 17:54 python-lam36.json
+-rw-rw-r-- 1 rixuko rixuko  531 Nov 29 17:43 versions.txt
