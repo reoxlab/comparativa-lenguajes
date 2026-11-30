@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "schema_version": 2,
+    "machine": "magi",
+    "hostname": "magi",
+    "env_label": "A",
+    "env_name": "intel-python",
+    "jit": "off",
+    "threads_mode": "physical",
+    "threads_physical": 4,
+    "round": 1,
+    "position": null,
+    "timestamp_utc": "2026-11-29T20:42:32.874488+00:00",
+    "seed": 12345,
+    "smoke": true,
+    "reps": 1,
+    "cpu": "Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz",
+    "nproc": 8,
+    "ram_gb": 32.5,
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.11.11",
+    "sys_version": "3.11.11 | Intel Corporation | (main, Mar 31 2025, 23:48:46) [GCC 14.2.0]",
+    "sys_executable": "/home/rixuko/.conda/envs/intel-python/bin/python",
+    "sysconfig": {
+      "CC": "gcc -pthread -B /home/rixuko/.conda/envs/intel-python/compiler_compat",
+      "CFLAGS": "-DNDEBUG -fwrapv -O2 -Wall   -fPIC   -O2 -isystem /home/rixuko/.conda/envs/intel-python/include -Wformat -Wformat-security -fstack-protector-all -D_FORTIFY_SOURCE=2 -fpic -fPIC -O2  -fPIC  -O2   -isystem /home/rixuko/.conda/envs/intel-python/include -Wformat -Wformat-security -fstack-protector-all -D_FORTIFY_SOURCE=2 -fpic -fPIC -O2  ",
+      "Py_GIL_DISABLED": null,
+      "gil_enabled": true
+    },
+    "numpy": "2.3.2",
+    "scipy": "1.16.3",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "numpy_show_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../lib\n    name: mkl-dynamic-ilp64-iomp\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../lib\n    name: mkl-dynamic-ilp64-iomp\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\nCompilers:\n  c:\n    args: -std=c99, -DNDEBUG, -I/home/rixuko/.conda/envs/intel-python/include, -Wl,-rpath,$ORIGIN/../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: /home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/_build_env/bin/x86_64-conda-linux-gnu-cc\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../.., -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed,\n      -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined,\n      -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib,\n      -L/home/rixuko/.conda/envs/intel-python/lib, -Wl,-z,noexecstack,-z,relro,-z,now,\n      -std=c99, -DNDEBUG, -I/home/rixuko/.conda/envs/intel-python/include, -Wl,-rpath,$ORIGIN/../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 15.2.0\n  c++:\n    args: -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell,\n      -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections,\n      -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: x86_64-conda-linux-gnu-c++\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../.., -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed,\n      -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined,\n      -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib,\n      -L/home/rixuko/.conda/envs/intel-python/lib, -Wl,-z,noexecstack,-z,relro,-z,now,\n      -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell,\n      -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections,\n      -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/numpy_and_dev_1764966709516/work=/usr/local/src/conda/numpy-base-2.3.2,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 15.2.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.2.2\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\nPython Information:\n  path: /home/rixuko/.conda/envs/intel-python/bin/python\n  version: '3.11'\nSIMD Extensions:\n  baseline:\n  - SSE\n  - SSE2\n  - SSE3\n  - SSSE3\n  - SSE41\n  - POPCNT\n  - SSE42\n  found:\n  - AVX\n  - F16C\n  - FMA3\n  - AVX2\n  not found:\n  - AVX512F\n  - AVX512CD\n  - AVX512_SKX\n  - AVX512_CLX\n  - AVX512_CNL\n  - AVX512_ICL",
+    "scipy_show_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib\n    name: mkl-sdl\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: /home/rixuko/.conda/envs/intel-python/include\n    lib directory: /home/rixuko/.conda/envs/intel-python/lib\n    name: mkl-sdl\n    openblas configuration: unknown\n    pc file directory: /home/rixuko/.conda/envs/intel-python/lib/pkgconfig\n    version: '2025.3'\n  pybind11:\n    detection method: pkgconfig\n    include directory: /home/rixuko/.conda/envs/intel-python/include\n    name: pybind11\n    version: 3.0.1\nCompilers:\n  c:\n    args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: /home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/bin/x86_64-conda-linux-gnu-cc\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags,\n      -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib, -L/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-z,noexecstack,-z,relro,-z,now, -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 13.4.0\n  c++:\n    args: -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell,\n      -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections,\n      -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    commands: /home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/bin/x86_64-conda-linux-gnu-c++\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags,\n      -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib, -L/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-z,noexecstack,-z,relro,-z,now, -fvisibility-inlines-hidden, -fmessage-length=0,\n      -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix,\n      -Wformat, -Wformat-security, -fstack-protector-all, -D_FORTIFY_SOURCE=2, -fpic,\n      -fPIC, -O3, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/intel-python/include\n    name: gcc\n    version: 13.4.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.2.2\n  fortran:\n    args: -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong,\n      -fno-plt, -O2, -ffunction-sections, -pipe, -isystem, /home/rixuko/.conda/envs/intel-python/include,\n      -I/home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/include, -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix\n    commands: /home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/bin/x86_64-conda-linux-gnu-gfortran\n    linker: ld.bfd\n    linker args: -Wl,-rpath,$ORIGIN/../../../..,-rpath,$ORIGIN/../../../../..,-rpath,$ORIGIN/../../../../../..,\n      -Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags,\n      -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-rpath-link,/home/rixuko/.conda/envs/intel-python/lib, -L/home/rixuko/.conda/envs/intel-python/lib,\n      -Wl,-z,noexecstack,-z,relro,-z,now, -march=nocona, -mtune=haswell, -ftree-vectorize,\n      -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe,\n      -isystem, /home/rixuko/.conda/envs/intel-python/include, -I/home/sat_bot/base/conda-bld/scipy_1765320846393/_build_env/include,\n      -fdebug-prefix-map=/home/sat_bot/base/conda-bld/scipy_1765320846393/work=/usr/local/src/conda/scipy-1.16.3,\n      -fdebug-prefix-map=/home/rixuko/.conda/envs/intel-python=/usr/local/src/conda-prefix\n    name: gcc\n    version: 13.4.0\n  pythran: {}\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\n  cross-compiled: false\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: linux\nPython Information:\n  path: /home/rixuko/.conda/envs/intel-python/bin/python\n  version: '3.11'",
+    "numba_info": {
+      "available": true,
+      "threading_layer_config": "default",
+      "threading_layer_active": null,
+      "num_threads": 4,
+      "disable_intel_svml": false,
+      "libsvml_in_env": true,
+      "libsvml_paths": [
+        "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so"
+      ]
+    },
+    "env_vars": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4",
+      "NUMBA_THREADING_LAYER": null,
+      "MKL_DYNAMIC": null,
+      "OMP_PROC_BIND": null,
+      "PYTHON_JIT": "0",
+      "NUMBA_CACHE": "0"
+    },
+    "python_jit": {
+      "available": "n/a",
+      "enabled": "n/a"
+    },
+    "hardware": {
+      "uname": "Linux magi 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux",
+      "lscpu": {
+        "Architecture": "x86_64",
+        "CPU(s)": "8",
+        "Model name": "Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz",
+        "Thread(s) per core": "2",
+        "Core(s) per socket": "4",
+        "Socket(s)": "1",
+        "CPU max MHz": "4200.0000",
+        "CPU min MHz": "800.0000",
+        "simd_flags": [
+          "sse4_2",
+          "avx",
+          "avx2",
+          "fma"
+        ],
+        "L1d cache": "128 KiB (4 instances)",
+        "L1i cache": "128 KiB (4 instances)",
+        "L2 cache": "1 MiB (4 instances)",
+        "L3 cache": "8 MiB (1 instance)"
+      },
+      "governors": [
+        "performance"
+      ],
+      "turbo_boost": "on",
+      "loadavg": [
+        0.18,
+        0.387,
+        0.245
+      ]
+    },
+    "libs_cargadas": [
+      "/home/rixuko/.conda/envs/intel-python/lib/libiomp5.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_avx2.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_core.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_intel_ilp64.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_intel_lp64.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_intel_thread.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_rt.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_tbb_thread.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libmkl_vml_avx2.so.2",
+      "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/libtbb.so.12.17",
+      "/home/rixuko/.conda/envs/intel-python/lib/libtbbmalloc.so.2.17",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl/_mklinit.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl/_py_mkl_service.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_fft/_pydfti.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_umath/_patch.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_umath/_ufuncs.cpython-311-x86_64-linux-gnu.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/mkl_umath/libmkl_umath_loops.so",
+      "/home/rixuko/.conda/envs/intel-python/lib/python3.11/site-packages/numba/np/ufunc/tbbpool.cpython-311-x86_64-linux-gnu.so"
+    ],
+    "variant": "base",
+    "rotation_plan": {
+      "g1_g3": {
+        "1": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "g2": {
+        "1": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    },
+    "svml_audit": {
+      "svml_symbols_found": false,
+      "svml_symbol_count": 0,
+      "svml_unique_symbols": [],
+      "svml_llvm_count": 0,
+      "svml_audit_error": null,
+      "libsvml_in_env": true,
+      "libsvml_paths": [
+        "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so"
+      ]
+    }
+  },
+  "results": {
+    "nb_trascendentes_strict": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.046108
+      ],
+      "median": 0.046108,
+      "mean": 0.046108,
+      "stdev": 0.0,
+      "min": 0.046108,
+      "max": 0.046108,
+      "q1": 0.046108,
+      "q3": 0.046108,
+      "iqr": 0.0,
+      "cv": 0.0,
+      "unit": "s",
+      "size": "3000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+      "checksum": 8904644.383397788,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        8904644.383397788
+      ],
+      "temp_c_before": [
+        45.0
+      ],
+      "temp_c_after": [
+        45.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 2051.2,
+          "max": 4200.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1224.2,
+          "max": 4193.5
+        }
+      ],
+      "jit_compile_s": 0.289953,
+      "jit_compile_s_reps": [
+        0.289953
+      ],
+      "warmup_s": 0.048445,
+      "extra": {
+        "n": 3000000,
+        "fastmath": false
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.046108,
+          "size": "3000000 elementos, sin+cos+exp+sqrt, fastmath=False",
+          "checksum": 8904644.383397788,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 45.0,
+          "temp_c_after": 45.0,
+          "freq_mhz_before": {
+            "mean": 2051.2,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 1224.2,
+            "max": 4193.5
+          },
+          "jit_compile_s": 0.289953,
+          "warmup_s": 0.048445,
+          "extra": {
+            "n": 3000000,
+            "fastmath": false
+          },
+          "timestamp_utc": "2026-11-29T20:42:15.168114+00:00",
+          "cooldown": {
+            "waited_s": 0.0,
+            "temp_c_after_cooldown": 45.0,
+            "policy": "disabled"
+          }
+        }
+      ]
+    },
+    "nb_trascendentes_fast": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.04632
+      ],
+      "median": 0.04632,
+      "mean": 0.04632,
+      "stdev": 0.0,
+      "min": 0.04632,
+      "max": 0.04632,
+      "q1": 0.04632,
+      "q3": 0.04632,
+      "iqr": 0.0,
+      "cv": 0.0,
+      "unit": "s",
+      "size": "3000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+      "checksum": 8904644.383397788,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        8904644.383397788
+      ],
+      "temp_c_before": [
+        47.0
+      ],
+      "temp_c_after": [
+        47.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1636.8,
+          "max": 4200.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1225.0,
+          "max": 4200.0
+        }
+      ],
+      "jit_compile_s": 0.287896,
+      "jit_compile_s_reps": [
+        0.287896
+      ],
+      "warmup_s": 0.048026,
+      "extra": {
+        "n": 3000000,
+        "fastmath": true,
+        "svml_symbols_found": false,
+        "svml_symbol_count": 0,
+        "svml_unique_symbols": [],
+        "svml_llvm_count": 0,
+        "svml_audit_error": null,
+        "libsvml_in_env": true,
+        "libsvml_paths": [
+          "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so"
+        ]
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.04632,
+          "size": "3000000 elementos, sin+cos+exp+sqrt, fastmath=True",
+          "checksum": 8904644.383397788,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 47.0,
+          "temp_c_after": 47.0,
+          "freq_mhz_before": {
+            "mean": 1636.8,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 1225.0,
+            "max": 4200.0
+          },
+          "jit_compile_s": 0.287896,
+          "warmup_s": 0.048026,
+          "extra": {
+            "n": 3000000,
+            "fastmath": true,
+            "svml_symbols_found": false,
+            "svml_symbol_count": 0,
+            "svml_unique_symbols": [],
+            "svml_llvm_count": 0,
+            "svml_audit_error": null,
+            "libsvml_in_env": true,
+            "libsvml_paths": [
+              "/home/rixuko/.conda/envs/intel-python/lib/libsvml.so"
+            ]
+          },
+          "timestamp_utc": "2026-11-29T20:42:21.775801+00:00",
+          "cooldown": {
+            "waited_s": 0.0,
+            "temp_c_after_cooldown": 47.0,
+            "policy": "disabled"
+          }
+        }
+      ]
+    },
+    "nb_mandelbrot": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.020353
+      ],
+      "median": 0.020353,
+      "mean": 0.020353,
+      "stdev": 0.0,
+      "min": 0.020353,
+      "max": 0.020353,
+      "q1": 0.020353,
+      "q3": 0.020353,
+      "iqr": 0.0,
+      "cv": 0.0,
+      "unit": "s",
+      "size": "1000x750, maxiter 50",
+      "checksum": 9230981,
+      "checksum_kind": "int_sum_iters",
+      "checksums": [
+        9230981
+      ],
+      "temp_c_before": [
+        46.0
+      ],
+      "temp_c_after": [
+        46.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1224.7,
+          "max": 4197.5
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 1225.0,
+          "max": 4200.0
+        }
+      ],
+      "jit_compile_s": 0.328959,
+      "jit_compile_s_reps": [
+        0.328959
+      ],
+      "warmup_s": 0.02116,
+      "extra": {
+        "pixels": 750000,
+        "maxiter": 50
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.020353,
+          "size": "1000x750, maxiter 50",
+          "checksum": 9230981,
+          "checksum_kind": "int_sum_iters",
+          "temp_c_before": 46.0,
+          "temp_c_after": 46.0,
+          "freq_mhz_before": {
+            "mean": 1224.7,
+            "max": 4197.5
+          },
+          "freq_mhz_after": {
+            "mean": 1225.0,
+            "max": 4200.0
+          },
+          "jit_compile_s": 0.328959,
+          "warmup_s": 0.02116,
+          "extra": {
+            "pixels": 750000,
+            "maxiter": 50
+          },
+          "timestamp_utc": "2026-11-29T20:42:28.353466+00:00",
+          "cooldown": {
+            "waited_s": 0.0,
+            "temp_c_after_cooldown": 46.0,
+            "policy": "disabled"
+          }
+        }
+      ]
+    }
+  }
+}
