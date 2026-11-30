@@ -1,0 +1,67 @@
+{
+  "machine": "magi",
+  "bench": "svd",
+  "variant": "cpu-B",
+  "dtype": "float32",
+  "size": {
+    "A": [
+      1000,
+      800
+    ]
+  },
+  "reps": 2,
+  "smoke": true,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": null,
+    "t_compute": [
+      0.15638231002958491,
+      0.15514093899400905
+    ],
+    "t_d2h": null,
+    "t_e2e": [
+      0.15638231002958491,
+      0.15514093899400905
+    ]
+  },
+  "medians_s": {
+    "t_h2d": null,
+    "t_compute": 0.15576162451179698,
+    "t_d2h": null,
+    "t_e2e": 0.15576162451179698
+  },
+  "warmup_s": 0.15964222903130576,
+  "checksums": {
+    "svals_l2": 516.2324953891098,
+    "svals_sum": 6907.063180446625
+  },
+  "versions": {
+    "numpy": "2.3.2",
+    "scipy": "1.16.3",
+    "blas": {
+      "name": "blas",
+      "found": true,
+      "version": "3.9.0",
+      "detection method": "pkgconfig",
+      "include directory": "/home/rixuko/.conda/envs/stock-311/include",
+      "lib directory": "/home/rixuko/.conda/envs/stock-311/lib",
+      "openblas configuration": "unknown",
+      "pc file directory": "/home/rixuko/.conda/envs/stock-311/lib/pkgconfig"
+    }
+  },
+  "extra": {
+    "threads_env": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    }
+  },
+  "telemetry": {
+    "pre": null,
+    "post": null
+  },
+  "governor": "performance",
+  "tf32": "n/a",
+  "timestamp_utc": "2026-11-30T01:42:25Z"
+}
