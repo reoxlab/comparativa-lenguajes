@@ -1,0 +1,912 @@
+{
+  "meta": {
+    "schema_version": 2,
+    "machine": "magi",
+    "hostname": "magi",
+    "env_label": "C",
+    "env_name": "latest-314",
+    "jit": "off",
+    "threads_mode": "ootb",
+    "threads_physical": 4,
+    "round": "1..7",
+    "position": null,
+    "timestamp_utc": "2026-11-29T22:53:38.984195+00:00",
+    "seed": 12345,
+    "smoke": false,
+    "reps": 7,
+    "cpu": "Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz",
+    "nproc": 8,
+    "ram_gb": 32.5,
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.14.9",
+    "sys_version": "3.14.9 | packaged by conda-forge | (main, Oct 22 2026, 10:21:21) [GCC 15.3.0]",
+    "sys_executable": "/home/rixuko/.conda/envs/latest-314/bin/python",
+    "sysconfig": {
+      "CC": "gcc -pthread -B /home/rixuko/.conda/envs/latest-314/share/python_compiler_compat",
+      "CFLAGS": "-fno-strict-overflow -Wsign-compare -DNDEBUG -O2 -Wall    -fPIC   -O2   -fno-merge-constants -isystem /home/rixuko/.conda/envs/latest-314/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/python-split_1792663650211/work=/usr/local/src/conda/python-split-3.14.9         -fPIC   -O2   -fno-merge-constants -isystem /home/rixuko/.conda/envs/latest-314/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/python-split_1792663650211/work=/usr/local/src/conda/python-split-3.14.9     ",
+      "Py_GIL_DISABLED": 0,
+      "gil_enabled": true
+    },
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "numpy_show_config": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.2.1\",\n      \"commands\": \"cc\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.3.1\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"14.2.1\",\n      \"commands\": \"c++\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    }\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.237.2\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/_internal/cpython-3.14.10/lib/python3.14/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"/opt/_internal/cpython-3.14.10/lib/python3.14/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64\",\n      \"pc file directory\": \"/project/.openblas\"\n    },\n    \"lapack\": {\n      \"name\": \"scipy-openblas\",\n      \"found\": true,\n      \"version\": \"0.3.34.237.2\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/opt/_internal/cpython-3.14.10/lib/python3.14/site-packages/scipy_openblas64/include\",\n      \"lib directory\": \"/opt/_internal/cpython-3.14.10/lib/python3.14/site-packages/scipy_openblas64/lib\",\n      \"openblas configuration\": \"OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=64\",\n      \"pc file directory\": \"/project/.openblas\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"/tmp/build-env-k5w_ds7z/bin/python\",\n    \"version\": \"3.14\"\n  },\n  \"SIMD Extensions\": {\n    \"baseline\": [\n      \"X86_V2\"\n    ],\n    \"found\": [\n      \"X86_V3\"\n    ],\n    \"not found\": [\n      \"X86_V4\",\n      \"AVX512_ICL\",\n      \"AVX512_SPR\"\n    ]\n  }\n}",
+    "scipy_show_config": "{\n  \"Compilers\": {\n    \"c\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"15.3.0\",\n      \"commands\": \"x86_64-conda-linux-gnu-cc\",\n      \"args\": \"-march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -fno-merge-constants, -isystem, /home/rixuko/.conda/envs/latest-314/include, -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/work=/usr/local/src/conda/-, -fdebug-prefix-map=/home/rixuko/.conda/envs/latest-314=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/latest-314/include\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/latest-314/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/latest-314/lib, -L/home/rixuko/.conda/envs/latest-314/lib, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -fno-merge-constants, -isystem, /home/rixuko/.conda/envs/latest-314/include, -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/work=/usr/local/src/conda/-, -fdebug-prefix-map=/home/rixuko/.conda/envs/latest-314=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/latest-314/include\"\n    },\n    \"cython\": {\n      \"name\": \"cython\",\n      \"linker\": \"cython\",\n      \"version\": \"3.3.1\",\n      \"commands\": \"cython\"\n    },\n    \"c++\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"15.3.0\",\n      \"commands\": \"x86_64-conda-linux-gnu-c++\",\n      \"args\": \"-fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -fno-merge-constants, -isystem, /home/rixuko/.conda/envs/latest-314/include, -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/work=/usr/local/src/conda/-, -fdebug-prefix-map=/home/rixuko/.conda/envs/latest-314=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/latest-314/include\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/latest-314/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/latest-314/lib, -L/home/rixuko/.conda/envs/latest-314/lib, -fvisibility-inlines-hidden, -fmessage-length=0, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -fno-merge-constants, -isystem, /home/rixuko/.conda/envs/latest-314/include, -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/work=/usr/local/src/conda/-, -fdebug-prefix-map=/home/rixuko/.conda/envs/latest-314=/usr/local/src/conda-prefix, -DNDEBUG, -D_FORTIFY_SOURCE=2, -O2, -isystem, /home/rixuko/.conda/envs/latest-314/include\"\n    },\n    \"fortran\": {\n      \"name\": \"gcc\",\n      \"linker\": \"ld.bfd\",\n      \"version\": \"15.3.0\",\n      \"commands\": \"x86_64-conda-linux-gnu-gfortran\",\n      \"args\": \"-march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -fno-merge-constants, -isystem, /home/rixuko/.conda/envs/latest-314/include, -I/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/build_env/include, -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/work=/usr/local/src/conda/-, -fdebug-prefix-map=/home/rixuko/.conda/envs/latest-314=/usr/local/src/conda-prefix\",\n      \"linker args\": \"-Wl,-O2, -Wl,--sort-common, -Wl,--as-needed, -Wl,-z,relro, -Wl,-z,now, -Wl,--disable-new-dtags, -Wl,--gc-sections, -Wl,--allow-shlib-undefined, -Wl,-rpath,/home/rixuko/.conda/envs/latest-314/lib, -Wl,-rpath-link,/home/rixuko/.conda/envs/latest-314/lib, -L/home/rixuko/.conda/envs/latest-314/lib, -march=nocona, -mtune=haswell, -ftree-vectorize, -fPIC, -fstack-protector-strong, -fno-plt, -O2, -ffunction-sections, -pipe, -fno-merge-constants, -isystem, /home/rixuko/.conda/envs/latest-314/include, -I/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/build_env/include, -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/bld/rattler-build_scipy-split_1795136047/work=/usr/local/src/conda/-, -fdebug-prefix-map=/home/rixuko/.conda/envs/latest-314=/usr/local/src/conda-prefix\"\n    },\n    \"pythran\": {\n      \"version\": \"0.19.0\",\n      \"include directory\": \"../../host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl/lib/python3.14/site-packages/pythran\"\n    }\n  },\n  \"Machine Information\": {\n    \"host\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    },\n    \"build\": {\n      \"cpu\": \"x86_64\",\n      \"family\": \"x86_64\",\n      \"endian\": \"little\",\n      \"system\": \"linux\"\n    },\n    \"cross-compiled\": false\n  },\n  \"Build Dependencies\": {\n    \"blas\": {\n      \"name\": \"blas\",\n      \"found\": true,\n      \"version\": \"3.9.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/home/rixuko/.conda/envs/latest-314/include\",\n      \"lib directory\": \"/home/rixuko/.conda/envs/latest-314/lib\",\n      \"openblas configuration\": \"unknown\",\n      \"pc file directory\": \"/home/rixuko/.conda/envs/latest-314/lib/pkgconfig\",\n      \"has ilp64\": false,\n      \"cython blas ilp64\": false\n    },\n    \"lapack\": {\n      \"name\": \"lapack\",\n      \"found\": true,\n      \"version\": \"3.9.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/home/rixuko/.conda/envs/latest-314/include\",\n      \"lib directory\": \"/home/rixuko/.conda/envs/latest-314/lib\",\n      \"openblas configuration\": \"unknown\",\n      \"pc file directory\": \"/home/rixuko/.conda/envs/latest-314/lib/pkgconfig\",\n      \"has ilp64\": false\n    },\n    \"pybind11\": {\n      \"name\": \"pybind11\",\n      \"version\": \"3.1.0\",\n      \"detection method\": \"pkgconfig\",\n      \"include directory\": \"/home/rixuko/.conda/envs/latest-314/include\"\n    }\n  },\n  \"Python Information\": {\n    \"path\": \"/home/rixuko/.conda/envs/latest-314/bin/python\",\n    \"version\": \"3.14\"\n  }\n}",
+    "numba_info": {
+      "available": true,
+      "threading_layer_config": "default",
+      "threading_layer_active": "omp",
+      "num_threads": 8,
+      "disable_intel_svml": false,
+      "libsvml_in_env": false,
+      "libsvml_paths": []
+    },
+    "env_vars": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMBA_NUM_THREADS": null,
+      "NUMBA_THREADING_LAYER": null,
+      "MKL_DYNAMIC": null,
+      "OMP_PROC_BIND": null,
+      "PYTHON_JIT": "0",
+      "NUMBA_CACHE": "0"
+    },
+    "python_jit": {
+      "available": true,
+      "enabled": false
+    },
+    "hardware": {
+      "uname": "Linux magi 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux",
+      "lscpu": {
+        "Architecture": "x86_64",
+        "CPU(s)": "8",
+        "Model name": "Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz",
+        "Thread(s) per core": "2",
+        "Core(s) per socket": "4",
+        "Socket(s)": "1",
+        "CPU max MHz": "4200.0000",
+        "CPU min MHz": "800.0000",
+        "simd_flags": [
+          "sse4_2",
+          "avx",
+          "avx2",
+          "fma"
+        ],
+        "L1d cache": "128 KiB (4 instances)",
+        "L1i cache": "128 KiB (4 instances)",
+        "L2 cache": "1 MiB (4 instances)",
+        "L3 cache": "8 MiB (1 instance)"
+      },
+      "governors": [
+        "performance"
+      ],
+      "turbo_boost": "on",
+      "loadavg": [
+        2.191,
+        1.028,
+        0.718
+      ]
+    },
+    "libs_cargadas": [
+      "/home/rixuko/.conda/envs/latest-314/lib/libgomp.so.1.0.0",
+      "/home/rixuko/.conda/envs/latest-314/lib/libopenblasp-r0.3.34.so",
+      "/home/rixuko/.local/lib/python3.14/site-packages/numpy.libs/libscipy_openblas64_-4b78795a.so"
+    ],
+    "variant": "ootb",
+    "rotation_plan": {
+      "g1_g3": {
+        "1": [
+          "D",
+          "A",
+          "B",
+          "C"
+        ],
+        "2": [
+          "B",
+          "D",
+          "C",
+          "A"
+        ],
+        "3": [
+          "C",
+          "A",
+          "D",
+          "B"
+        ],
+        "4": [
+          "A",
+          "C",
+          "B",
+          "D"
+        ],
+        "5": [
+          "D",
+          "C",
+          "B",
+          "A"
+        ],
+        "6": [
+          "B",
+          "D",
+          "A",
+          "C"
+        ],
+        "7": [
+          "B",
+          "A",
+          "C",
+          "D"
+        ]
+      },
+      "g2": {
+        "1": [
+          "A",
+          "B",
+          "C"
+        ],
+        "2": [
+          "B",
+          "C",
+          "A"
+        ],
+        "3": [
+          "C",
+          "A",
+          "B"
+        ],
+        "4": [
+          "A",
+          "C",
+          "B"
+        ],
+        "5": [
+          "C",
+          "B",
+          "A"
+        ],
+        "6": [
+          "B",
+          "A",
+          "C"
+        ],
+        "7": [
+          "C",
+          "A",
+          "B"
+        ]
+      }
+    }
+  },
+  "results": {
+    "np_matmul": {
+      "group": 3,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        3.037476,
+        3.085556,
+        3.013355,
+        3.073822,
+        2.994538,
+        2.968884,
+        3.03001
+      ],
+      "median": 3.03001,
+      "mean": 3.029092,
+      "stdev": 0.041486,
+      "min": 2.968884,
+      "max": 3.085556,
+      "q1": 3.003946,
+      "q3": 3.055649,
+      "iqr": 0.051703,
+      "cv": 0.013696,
+      "unit": "s",
+      "size": "6000x6000 float64",
+      "checksum": 54014313191.82995,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995,
+        54014313191.82995
+      ],
+      "temp_c_before": [
+        53.0,
+        52.0,
+        52.0,
+        51.0,
+        52.0,
+        52.0,
+        52.0
+      ],
+      "temp_c_after": [
+        64.0,
+        65.0,
+        64.0,
+        64.0,
+        64.0,
+        66.0,
+        63.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1637.4,
+          "max": 4197.1
+        },
+        {
+          "mean": 2049.9,
+          "max": 4198.1
+        },
+        {
+          "mean": 1224.4,
+          "max": 4195.1
+        },
+        {
+          "mean": 1637.3,
+          "max": 4200.0
+        },
+        {
+          "mean": 2862.6,
+          "max": 4102.8
+        },
+        {
+          "mean": 3254.7,
+          "max": 4198.2
+        },
+        {
+          "mean": 2865.3,
+          "max": 4195.5
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 4000.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 4000.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 4000.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 3600.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 4000.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 4000.0,
+          "max": 4000.0
+        },
+        {
+          "mean": 4000.0,
+          "max": 4000.0
+        }
+      ],
+      "jit_compile_s": null,
+      "jit_compile_s_reps": null,
+      "warmup_s": 3.031383,
+      "extra": {
+        "n": 6000,
+        "flops": 432000000000
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 4,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 3.037476,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 53.0,
+          "temp_c_after": 64.0,
+          "freq_mhz_before": {
+            "mean": 1637.4,
+            "max": 4197.1
+          },
+          "freq_mhz_after": {
+            "mean": 4000.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 3.037588,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:37:25.407262+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 3.085556,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 52.0,
+          "temp_c_after": 65.0,
+          "freq_mhz_before": {
+            "mean": 2049.9,
+            "max": 4198.1
+          },
+          "freq_mhz_after": {
+            "mean": 4000.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 3.088788,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:39:36.451677+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 3.013355,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 52.0,
+          "temp_c_after": 64.0,
+          "freq_mhz_before": {
+            "mean": 1224.4,
+            "max": 4195.1
+          },
+          "freq_mhz_after": {
+            "mean": 4000.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 3.016286,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:41:22.354031+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 3.073822,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 51.0,
+          "temp_c_after": 64.0,
+          "freq_mhz_before": {
+            "mean": 1637.3,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 3600.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 3.080951,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:44:15.227142+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 34.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 2.994538,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 52.0,
+          "temp_c_after": 64.0,
+          "freq_mhz_before": {
+            "mean": 2862.6,
+            "max": 4102.8
+          },
+          "freq_mhz_after": {
+            "mean": 4000.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 2.995719,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:46:49.001193+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 4,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 2.968884,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 52.0,
+          "temp_c_after": 66.0,
+          "freq_mhz_before": {
+            "mean": 3254.7,
+            "max": 4198.2
+          },
+          "freq_mhz_after": {
+            "mean": 4000.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 2.965955,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:50:04.891183+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 36.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 3.03001,
+          "size": "6000x6000 float64",
+          "checksum": 54014313191.82995,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 52.0,
+          "temp_c_after": 63.0,
+          "freq_mhz_before": {
+            "mean": 2865.3,
+            "max": 4195.5
+          },
+          "freq_mhz_after": {
+            "mean": 4000.0,
+            "max": 4000.0
+          },
+          "jit_compile_s": null,
+          "warmup_s": 3.031383,
+          "extra": {
+            "n": 6000,
+            "flops": 432000000000
+          },
+          "timestamp_utc": "2026-11-29T22:52:14.013846+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        }
+      ]
+    },
+    "nb_raycast": {
+      "group": 2,
+      "heavy_mt": true,
+      "status": "ok",
+      "reason": null,
+      "error": null,
+      "reps": [
+        0.983684,
+        0.984933,
+        0.988359,
+        0.988167,
+        0.983339,
+        0.983866,
+        0.984037
+      ],
+      "median": 0.984037,
+      "mean": 0.985198,
+      "stdev": 0.00215,
+      "min": 0.983339,
+      "max": 0.988359,
+      "q1": 0.983775,
+      "q3": 0.98655,
+      "iqr": 0.002775,
+      "cv": 0.002183,
+      "unit": "s",
+      "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+      "checksum": 956166055.6714256,
+      "checksum_kind": "sum_float64",
+      "checksums": [
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256,
+        956166055.6714256
+      ],
+      "temp_c_before": [
+        52.0,
+        53.0,
+        54.0,
+        53.0,
+        56.0,
+        53.0,
+        54.0
+      ],
+      "temp_c_after": [
+        53.0,
+        54.0,
+        56.0,
+        55.0,
+        56.0,
+        55.0,
+        56.0
+      ],
+      "freq_mhz_before": [
+        {
+          "mean": 1225.0,
+          "max": 4200.0
+        },
+        {
+          "mean": 1225.0,
+          "max": 4200.0
+        },
+        {
+          "mean": 2027.4,
+          "max": 4200.0
+        },
+        {
+          "mean": 3264.4,
+          "max": 4200.0
+        },
+        {
+          "mean": 2463.7,
+          "max": 4204.1
+        },
+        {
+          "mean": 1224.6,
+          "max": 4196.5
+        },
+        {
+          "mean": 1225.0,
+          "max": 4200.0
+        }
+      ],
+      "freq_mhz_after": [
+        {
+          "mean": 4009.7,
+          "max": 4078.0
+        },
+        {
+          "mean": 4023.9,
+          "max": 4190.9
+        },
+        {
+          "mean": 4007.9,
+          "max": 4063.0
+        },
+        {
+          "mean": 4024.0,
+          "max": 4192.3
+        },
+        {
+          "mean": 4021.4,
+          "max": 4171.1
+        },
+        {
+          "mean": 4029.5,
+          "max": 4173.3
+        },
+        {
+          "mean": 4017.0,
+          "max": 4136.4
+        }
+      ],
+      "jit_compile_s": 0.543249,
+      "jit_compile_s_reps": [
+        0.543409,
+        0.541826,
+        0.542959,
+        0.541738,
+        0.546331,
+        0.543249,
+        0.545827
+      ],
+      "warmup_s": 0.990021,
+      "extra": {
+        "rays": 25200000,
+        "nseg": 64,
+        "max_ref_err": 1.4210854715202004e-14
+      },
+      "rounds_detail": [
+        {
+          "round": 1,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.983684,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 52.0,
+          "temp_c_after": 53.0,
+          "freq_mhz_before": {
+            "mean": 1225.0,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 4009.7,
+            "max": 4078.0
+          },
+          "jit_compile_s": 0.543409,
+          "warmup_s": 0.990021,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:38:27.226105+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 34.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 2,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.984933,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 53.0,
+          "temp_c_after": 54.0,
+          "freq_mhz_before": {
+            "mean": 1225.0,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 4023.9,
+            "max": 4190.9
+          },
+          "jit_compile_s": 0.541826,
+          "warmup_s": 0.990353,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:40:37.945625+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 3,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.988359,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 54.0,
+          "temp_c_after": 56.0,
+          "freq_mhz_before": {
+            "mean": 2027.4,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 4007.9,
+            "max": 4063.0
+          },
+          "jit_compile_s": 0.542959,
+          "warmup_s": 0.998157,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:42:48.572102+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 4,
+          "position": 2,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.988167,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 53.0,
+          "temp_c_after": 55.0,
+          "freq_mhz_before": {
+            "mean": 3264.4,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 4024.0,
+            "max": 4192.3
+          },
+          "jit_compile_s": 0.541738,
+          "warmup_s": 0.984851,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:45:41.776275+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 5,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.983339,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 56.0,
+          "temp_c_after": 56.0,
+          "freq_mhz_before": {
+            "mean": 2463.7,
+            "max": 4204.1
+          },
+          "freq_mhz_after": {
+            "mean": 4021.4,
+            "max": 4171.1
+          },
+          "jit_compile_s": 0.546331,
+          "warmup_s": 0.985702,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:47:52.411849+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 6,
+          "position": 3,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.983866,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 53.0,
+          "temp_c_after": 55.0,
+          "freq_mhz_before": {
+            "mean": 1224.6,
+            "max": 4196.5
+          },
+          "freq_mhz_after": {
+            "mean": 4029.5,
+            "max": 4173.3
+          },
+          "jit_compile_s": 0.543249,
+          "warmup_s": 0.990965,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:51:06.716746+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 34.0,
+            "policy": "magi_fixed_15s"
+          }
+        },
+        {
+          "round": 7,
+          "position": 1,
+          "status": "ok",
+          "reason": null,
+          "error": null,
+          "time_s": 0.984037,
+          "size": "30 gen x 120000 poses x 7 rayos = 25200000 rayos, 64 segmentos",
+          "checksum": 956166055.6714256,
+          "checksum_kind": "sum_float64",
+          "temp_c_before": 54.0,
+          "temp_c_after": 56.0,
+          "freq_mhz_before": {
+            "mean": 1225.0,
+            "max": 4200.0
+          },
+          "freq_mhz_after": {
+            "mean": 4017.0,
+            "max": 4136.4
+          },
+          "jit_compile_s": 0.545827,
+          "warmup_s": 0.985151,
+          "extra": {
+            "rays": 25200000,
+            "nseg": 64,
+            "max_ref_err": 1.4210854715202004e-14
+          },
+          "timestamp_utc": "2026-11-29T22:52:56.284814+00:00",
+          "cooldown": {
+            "waited_s": 15.0,
+            "temp_c_after_cooldown": 35.0,
+            "policy": "magi_fixed_15s"
+          }
+        }
+      ]
+    }
+  }
+}
