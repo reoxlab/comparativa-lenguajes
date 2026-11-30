@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "machine": "magi",
+    "cpu": "Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz",
+    "nproc": 8,
+    "ram_gb": 32.5,
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "numba": "0.59.1",
+    "env": "numba-intel",
+    "seed": 12345,
+    "reps": 3,
+    "quick": false,
+    "libs_cargadas": [
+      "/opt/conda/envs/numba-intel/lib/libiomp5.so",
+      "/opt/conda/envs/numba-intel/lib/libmkl_avx2.so.2",
+      "/opt/conda/envs/numba-intel/lib/libmkl_core.so.2",
+      "/opt/conda/envs/numba-intel/lib/libmkl_intel_lp64.so.2",
+      "/opt/conda/envs/numba-intel/lib/libmkl_intel_thread.so.2",
+      "/opt/conda/envs/numba-intel/lib/libmkl_rt.so.2",
+      "/opt/conda/envs/numba-intel/lib/libmkl_vml_avx2.so.2",
+      "/opt/conda/envs/numba-intel/lib/libsvml.so",
+      "/opt/conda/envs/numba-intel/lib/libtbb.so.12.13",
+      "/opt/conda/envs/numba-intel/lib/libtbbmalloc.so.2.13",
+      "/opt/conda/envs/numba-intel/lib/python3.11/site-packages/mkl/_mklinit.cpython-311-x86_64-linux-gnu.so",
+      "/opt/conda/envs/numba-intel/lib/python3.11/site-packages/mkl/_py_mkl_service.cpython-311-x86_64-linux-gnu.so",
+      "/opt/conda/envs/numba-intel/lib/python3.11/site-packages/mkl_fft/_pydfti.cpython-311-x86_64-linux-gnu.so",
+      "/opt/conda/envs/numba-intel/lib/python3.11/site-packages/mkl_umath/_patch.cpython-311-x86_64-linux-gnu.so",
+      "/opt/conda/envs/numba-intel/lib/python3.11/site-packages/mkl_umath/_ufuncs.cpython-311-x86_64-linux-gnu.so",
+      "/opt/conda/envs/numba-intel/lib/python3.11/site-packages/numba/np/ufunc/tbbpool.cpython-311-x86_64-linux-gnu.so"
+    ],
+    "numba_threads": 8
+  },
+  "results": {
+    "a_raycast": {
+      "reps": [
+        1.2312,
+        1.2221,
+        1.2243
+      ],
+      "median": 1.2243,
+      "mean": 1.2258,
+      "stdev": 0.0047,
+      "min": 1.2221,
+      "unit": "s",
+      "size": "30 gen x 200 coches x 600 pasos x 7 rayos = 25200000 rayos, 64 segmentos",
+      "rays": 25200000
+    },
+    "b_trans_fastmath": {
+      "reps": [
+        0.0326,
+        0.0271,
+        0.027
+      ],
+      "median": 0.0271,
+      "mean": 0.0289,
+      "stdev": 0.0032,
+      "min": 0.027,
+      "unit": "s",
+      "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True"
+    },
+    "b_trans_nofastmath": {
+      "reps": [
+        0.0457,
+        0.0456,
+        0.0454
+      ],
+      "median": 0.0456,
+      "mean": 0.0456,
+      "stdev": 0.0001,
+      "min": 0.0454,
+      "unit": "s",
+      "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False"
+    },
+    "c_stencil": {
+      "reps": [
+        0.5279,
+        0.5197,
+        0.5205
+      ],
+      "median": 0.5205,
+      "mean": 0.5227,
+      "stdev": 0.0045,
+      "min": 0.5197,
+      "unit": "s",
+      "size": "malla 4000x4000, 20 iteraciones"
+    },
+    "d_mandelbrot": {
+      "reps": [
+        0.3428,
+        0.342,
+        0.3414
+      ],
+      "median": 0.342,
+      "mean": 0.3421,
+      "stdev": 0.0007,
+      "min": 0.3414,
+      "unit": "s",
+      "size": "4000x3000, maxiter 200",
+      "pixels": 12000000
+    },
+    "e_matmul": {
+      "reps": [
+        1.9575,
+        1.9525,
+        1.9553
+      ],
+      "median": 1.9553,
+      "mean": 1.9551,
+      "stdev": 0.0025,
+      "min": 1.9525,
+      "unit": "s",
+      "size": "6000x6000 float64",
+      "flops": 432000000000
+    },
+    "f_solve": {
+      "reps": [
+        0.5303,
+        0.5285,
+        0.5288
+      ],
+      "median": 0.5288,
+      "mean": 0.5292,
+      "stdev": 0.001,
+      "min": 0.5285,
+      "unit": "s",
+      "size": "5000x5000"
+    },
+    "f_eig": {
+      "reps": [
+        3.0044,
+        3.0103,
+        3.0005
+      ],
+      "median": 3.0044,
+      "mean": 3.0051,
+      "stdev": 0.005,
+      "min": 3.0005,
+      "unit": "s",
+      "size": "2500x2500 eigvals"
+    },
+    "f_svd": {
+      "reps": [
+        2.4114,
+        2.4123,
+        2.4146
+      ],
+      "median": 2.4123,
+      "mean": 2.4128,
+      "stdev": 0.0016,
+      "min": 2.4114,
+      "unit": "s",
+      "size": "3000x2000 svd"
+    },
+    "g_fft2": {
+      "reps": [
+        0.1058,
+        0.1078,
+        0.1071
+      ],
+      "median": 0.1071,
+      "mean": 0.1069,
+      "stdev": 0.001,
+      "min": 0.1058,
+      "unit": "s",
+      "size": "fft2 4096x4096 float64"
+    },
+    "h_sparse_matvec": {
+      "reps": [
+        1.1143,
+        1.0749,
+        1.0773
+      ],
+      "median": 1.0773,
+      "mean": 1.0888,
+      "stdev": 0.0221,
+      "min": 1.0749,
+      "unit": "s",
+      "size": "CSR 200000x200000, 5000000 nnz, 100 matvec por rep"
+    },
+    "h_sparse_spsolve": {
+      "reps": [
+        0.13,
+        0.1376,
+        0.1299
+      ],
+      "median": 0.13,
+      "mean": 0.1325,
+      "stdev": 0.0044,
+      "min": 0.1299,
+      "unit": "s",
+      "size": "Poisson 200x200 = 40000 incognitas, spsolve"
+    },
+    "i_rosenbrock": {
+      "reps": [
+        0.3248,
+        0.3213,
+        0.3195
+      ],
+      "median": 0.3213,
+      "mean": 0.3219,
+      "stdev": 0.0027,
+      "min": 0.3195,
+      "unit": "s",
+      "size": "Rosenbrock n=300, L-BFGS-B"
+    }
+  }
+}
