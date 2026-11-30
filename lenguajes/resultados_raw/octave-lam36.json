@@ -1,0 +1,1 @@
+{"language": "Octave", "lambda": 3.6000000000000001, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [0.0041558742523193359], "iterations": 49, "residual": 1.8105341495821811e+69, "converged": false, "max_abs_err": null, "umax": 157.19105948313475, "umax_exact": null, "checksum": 4327.0700712945882}
