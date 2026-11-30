@@ -1,0 +1,61 @@
+{
+  "variant": "wolfram",
+  "language": "Wolfram",
+  "compiler_env": "Wolfram Engine 15.0.1 (reox)",
+  "flags": "SparseArray + LinearSolve",
+  "loc": 61,
+  "complexity_1_5": 1,
+  "dev_hours_agent": 0.6,
+  "N200": {
+    "lambda": 2.0,
+    "N": 200,
+    "reps": 7,
+    "times_s": [
+      0.001194,
+      0.001139,
+      0.001128,
+      0.001125,
+      0.001117,
+      0.001106,
+      0.001122
+    ],
+    "median_s": 0.001125,
+    "ci95_s": [
+      0.001117,
+      0.001139
+    ],
+    "iterations": 4,
+    "residual": 3.1517011223058944e-12,
+    "converged": true,
+    "max_abs_err": 2.203507072251476e-06,
+    "umax": 0.3289460266095797,
+    "umax_exact": 0.3289524213411136,
+    "checksum": 43.60338388373245
+  },
+  "N2000": {
+    "lambda": 2.0,
+    "N": 2000,
+    "reps": 7,
+    "times_s": [
+      0.151598,
+      0.151975,
+      0.151429,
+      0.153503,
+      0.151845,
+      0.152137,
+      0.150507
+    ],
+    "median_s": 0.151845,
+    "ci95_s": [
+      0.151429,
+      0.152137
+    ],
+    "iterations": 50,
+    "residual": 4.137716835828087e-10,
+    "converged": false,
+    "max_abs_err": 2.2233983987263173e-08,
+    "umax": 0.32895235681739426,
+    "umax_exact": 0.3289524213411136,
+    "checksum": 434.08887301882856
+  }
+}
