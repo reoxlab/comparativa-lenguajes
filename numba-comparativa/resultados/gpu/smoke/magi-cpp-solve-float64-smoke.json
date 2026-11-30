@@ -1,0 +1,25 @@
+{
+  "machine": "magi",
+  "bench": "solve",
+  "variant": "cpp",
+  "dtype": "float64",
+  "size": {"A": [2000, 2000]},
+  "reps": 2,
+  "smoke": true,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": [0.003715151, 0.003651173],
+    "t_compute": [0.042889217, 0.042946560],
+    "t_d2h": [0.000023622, 0.000015047],
+    "t_e2e": [0.046627990, 0.046612780]
+  },
+  "medians_s": {"t_h2d": 0.003683162, "t_compute": 0.042917889, "t_d2h": 0.000019334, "t_e2e": 0.046620385},
+  "warmup_s": 0.113017831,
+  "checksums": {"x_l2": 0.0098625138396704441, "residual_rel": 3.0133315863163273e-17},
+  "versions": {"cuda": "12.9.2", "gpu": "NVIDIA GeForce GTX 1070", "cc": "6.1", "cublas_math_mode": "DEFAULT_MATH"},
+  "extra": {"lwork": 10752},
+  "telemetry": {"pre": "NVIDIA GeForce GTX 1070, 38, 1873 MHz, 3802 MHz, 407 MiB", "post": "NVIDIA GeForce GTX 1070, 42, 1873 MHz, 3802 MHz, 407 MiB"},
+  "governor": "performance",
+  "tf32": "off",
+  "timestamp_utc": "2026-11-30T01:41:50Z"
+}
