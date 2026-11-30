@@ -1,0 +1,35 @@
+=== Numba campaign HAL 2026-11-29T18:48:37-06:00 ===
+DT1 = 0.0010000294934234578 ; DT4 = 0.0010000095982778611
+[temp] max 48C (waited 0s)
+[run] nb-numba-n1024: /home/rixuko/.conda/envs/intel-python/bin/python nbody_numba.py ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-numba-n1024 exit=0 bytes=366
+[temp] max 49C (waited 5s)
+[run] nb-numba-kep1: /home/rixuko/.conda/envs/intel-python/bin/python nbody_numba.py ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-numba-kep1 exit=0 bytes=286
+[temp] max 50C (waited 5s)
+[run] nb-numba-kep4: /home/rixuko/.conda/envs/intel-python/bin/python nbody_numba.py ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-numba-kep4 exit=0 bytes=289
+[temp] max 49C (waited 5s)
+[run] numba-N200: /home/rixuko/.conda/envs/intel-python/bin/python bratu_numba.py 2.0 200 7
+[run] numba-N200 exit=0 bytes=408
+[temp] max 49C (waited 5s)
+[run] numba-N2000: /home/rixuko/.conda/envs/intel-python/bin/python bratu_numba.py 2.0 2000 7
+[run] numba-N2000 exit=0 bytes=447
+[temp] max 50C (waited 5s)
+[run] numba-lam1: /home/rixuko/.conda/envs/intel-python/bin/python bratu_numba.py 1.0 200 1
+[run] numba-lam1 exit=0 bytes=314
+[temp] max 48C (waited 5s)
+[run] numba-lam35: /home/rixuko/.conda/envs/intel-python/bin/python bratu_numba.py 3.5 200 1
+[run] numba-lam35 exit=0 bytes=326
+[temp] max 48C (waited 5s)
+[run] numba-lam36: /home/rixuko/.conda/envs/intel-python/bin/python bratu_numba.py 3.6 200 1
+[run] numba-lam36 exit=0 bytes=296
+=== numba campaign done 2026-11-29T18:49:39-06:00 ===
+-rw-rw-r-- 1 rixuko rixuko 286 Nov 29 18:49 results_raw/nb-numba-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 289 Nov 29 18:49 results_raw/nb-numba-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 366 Nov 29 18:48 results_raw/nb-numba-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 408 Nov 29 18:49 results_raw/numba-N200.json
+-rw-rw-r-- 1 rixuko rixuko 447 Nov 29 18:49 results_raw/numba-N2000.json
+-rw-rw-r-- 1 rixuko rixuko 314 Nov 29 18:49 results_raw/numba-lam1.json
+-rw-rw-r-- 1 rixuko rixuko 326 Nov 29 18:49 results_raw/numba-lam35.json
+-rw-rw-r-- 1 rixuko rixuko 296 Nov 29 18:49 results_raw/numba-lam36.json
