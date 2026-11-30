@@ -1,0 +1,1 @@
+{"language": "Numba", "lambda": 3.6, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [0.00013737300000000001], "iterations": 50, "residual": 5.0770778131645945e+39, "converged": false, "umax": 89.14462064375675, "checksum": 3828.2028183473462, "max_abs_err": null, "umax_exact": null}
