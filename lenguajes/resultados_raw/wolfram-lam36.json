@@ -1,0 +1,18 @@
+{
+	"language":"Wolfram",
+	"lambda":3.6,
+	"N":200,
+	"tol":1.0e-10,
+	"maxit":50,
+	"reps":1,
+	"times_s":[
+		1.3494e-2
+	],
+	"iterations":50,
+	"residual":7.6819032575823585e62,
+	"converged":false,
+	"umax":1.4251820925662375e2,
+	"checksum":4.435766910632268e3,
+	"max_abs_err":null,
+	"umax_exact":null
+}
