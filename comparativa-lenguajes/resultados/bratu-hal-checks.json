@@ -1,0 +1,618 @@
+{
+  "c-gcc": {
+    "lam1": {
+      "language": "C",
+      "lambda": 1,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        8.07500327937305e-06
+      ],
+      "iterations": 3,
+      "residual": 1.6215917497675036e-12,
+      "converged": true,
+      "max_abs_err": 3.5221761221504444e-07,
+      "umax": 0.14053600577328051,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.74422295650516
+    },
+    "lam35": {
+      "language": "C",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.6035977751016617e-05
+      ],
+      "iterations": 7,
+      "residual": 1.315281217273423e-11,
+      "converged": true,
+      "max_abs_err": 0.00015323010183965202,
+      "umax": 1.0852801253769113,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.4685785168816
+    },
+    "lam36": {
+      "language": "C",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.00010975298937410116
+      ],
+      "iterations": 50,
+      "residual": null,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": null,
+      "umax_exact": null,
+      "checksum": null
+    }
+  },
+  "c-icx": {
+    "lam1": {
+      "language": "C",
+      "lambda": 1,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        5.844e-06
+      ],
+      "iterations": 3,
+      "residual": 2.823685729680392e-12,
+      "converged": true,
+      "max_abs_err": 3.52217630950058e-07,
+      "umax": 0.14053600577329875,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.744222956507365
+    },
+    "lam35": {
+      "language": "C",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.2805e-05
+      ],
+      "iterations": 7,
+      "residual": 2.1227020141623143e-11,
+      "converged": true,
+      "max_abs_err": 0.000153230101739954,
+      "umax": 1.0852801253768112,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.46857851686943
+    },
+    "lam36": {
+      "language": "C",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        8.447500000000001e-05
+      ],
+      "iterations": 50,
+      "residual": 3.095465674274697e+76,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": 227.90054879273845,
+      "umax_exact": null,
+      "checksum": 7814.690734964332
+    }
+  },
+  "cpp-gxx": {
+    "lam1": {
+      "language": "C++",
+      "lambda": 1,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        8.248985977843404e-06
+      ],
+      "iterations": 3,
+      "residual": 1.6215917497675036e-12,
+      "converged": true,
+      "max_abs_err": 3.5221761221504444e-07,
+      "umax": 0.14053600577328051,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.74422295650516
+    },
+    "lam35": {
+      "language": "C++",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.6859994502738118e-05
+      ],
+      "iterations": 7,
+      "residual": 1.315281217273423e-11,
+      "converged": true,
+      "max_abs_err": 0.00015323010183965202,
+      "umax": 1.0852801253769113,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.4685785168816
+    },
+    "lam36": {
+      "language": "C++",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.00010810099774971604
+      ],
+      "iterations": 50,
+      "residual": null,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": null,
+      "umax_exact": null,
+      "checksum": null
+    }
+  },
+  "cpp-icpx": {
+    "lam1": {
+      "language": "C++",
+      "lambda": 1,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        6.184e-06
+      ],
+      "iterations": 3,
+      "residual": 2.823685729680392e-12,
+      "converged": true,
+      "max_abs_err": 3.52217630950058e-07,
+      "umax": 0.14053600577329875,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.744222956507365
+    },
+    "lam35": {
+      "language": "C++",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.2407e-05
+      ],
+      "iterations": 7,
+      "residual": 2.1227020141623143e-11,
+      "converged": true,
+      "max_abs_err": 0.000153230101739954,
+      "umax": 1.0852801253768112,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.46857851686943
+    },
+    "lam36": {
+      "language": "C++",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        9.312200000000001e-05
+      ],
+      "iterations": 50,
+      "residual": 3.095465674274697e+76,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": 227.90054879273845,
+      "umax_exact": null,
+      "checksum": 7814.690734964332
+    }
+  },
+  "f-gfortran": {
+    "lam1": {
+      "language": "Fortran",
+      "lambda": 1.0,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        7.86e-06
+      ],
+      "iterations": 3,
+      "residual": 1.6215917497675036e-12,
+      "converged": true,
+      "max_abs_err": 3.5221761221504444e-07,
+      "umax": 0.14053600577328051,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.74422295650516
+    },
+    "lam35": {
+      "language": "Fortran",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.6056e-05
+      ],
+      "iterations": 7,
+      "residual": 1.315281217273423e-11,
+      "converged": true,
+      "max_abs_err": 0.00015323010183965202,
+      "umax": 1.0852801253769113,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.4685785168816
+    },
+    "lam36": {
+      "language": "Fortran",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.000111906
+      ],
+      "iterations": 50,
+      "residual": null,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": null,
+      "umax_exact": null,
+      "checksum": null
+    }
+  },
+  "f-ifx": {
+    "lam1": {
+      "language": "Fortran",
+      "lambda": 1.0,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        6e-06
+      ],
+      "iterations": 3,
+      "residual": 3.1099012254287572e-12,
+      "converged": true,
+      "max_abs_err": 3.5221761560122467e-07,
+      "umax": 0.1405360057732834,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.744222956505308
+    },
+    "lam35": {
+      "language": "Fortran",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.4e-05
+      ],
+      "iterations": 7,
+      "residual": 3.111377822051509e-11,
+      "converged": true,
+      "max_abs_err": 0.00015323010267054293,
+      "umax": 1.0852801253777418,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.46857851698454
+    },
+    "lam36": {
+      "language": "Fortran",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        9.7e-05
+      ],
+      "iterations": 50,
+      "residual": 0.4805740144684014,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": 1.338785999196694,
+      "umax_exact": null,
+      "checksum": 172.29897250791217
+    }
+  },
+  "python": {
+    "lam1": {
+      "language": "Python",
+      "lambda": 1.0,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.000705478
+      ],
+      "iterations": 3,
+      "residual": 1.7466028623402963e-12,
+      "converged": true,
+      "umax": 0.14053600577328004,
+      "checksum": 18.744222956505094,
+      "max_abs_err": 3.5221761174319965e-07,
+      "umax_exact": 0.14053921440047173
+    },
+    "lam35": {
+      "language": "Python",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.0014671500000000002
+      ],
+      "iterations": 7,
+      "residual": 1.1517897746671224e-11,
+      "converged": true,
+      "umax": 1.0852801253770106,
+      "checksum": 140.46857851689393,
+      "max_abs_err": 0.00015323010193890596,
+      "umax_exact": 1.085158947794012
+    },
+    "lam36": {
+      "language": "Python",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.010169708000000001
+      ],
+      "iterations": 49,
+      "residual": 1.6203463420147103e+73,
+      "converged": false,
+      "umax": 166.29041786086455,
+      "checksum": 4064.031308075687,
+      "max_abs_err": null,
+      "umax_exact": null
+    }
+  },
+  "octave": {
+    "lam1": {
+      "language": "Octave",
+      "lambda": 1,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.0003018379211425781
+      ],
+      "iterations": 3,
+      "residual": 2.171596236166806e-12,
+      "converged": true,
+      "max_abs_err": 3.522176107995101e-07,
+      "umax": 0.1405360057732791,
+      "umax_exact": 0.14053921440047173,
+      "checksum": 18.744222956504977
+    },
+    "lam35": {
+      "language": "Octave",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.0006270408630371094
+      ],
+      "iterations": 7,
+      "residual": 1.3923084907219163e-11,
+      "converged": true,
+      "max_abs_err": 0.00015323010183987407,
+      "umax": 1.0852801253769115,
+      "umax_exact": 1.085158947794012,
+      "checksum": 140.4685785168816
+    },
+    "lam36": {
+      "language": "Octave",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.004155874252319336
+      ],
+      "iterations": 49,
+      "residual": 1.810534149582181e+69,
+      "converged": false,
+      "max_abs_err": null,
+      "umax": 157.19105948313475,
+      "umax_exact": null,
+      "checksum": 4327.070071294588
+    }
+  },
+  "cython": {
+    "lam1": {
+      "language": "Cython",
+      "lambda": 1.0,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.2259e-05
+      ],
+      "iterations": 3,
+      "residual": 1.6215917497675036e-12,
+      "converged": true,
+      "umax": 0.14053600577328051,
+      "checksum": 18.744222956505148,
+      "max_abs_err": 3.5221761221504444e-07,
+      "umax_exact": 0.14053921440047173
+    },
+    "lam35": {
+      "language": "Cython",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        2.2488000000000002e-05
+      ],
+      "iterations": 7,
+      "residual": 1.315281217273423e-11,
+      "converged": true,
+      "umax": 1.0852801253769113,
+      "checksum": 140.46857851688156,
+      "max_abs_err": 0.00015323010183965202,
+      "umax_exact": 1.085158947794012
+    },
+    "lam36": {
+      "language": "Cython",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.000154789
+      ],
+      "iterations": 49,
+      "residual": null,
+      "converged": false,
+      "umax": null,
+      "checksum": null,
+      "max_abs_err": null,
+      "umax_exact": null
+    }
+  },
+  "wolfram": {
+    "lam1": {
+      "language": "Wolfram",
+      "lambda": 1.0,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.000909
+      ],
+      "iterations": 3,
+      "residual": 2.3152590955533014e-12,
+      "converged": true,
+      "umax": 0.14053600577327963,
+      "checksum": 18.74422295650504,
+      "max_abs_err": 3.52217611326866e-07,
+      "umax_exact": 0.14053921440047173
+    },
+    "lam35": {
+      "language": "Wolfram",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.00198
+      ],
+      "iterations": 7,
+      "residual": 1.4560797012563853e-11,
+      "converged": true,
+      "umax": 1.0852801253769726,
+      "checksum": 140.46857851688924,
+      "max_abs_err": 0.00015323010190138042,
+      "umax_exact": 1.085158947794012
+    },
+    "lam36": {
+      "language": "Wolfram",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.013494
+      ],
+      "iterations": 50,
+      "residual": 7.6819032575823585e+62,
+      "converged": false,
+      "umax": 142.51820925662375,
+      "checksum": 4435.766910632268,
+      "max_abs_err": null,
+      "umax_exact": null
+    }
+  },
+  "numba": {
+    "lam1": {
+      "language": "Numba",
+      "lambda": 1.0,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        1.3376e-05
+      ],
+      "iterations": 3,
+      "residual": 1.538547067525542e-12,
+      "converged": true,
+      "umax": 0.14053600577327952,
+      "checksum": 18.74422295650502,
+      "max_abs_err": 3.522176112158437e-07,
+      "umax_exact": 0.14053921440047173
+    },
+    "lam35": {
+      "language": "Numba",
+      "lambda": 3.5,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        2.3885000000000003e-05
+      ],
+      "iterations": 7,
+      "residual": 1.7745804825608502e-11,
+      "converged": true,
+      "umax": 1.0852801253769542,
+      "checksum": 140.46857851688685,
+      "max_abs_err": 0.00015323010188250663,
+      "umax_exact": 1.085158947794012
+    },
+    "lam36": {
+      "language": "Numba",
+      "lambda": 3.6,
+      "N": 200,
+      "tol": 1e-10,
+      "maxit": 50,
+      "reps": 1,
+      "times_s": [
+        0.00013737300000000001
+      ],
+      "iterations": 50,
+      "residual": 5.0770778131645945e+39,
+      "converged": false,
+      "umax": 89.14462064375675,
+      "checksum": 3828.2028183473462,
+      "max_abs_err": null,
+      "umax_exact": null
+    }
+  }
+}
