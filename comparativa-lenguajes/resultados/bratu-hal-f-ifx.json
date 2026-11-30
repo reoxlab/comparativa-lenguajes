@@ -1,0 +1,61 @@
+{
+  "variant": "f-ifx",
+  "language": "Fortran",
+  "compiler_env": "ifx oneAPI 2026.1",
+  "flags": "-O3 -xHost",
+  "loc": 158,
+  "complexity_1_5": 3,
+  "dev_hours_agent": 0.1,
+  "N200": {
+    "lambda": 2.0,
+    "N": 200,
+    "reps": 7,
+    "times_s": [
+      9e-06,
+      9e-06,
+      8e-06,
+      9e-06,
+      8e-06,
+      9e-06,
+      8e-06
+    ],
+    "median_s": 9e-06,
+    "ci95_s": [
+      8e-06,
+      9e-06
+    ],
+    "iterations": 4,
+    "residual": 7.1777028765040995e-12,
+    "converged": true,
+    "max_abs_err": 2.203507065312582e-06,
+    "umax": 0.32894602660957284,
+    "umax_exact": 0.3289524213411136,
+    "checksum": 43.60338388373157
+  },
+  "N2000": {
+    "lambda": 2.0,
+    "N": 2000,
+    "reps": 7,
+    "times_s": [
+      0.000986,
+      0.000991,
+      0.000978,
+      0.000973,
+      0.000968,
+      0.00096,
+      0.000961
+    ],
+    "median_s": 0.000973,
+    "ci95_s": [
+      0.000961,
+      0.000986
+    ],
+    "iterations": 50,
+    "residual": 7.682282382724586e-10,
+    "converged": false,
+    "max_abs_err": 2.2234776742013906e-08,
+    "umax": 0.328952356818187,
+    "umax_exact": 0.3289524213411136,
+    "checksum": 434.0888730197733
+  }
+}
