@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "machine": "hal-9000",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz",
+    "nproc": 12,
+    "ram_gb": 20.2,
+    "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+    "python": "3.11.18",
+    "numpy": "2.3.2",
+    "scipy": "1.16.3",
+    "numba": "0.68.1",
+    "env": "numba-normal",
+    "seed": 12345,
+    "reps": 3,
+    "quick": false,
+    "libs_cargadas": [
+      "/opt/conda/envs/numba-normal/lib/libtbb.so.12.20",
+      "/opt/conda/envs/numba-normal/lib/libtbbmalloc.so.2.20",
+      "/opt/conda/envs/numba-normal/lib/python3.11/site-packages/numba/np/ufunc/tbbpool.cpython-311-x86_64-linux-gnu.so"
+    ],
+    "numba_threads": 12
+  },
+  "results": {
+    "a_raycast": {
+      "reps": [
+        0.818,
+        0.8156,
+        0.8174
+      ],
+      "median": 0.8174,
+      "mean": 0.817,
+      "stdev": 0.0013,
+      "min": 0.8156,
+      "unit": "s",
+      "size": "30 gen x 200 coches x 600 pasos x 7 rayos = 25200000 rayos, 64 segmentos",
+      "rays": 25200000
+    },
+    "b_trans_fastmath": {
+      "reps": [
+        0.0641,
+        0.0607,
+        0.0645
+      ],
+      "median": 0.0641,
+      "mean": 0.0631,
+      "stdev": 0.0021,
+      "min": 0.0607,
+      "unit": "s",
+      "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=True"
+    },
+    "b_trans_nofastmath": {
+      "reps": [
+        0.0642,
+        0.0662,
+        0.0652
+      ],
+      "median": 0.0652,
+      "mean": 0.0652,
+      "stdev": 0.001,
+      "min": 0.0642,
+      "unit": "s",
+      "size": "30000000 elementos, sin+cos+exp+sqrt, fastmath=False"
+    },
+    "c_stencil": {
+      "reps": [
+        0.7442,
+        0.7339,
+        0.7354
+      ],
+      "median": 0.7354,
+      "mean": 0.7378,
+      "stdev": 0.0056,
+      "min": 0.7339,
+      "unit": "s",
+      "size": "malla 4000x4000, 20 iteraciones"
+    },
+    "d_mandelbrot": {
+      "reps": [
+        0.2677,
+        0.2781,
+        0.2764
+      ],
+      "median": 0.2764,
+      "mean": 0.2741,
+      "stdev": 0.0055,
+      "min": 0.2677,
+      "unit": "s",
+      "size": "4000x3000, maxiter 200",
+      "pixels": 12000000
+    },
+    "e_matmul": {
+      "reps": [
+        1.5128,
+        1.5149,
+        1.5178
+      ],
+      "median": 1.5149,
+      "mean": 1.5152,
+      "stdev": 0.0025,
+      "min": 1.5128,
+      "unit": "s",
+      "size": "6000x6000 float64",
+      "flops": 432000000000
+    },
+    "f_solve": {
+      "reps": [
+        0.8093,
+        0.7936,
+        0.7891
+      ],
+      "median": 0.7936,
+      "mean": 0.7973,
+      "stdev": 0.0106,
+      "min": 0.7891,
+      "unit": "s",
+      "size": "5000x5000"
+    },
+    "f_eig": {
+      "reps": [
+        5.1117,
+        5.1331,
+        5.1201
+      ],
+      "median": 5.1201,
+      "mean": 5.1216,
+      "stdev": 0.0108,
+      "min": 5.1117,
+      "unit": "s",
+      "size": "2500x2500 eigvals"
+    },
+    "f_svd": {
+      "reps": [
+        5.5941,
+        5.5828,
+        5.5825
+      ],
+      "median": 5.5828,
+      "mean": 5.5865,
+      "stdev": 0.0066,
+      "min": 5.5825,
+      "unit": "s",
+      "size": "3000x2000 svd"
+    },
+    "g_fft2": {
+      "reps": [
+        0.4602,
+        0.4601,
+        0.4604
+      ],
+      "median": 0.4602,
+      "mean": 0.4602,
+      "stdev": 0.0002,
+      "min": 0.4601,
+      "unit": "s",
+      "size": "fft2 4096x4096 float64"
+    },
+    "h_sparse_matvec": {
+      "reps": [
+        0.7295,
+        0.7136,
+        0.7116
+      ],
+      "median": 0.7136,
+      "mean": 0.7182,
+      "stdev": 0.0098,
+      "min": 0.7116,
+      "unit": "s",
+      "size": "CSR 200000x200000, 5000000 nnz, 100 matvec por rep"
+    },
+    "h_sparse_spsolve": {
+      "reps": [
+        0.1113,
+        0.1149,
+        0.1096
+      ],
+      "median": 0.1113,
+      "mean": 0.1119,
+      "stdev": 0.0027,
+      "min": 0.1096,
+      "unit": "s",
+      "size": "Poisson 200x200 = 40000 incognitas, spsolve"
+    },
+    "i_rosenbrock": {
+      "reps": [
+        0.1803,
+        0.1797,
+        0.1807
+      ],
+      "median": 0.1803,
+      "mean": 0.1802,
+      "stdev": 0.0005,
+      "min": 0.1797,
+      "unit": "s",
+      "size": "Rosenbrock n=300, L-BFGS-B"
+    }
+  }
+}
