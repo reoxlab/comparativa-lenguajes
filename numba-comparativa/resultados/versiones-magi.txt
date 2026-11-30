@@ -1,0 +1,80 @@
+=== MAGI 2026-11-29T01:03:59-06:00 ===
+Model name:                              Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+CPU(s) scaling MHz:                      68%
+CPU max MHz:                             4200.0000
+CPU min MHz:                             800.0000
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi       2.2Gi        18Gi        27Mi        10Gi        28Gi
+Linux magi 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+### env numba-normal
+python 3.11.18
+numpy 2.3.2
+scipy 1.16.3
+numba 0.68.1
+libblas                      3.11.0           12_h4a7cf45_openblas   conda-forge
+llvmlite                     0.50.0           py311h1369f55_1        conda-forge
+matplotlib                   3.11.2           py311h968eb38_1        conda-forge
+matplotlib-base              3.11.2           py311hfea5af0_1        conda-forge
+numba                        0.68.1           py311hdfc3925_1        conda-forge
+numpy                        2.3.2            py311h2e04523_2        conda-forge
+python                       3.11.18          h5f976f7_0_cpython     conda-forge
+python-dateutil              4.0.0            pyh5ded981_0           conda-forge
+python-tzdata                2026.6           pyh5ded981_0           conda-forge
+python_abi                   3.11             9_cp311                conda-forge
+scipy                        1.16.3           py311hbe70eeb_2        conda-forge
+tbb                          2023.2.0         haa8c3ee_0             conda-forge
+### env numba-intel
+python 3.11.18
+numpy 1.26.4
+scipy 1.13.1
+numba 0.59.1
+intel-openmp               2024.2.0         intel_981             https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+libblas                    3.9.0            11_linux64_openblas   https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+llvmlite                   0.42.0           py311ha6695c7_1       conda-forge
+mkl                        2024.2.0         intel_663             https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+mkl-service                2.4.1            py311h1e356de_0       https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+numba                      0.59.1           py311h96b013e_0       https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+numpy                      1.26.4           py311h689b997_3       https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+numpy-base                 1.26.4           py311h913173e_3       https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+python                     3.11.18          h5f976f7_0_cpython    conda-forge
+python_abi                 3.11             4_cp311               https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+scipy                      1.13.1           py311h517d4fd_0       conda-forge
+tbb                        2021.13.0        intel_628             https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+tbb4py                     2021.13.0        py311_intel_628       https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/intel
+### env intel-python
+python 3.11.11
+numpy 2.3.2
+scipy 1.16.3
+numba 0.68.1
+intel-openmp                 2025.3.3         intel_30             https://software.repos.intel.com/python/conda
+llvmlite                     0.50.0           py311h1369f55_1      conda-forge
+matplotlib                   3.10.9           py311h38be061_0      conda-forge
+matplotlib-base              3.10.9           py311h0f3be63_0      conda-forge
+mkl                          2025.3.1         intel_8              https://software.repos.intel.com/python/conda
+mkl-service                  2.6.1            py311h12039a3_0      https://software.repos.intel.com/python/conda
+numba                        0.68.1           py311hdfc3925_1      conda-forge
+numpy                        2.3.2            py311h980fb23_7      https://software.repos.intel.com/python/conda
+numpy-base                   2.3.2            py311ha9e1f22_7      https://software.repos.intel.com/python/conda
+python                       3.11.11          he267403_13_cpython  https://software.repos.intel.com/python/conda
+python-dateutil              4.0.0            pyh5ded981_0         conda-forge
+python-tzdata                2026.6           pyh5ded981_0         conda-forge
+python_abi                   3.11             9_cp311              conda-forge
+scipy                        1.16.3           py311h6b9af5e_1      https://software.repos.intel.com/python/conda
+tbb                          2022.3.1         intel_400            https://software.repos.intel.com/python/conda
+tbb4py                       2022.3.1         py311_intel_400      https://software.repos.intel.com/python/conda
+### env numba-normal-059
+python 3.11.18
+numpy 1.26.4
+scipy 1.13.1
+numba 0.59.1
+libblas                    3.11.0           12_h4a7cf45_openblas   conda-forge
+llvmlite                   0.42.0           py311ha6695c7_1        conda-forge
+numba                      0.59.1           py311h96b013e_0        conda-forge
+numpy                      1.26.4           py311h64a7726_0        conda-forge
+python                     3.11.18          h5f976f7_0_cpython     conda-forge
+python_abi                 3.11             9_cp311                conda-forge
+scipy                      1.13.1           py311h517d4fd_0        conda-forge
+tbb                        2023.2.0         haa8c3ee_0             conda-forge
