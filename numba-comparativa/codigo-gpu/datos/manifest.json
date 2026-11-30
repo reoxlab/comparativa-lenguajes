@@ -1,0 +1,265 @@
+{
+  "seed": 12345,
+  "files": {
+    "matmul_camp_A_f64.bin": {
+      "bench": "matmul",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        6000,
+        6000
+      ],
+      "nbytes": 288000000
+    },
+    "matmul_camp_A_f32.bin": {
+      "bench": "matmul",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        6000,
+        6000
+      ],
+      "nbytes": 144000000
+    },
+    "matmul_camp_B_f64.bin": {
+      "bench": "matmul",
+      "tag": "camp",
+      "key": "B",
+      "dtype": "f64",
+      "shape": [
+        6000,
+        6000
+      ],
+      "nbytes": 288000000
+    },
+    "matmul_camp_B_f32.bin": {
+      "bench": "matmul",
+      "tag": "camp",
+      "key": "B",
+      "dtype": "f32",
+      "shape": [
+        6000,
+        6000
+      ],
+      "nbytes": 144000000
+    },
+    "matmul_smoke_A_f64.bin": {
+      "bench": "matmul",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        2000,
+        2000
+      ],
+      "nbytes": 32000000
+    },
+    "matmul_smoke_A_f32.bin": {
+      "bench": "matmul",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        2000,
+        2000
+      ],
+      "nbytes": 16000000
+    },
+    "matmul_smoke_B_f64.bin": {
+      "bench": "matmul",
+      "tag": "smoke",
+      "key": "B",
+      "dtype": "f64",
+      "shape": [
+        2000,
+        2000
+      ],
+      "nbytes": 32000000
+    },
+    "matmul_smoke_B_f32.bin": {
+      "bench": "matmul",
+      "tag": "smoke",
+      "key": "B",
+      "dtype": "f32",
+      "shape": [
+        2000,
+        2000
+      ],
+      "nbytes": 16000000
+    },
+    "solve_camp_A_f64.bin": {
+      "bench": "solve",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        5000,
+        5000
+      ],
+      "nbytes": 200000000
+    },
+    "solve_camp_A_f32.bin": {
+      "bench": "solve",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        5000,
+        5000
+      ],
+      "nbytes": 100000000
+    },
+    "solve_camp_b_f64.bin": {
+      "bench": "solve",
+      "tag": "camp",
+      "key": "b",
+      "dtype": "f64",
+      "shape": [
+        5000
+      ],
+      "nbytes": 40000
+    },
+    "solve_camp_b_f32.bin": {
+      "bench": "solve",
+      "tag": "camp",
+      "key": "b",
+      "dtype": "f32",
+      "shape": [
+        5000
+      ],
+      "nbytes": 20000
+    },
+    "solve_smoke_A_f64.bin": {
+      "bench": "solve",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        2000,
+        2000
+      ],
+      "nbytes": 32000000
+    },
+    "solve_smoke_A_f32.bin": {
+      "bench": "solve",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        2000,
+        2000
+      ],
+      "nbytes": 16000000
+    },
+    "solve_smoke_b_f64.bin": {
+      "bench": "solve",
+      "tag": "smoke",
+      "key": "b",
+      "dtype": "f64",
+      "shape": [
+        2000
+      ],
+      "nbytes": 16000
+    },
+    "solve_smoke_b_f32.bin": {
+      "bench": "solve",
+      "tag": "smoke",
+      "key": "b",
+      "dtype": "f32",
+      "shape": [
+        2000
+      ],
+      "nbytes": 8000
+    },
+    "eigh_camp_A_f64.bin": {
+      "bench": "eigh",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        3000,
+        3000
+      ],
+      "nbytes": 72000000
+    },
+    "eigh_camp_A_f32.bin": {
+      "bench": "eigh",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        3000,
+        3000
+      ],
+      "nbytes": 36000000
+    },
+    "eigh_smoke_A_f64.bin": {
+      "bench": "eigh",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        1000,
+        1000
+      ],
+      "nbytes": 8000000
+    },
+    "eigh_smoke_A_f32.bin": {
+      "bench": "eigh",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        1000,
+        1000
+      ],
+      "nbytes": 4000000
+    },
+    "svd_camp_A_f64.bin": {
+      "bench": "svd",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        3000,
+        2000
+      ],
+      "nbytes": 48000000
+    },
+    "svd_camp_A_f32.bin": {
+      "bench": "svd",
+      "tag": "camp",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        3000,
+        2000
+      ],
+      "nbytes": 24000000
+    },
+    "svd_smoke_A_f64.bin": {
+      "bench": "svd",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f64",
+      "shape": [
+        1000,
+        800
+      ],
+      "nbytes": 6400000
+    },
+    "svd_smoke_A_f32.bin": {
+      "bench": "svd",
+      "tag": "smoke",
+      "key": "A",
+      "dtype": "f32",
+      "shape": [
+        1000,
+        800
+      ],
+      "nbytes": 3200000
+    }
+  }
+}
