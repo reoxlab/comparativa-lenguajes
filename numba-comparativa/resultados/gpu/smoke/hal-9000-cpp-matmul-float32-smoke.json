@@ -1,0 +1,25 @@
+{
+  "machine": "hal-9000",
+  "bench": "matmul",
+  "variant": "cpp",
+  "dtype": "float32",
+  "size": {"A": [2000, 2000]},
+  "reps": 2,
+  "smoke": true,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": [0.005468282, 0.005384718],
+    "t_compute": [0.003351424, 0.003352512],
+    "t_d2h": [0.007089980, 0.004304444],
+    "t_e2e": [0.015909686, 0.013041674]
+  },
+  "medians_s": {"t_h2d": 0.005426500, "t_compute": 0.003351968, "t_d2h": 0.005697212, "t_e2e": 0.014475680},
+  "warmup_s": 0.058122821,
+  "checksums": {"sum": 1999988100.1026611, "fro_norm": 1000185.4349453995},
+  "versions": {"cuda": "12.9.2", "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU", "cc": "8.6", "cublas_math_mode": "DEFAULT_MATH"},
+  "extra": {"lwork": 0},
+  "telemetry": {"pre": "NVIDIA GeForce RTX 3050 Laptop GPU, 45, 1935 MHz, 6001 MHz, 175 MiB", "post": "NVIDIA GeForce RTX 3050 Laptop GPU, 46, 1935 MHz, 6001 MHz, 175 MiB"},
+  "governor": "performance",
+  "tf32": "off",
+  "timestamp_utc": "2026-11-30T01:46:10Z"
+}
