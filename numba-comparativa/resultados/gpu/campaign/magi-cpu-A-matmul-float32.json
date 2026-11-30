@@ -1,0 +1,81 @@
+{
+  "machine": "magi",
+  "bench": "matmul",
+  "variant": "cpu-A",
+  "dtype": "float32",
+  "size": {
+    "A": [
+      6000,
+      6000
+    ],
+    "B": [
+      6000,
+      6000
+    ]
+  },
+  "reps": 7,
+  "smoke": false,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": null,
+    "t_compute": [
+      0.9752652290044352,
+      0.9735183250159025,
+      0.9753990810131654,
+      0.976945029979106,
+      0.9738140869885683,
+      0.9746728630270809,
+      0.9738026739796624
+    ],
+    "t_d2h": null,
+    "t_e2e": [
+      0.9752652290044352,
+      0.9735183250159025,
+      0.9753990810131654,
+      0.976945029979106,
+      0.9738140869885683,
+      0.9746728630270809,
+      0.9738026739796624
+    ]
+  },
+  "medians_s": {
+    "t_h2d": null,
+    "t_compute": 0.9746728630270809,
+    "t_d2h": null,
+    "t_e2e": 0.9746728630270809
+  },
+  "warmup_s": 0.9789293630165048,
+  "checksums": {
+    "sum": 54014313193.00488,
+    "fro_norm": 9002968.74853691
+  },
+  "versions": {
+    "numpy": "2.3.2",
+    "scipy": "1.16.3",
+    "blas": {
+      "name": "mkl-dynamic-ilp64-iomp",
+      "found": true,
+      "version": "2025.3",
+      "detection method": "pkgconfig",
+      "include directory": "/home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../include",
+      "lib directory": "/home/rixuko/.conda/envs/intel-python/lib/pkgconfig/../../lib",
+      "openblas configuration": "unknown",
+      "pc file directory": "/home/rixuko/.conda/envs/intel-python/lib/pkgconfig"
+    }
+  },
+  "extra": {
+    "threads_env": {
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "NUMBA_NUM_THREADS": "4"
+    }
+  },
+  "telemetry": {
+    "pre": null,
+    "post": null
+  },
+  "governor": "performance",
+  "tf32": "n/a",
+  "timestamp_utc": "2026-11-30T02:05:04Z"
+}
