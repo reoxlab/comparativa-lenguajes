@@ -1,0 +1,1 @@
+{"language": "C", "lambda": 3.5, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [1.6035977751016617e-05], "iterations": 7, "residual": 1.315281217273423e-11, "converged": true, "max_abs_err": 0.00015323010183965202, "umax": 1.0852801253769113, "umax_exact": 1.085158947794012, "checksum": 140.46857851688159}
