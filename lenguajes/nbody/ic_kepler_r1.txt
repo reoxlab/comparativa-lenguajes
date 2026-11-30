@@ -1,0 +1,4 @@
+# Kepler r=1: circular, omega=1, T=2*pi, eps=0 en la corrida
+# N=2 G=1.0 eps=0.01 seed=12345
+0.5 -0.5 0 0 0 -0.5 0
+0.5 0.5 0 0 0 0.5 0
