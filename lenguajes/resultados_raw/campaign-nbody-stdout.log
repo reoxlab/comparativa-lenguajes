@@ -1,0 +1,128 @@
+=== N-body campaign HAL 2026-11-29T18:13:59-06:00 ===
+DT1 (2pi/6283) = 0.0010000294934234578 ; DT4 (16pi/50265) = 0.0010000095982778611
+[build] nbody-c-gcc: gcc -O3 -march=native -o nbody-c-gcc nbody.c -lm
+[build] nbody-c-gcc OK
+[build] nbody-c-icx: icx -O3 -xHost -o nbody-c-icx nbody.c -lm
+[build] nbody-c-icx OK
+[build] nbody-cpp-gxx: g++ -O3 -march=native -o nbody-cpp-gxx nbody.cpp
+[build] nbody-cpp-gxx OK
+[build] nbody-cpp-icpx: icpx -O3 -xHost -o nbody-cpp-icpx nbody.cpp
+[build] nbody-cpp-icpx OK
+[build] nbody-f-gfortran: gfortran -O3 -march=native -o nbody-f-gfortran nbody.f90
+[build] nbody-f-gfortran OK
+[build] nbody-f-ifx: ifx -O3 -xHost -o nbody-f-ifx nbody.f90
+[build] nbody-f-ifx OK
+[build] nbody-cython: env CC=gcc CFLAGS=-O3 -march=native /home/rixuko/.conda/envs/intel-python/bin/python setup_nbody.py build_ext --inplace
+[build] nbody-cython OK
+[temp] max 51C (waited 5s)
+[run] nb-c-gcc-n1024: ./nbody-c-gcc ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-c-gcc-n1024 exit=0 bytes=392
+[temp] max 53C (waited 5s)
+[run] nb-c-gcc-kep1: ./nbody-c-gcc ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-c-gcc-kep1 exit=0 bytes=290
+[temp] max 52C (waited 0s)
+[run] nb-c-gcc-kep4: ./nbody-c-gcc ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-c-gcc-kep4 exit=0 bytes=296
+[temp] max 53C (waited 0s)
+[run] nb-c-icx-n1024: ./nbody-c-icx ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-c-icx-n1024 exit=0 bytes=366
+[temp] max 53C (waited 5s)
+[run] nb-c-icx-kep1: ./nbody-c-icx ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-c-icx-kep1 exit=0 bytes=292
+[temp] max 53C (waited 0s)
+[run] nb-c-icx-kep4: ./nbody-c-icx ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-c-icx-kep4 exit=0 bytes=295
+[temp] max 53C (waited 0s)
+[run] nb-cpp-gxx-n1024: ./nbody-cpp-gxx ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-cpp-gxx-n1024 exit=0 bytes=394
+[temp] max 53C (waited 5s)
+[run] nb-cpp-gxx-kep1: ./nbody-cpp-gxx ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-cpp-gxx-kep1 exit=0 bytes=294
+[temp] max 53C (waited 0s)
+[run] nb-cpp-gxx-kep4: ./nbody-cpp-gxx ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-cpp-gxx-kep4 exit=0 bytes=298
+[temp] max 53C (waited 0s)
+[run] nb-cpp-icpx-n1024: ./nbody-cpp-icpx ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-cpp-icpx-n1024 exit=0 bytes=375
+[temp] max 53C (waited 5s)
+[run] nb-cpp-icpx-kep1: ./nbody-cpp-icpx ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-cpp-icpx-kep1 exit=0 bytes=283
+[temp] max 53C (waited 0s)
+[run] nb-cpp-icpx-kep4: ./nbody-cpp-icpx ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-cpp-icpx-kep4 exit=0 bytes=297
+[temp] max 53C (waited 0s)
+[run] nb-f-gfortran-n1024: ./nbody-f-gfortran ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-f-gfortran-n1024 exit=0 bytes=495
+[temp] max 54C (waited 5s)
+[run] nb-f-gfortran-kep1: ./nbody-f-gfortran ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-f-gfortran-kep1 exit=0 bytes=356
+[temp] max 53C (waited 0s)
+[run] nb-f-gfortran-kep4: ./nbody-f-gfortran ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-f-gfortran-kep4 exit=0 bytes=357
+[temp] max 53C (waited 0s)
+[run] nb-f-ifx-n1024: ./nbody-f-ifx ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-f-ifx-n1024 exit=0 bytes=495
+[temp] max 54C (waited 10s)
+[run] nb-f-ifx-kep1: ./nbody-f-ifx ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-f-ifx-kep1 exit=0 bytes=356
+[temp] max 53C (waited 0s)
+[run] nb-f-ifx-kep4: ./nbody-f-ifx ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-f-ifx-kep4 exit=0 bytes=357
+[temp] max 53C (waited 0s)
+[run] nb-python-n1024: /home/rixuko/.conda/envs/intel-python/bin/python nbody.py ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-python-n1024 exit=0 bytes=363
+[temp] max 53C (waited 5s)
+[run] nb-python-kep1: /home/rixuko/.conda/envs/intel-python/bin/python nbody.py ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-python-kep1 exit=0 bytes=288
+[temp] max 53C (waited 0s)
+[run] nb-python-kep4: /home/rixuko/.conda/envs/intel-python/bin/python nbody.py ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-python-kep4 exit=0 bytes=291
+[temp] max 53C (waited 5s)
+[run] nb-octave-n1024: octave --no-gui --quiet nbody.m ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-octave-n1024 exit=0 bytes=399
+[temp] max 54C (waited 15s)
+[run] nb-octave-kep1: octave --no-gui --quiet nbody.m ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-octave-kep1 exit=0 bytes=294
+[temp] max 54C (waited 5s)
+[run] nb-octave-kep4: octave --no-gui --quiet nbody.m ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-octave-kep4 exit=0 bytes=298
+[temp] max 54C (waited 10s)
+[run] nb-cython-n1024: /home/rixuko/.conda/envs/intel-python/bin/python nbody_cy_run.py ic_n1024.txt 0.01 0.001 1000 7
+[run] nb-cython-n1024 exit=0 bytes=369
+[temp] max 54C (waited 10s)
+[run] nb-cython-kep1: /home/rixuko/.conda/envs/intel-python/bin/python nbody_cy_run.py ic_kepler_r1.txt 0 0.0010000294934234578 6283 1
+[run] nb-cython-kep1 exit=0 bytes=299
+[temp] max 54C (waited 0s)
+[run] nb-cython-kep4: /home/rixuko/.conda/envs/intel-python/bin/python nbody_cy_run.py ic_kepler_r4.txt 0 0.0010000095982778611 50265 1
+[run] nb-cython-kep4 exit=0 bytes=290
+=== nbody campaign done 2026-11-29T18:32:00-06:00 ===
+-rw-rw-r-- 1 rixuko rixuko 290 Nov 29 18:14 results_raw/nb-c-gcc-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 296 Nov 29 18:14 results_raw/nb-c-gcc-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 392 Nov 29 18:14 results_raw/nb-c-gcc-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 292 Nov 29 18:14 results_raw/nb-c-icx-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 295 Nov 29 18:14 results_raw/nb-c-icx-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 366 Nov 29 18:14 results_raw/nb-c-icx-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 294 Nov 29 18:15 results_raw/nb-cpp-gxx-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 298 Nov 29 18:15 results_raw/nb-cpp-gxx-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 394 Nov 29 18:14 results_raw/nb-cpp-gxx-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 283 Nov 29 18:15 results_raw/nb-cpp-icpx-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 297 Nov 29 18:15 results_raw/nb-cpp-icpx-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 375 Nov 29 18:15 results_raw/nb-cpp-icpx-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 299 Nov 29 18:31 results_raw/nb-cython-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 290 Nov 29 18:32 results_raw/nb-cython-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 369 Nov 29 18:31 results_raw/nb-cython-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 356 Nov 29 18:15 results_raw/nb-f-gfortran-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 357 Nov 29 18:15 results_raw/nb-f-gfortran-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 495 Nov 29 18:15 results_raw/nb-f-gfortran-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 356 Nov 29 18:16 results_raw/nb-f-ifx-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 357 Nov 29 18:16 results_raw/nb-f-ifx-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 495 Nov 29 18:15 results_raw/nb-f-ifx-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 294 Nov 29 18:31 results_raw/nb-octave-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 298 Nov 29 18:31 results_raw/nb-octave-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 399 Nov 29 18:30 results_raw/nb-octave-n1024.json
+-rw-rw-r-- 1 rixuko rixuko 288 Nov 29 18:23 results_raw/nb-python-kep1.json
+-rw-rw-r-- 1 rixuko rixuko 291 Nov 29 18:23 results_raw/nb-python-kep4.json
+-rw-rw-r-- 1 rixuko rixuko 363 Nov 29 18:23 results_raw/nb-python-n1024.json
+-rw-r--r-- 1 rixuko rixuko 290 Nov 29 18:12 results_raw/nb-wolfram-kep1.json
+-rw-r--r-- 1 rixuko rixuko 295 Nov 29 18:12 results_raw/nb-wolfram-kep4.json
+-rw-r--r-- 1 rixuko rixuko 273 Nov 29 18:12 results_raw/nb-wolfram-n1024x20.json
