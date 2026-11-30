@@ -1,0 +1,1 @@
+{"language": "Fortran", "lambda":  3.5000000000000000E+000, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [ 1.4000000000000000E-005], "iterations": 7, "residual":  3.1113778220515087E-011, "converged": true, "max_abs_err":  1.5323010267054293E-004, "umax":  1.0852801253777418E+000, "umax_exact":  1.0851589477940120E+000, "checksum":  1.4046857851698454E+002}
