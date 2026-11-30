@@ -1,0 +1,1850 @@
+=== CAMPANA V2 HAL inicio 2026-11-29T20:46:02Z ===
+[14:46:03] === Iniciando pasada 'base' | machine=hal (fisicos=6) | envs=['A', 'B', 'C', 'D'] | benches=18 | reps=7 | variant=base | threads=physical | jit=off | smoke=False | cooldown=True ===
+[14:46:03] --- Ronda 1/7 | orden G1/G3=['D', 'A', 'B', 'C'] | orden G2=['A', 'B', 'C'] ---
+[14:46:03] [1/469] R1 pos=1 | D (nogil-314t) | py_nbody (G1)
+[14:46:09]   -> OK 4.4401s | chk=-0.0005389275524372891 | T=65.0->84.0C
+[14:46:09] [2/469] R1 pos=2 | A (intel-python) | py_nbody (G1)
+[14:46:14]   -> OK 3.5827s | chk=-0.0005389275524372891 | T=66.0->83.0C
+[14:46:14] [3/469] R1 pos=3 | B (stock-311) | py_nbody (G1)
+[14:46:19]   -> OK 3.6059s | chk=-0.0005389275524372891 | T=72.0->89.0C
+[14:46:19] [4/469] R1 pos=4 | C (latest-314) | py_nbody (G1)
+[14:46:23]   -> OK 3.0832s | chk=-0.0005389275524372891 | T=66.0->86.0C
+[14:46:23] [5/469] R1 pos=1 | D (nogil-314t) | py_mandelbrot (G1)
+[14:46:26]   -> OK 0.9908s | chk=10284689 | T=69.0->69.0C
+[14:46:26] [6/469] R1 pos=2 | A (intel-python) | py_mandelbrot (G1)
+[14:46:28]   -> OK 0.7880s | chk=10284689 | T=62.0->62.0C
+[14:46:28] [7/469] R1 pos=3 | B (stock-311) | py_mandelbrot (G1)
+[14:46:30]   -> OK 0.7903s | chk=10284689 | T=66.0->66.0C
+[14:46:30] [8/469] R1 pos=4 | C (latest-314) | py_mandelbrot (G1)
+[14:46:32]   -> OK 0.6966s | chk=10284689 | T=63.0->63.0C
+[14:46:32] [9/469] R1 pos=1 | D (nogil-314t) | py_spectral_norm (G1)
+[14:46:35]   -> OK 1.6534s | chk=1.2742241313642397 | T=61.0->78.0C
+[14:46:35] [10/469] R1 pos=2 | A (intel-python) | py_spectral_norm (G1)
+[14:46:38]   -> OK 1.6120s | chk=1.2742241313642397 | T=61.0->90.0C
+[14:46:38] [11/469] R1 pos=3 | B (stock-311) | py_spectral_norm (G1)
+[14:46:41]   -> OK 1.7544s | chk=1.2742241313642397 | T=69.0->95.0C
+[14:46:41] [12/469] R1 pos=4 | C (latest-314) | py_spectral_norm (G1)
+[14:46:44]   -> OK 1.4132s | chk=1.2742241313642397 | T=67.0->99.0C
+[14:46:44] [13/469] R1 pos=1 | D (nogil-314t) | py_raytrace_oo (G1)
+[14:46:46]   -> OK 0.2391s | chk=77170.84088696093 | T=68.0->68.0C
+[14:46:46] [14/469] R1 pos=2 | A (intel-python) | py_raytrace_oo (G1)
+[14:46:48]   -> OK 0.2241s | chk=77170.84088696093 | T=68.0->68.0C
+[14:46:48] [15/469] R1 pos=3 | B (stock-311) | py_raytrace_oo (G1)
+[14:46:49]   -> OK 0.2329s | chk=77170.84088696093 | T=75.0->75.0C
+[14:46:49] [16/469] R1 pos=4 | C (latest-314) | py_raytrace_oo (G1)
+[14:46:51]   -> OK 0.1793s | chk=77170.84088696093 | T=70.0->70.0C
+[14:46:51] [17/469] R1 pos=1 | A (intel-python) | nb_raycast (G2)
+[14:46:56]   -> OK 1.2711s | chk=956166055.6714256 | T=78.0->60.0C
+[14:46:56]   cooldown [hal]: inicio T=60.0 C (meta <55.0 C o max 45 s)
+[14:47:01]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:47:01] [18/469] R1 pos=2 | B (stock-311) | nb_raycast (G2)
+[14:47:05]   -> OK 0.8781s | chk=956166055.6714256 | T=68.0->79.0C
+[14:47:05]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[14:47:10]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:47:10] [19/469] R1 pos=3 | C (latest-314) | nb_raycast (G2)
+[14:47:13]   -> OK 0.7244s | chk=956166055.6714256 | T=74.0->81.0C
+[14:47:13]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[14:47:18]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:47:18] [20/469] R1 pos=1 | A (intel-python) | nb_trascendentes_strict (G2)
+[14:47:21]   -> OK 0.3633s | chk=89053145.68545792 | T=70.0->76.0C
+[14:47:21]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[14:47:26]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:47:26] [21/469] R1 pos=2 | B (stock-311) | nb_trascendentes_strict (G2)
+[14:47:29]   -> OK 0.3595s | chk=89053145.68545792 | T=68.0->69.0C
+[14:47:29]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:47:34]   cooldown [hal]: listo (5.0s, T=49.0 C < 55.0 C)
+[14:47:34] [22/469] R1 pos=3 | C (latest-314) | nb_trascendentes_strict (G2)
+[14:47:36]   -> OK 0.3620s | chk=89053145.68545792 | T=66.0->69.0C
+[14:47:36]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:47:41]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:47:41] [23/469] R1 pos=1 | A (intel-python) | nb_trascendentes_fast (G2)
+[14:47:44]   -> OK 0.3618s | chk=89053145.68545792 | T=68.0->76.0C
+[14:47:44]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[14:47:49]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[14:47:49] [24/469] R1 pos=2 | B (stock-311) | nb_trascendentes_fast (G2)
+[14:47:52]   -> OK 0.3631s | chk=89053145.68545792 | T=73.0->75.0C
+[14:47:52]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[14:47:57]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:47:57] [25/469] R1 pos=3 | C (latest-314) | nb_trascendentes_fast (G2)
+[14:47:59]   -> OK 0.3626s | chk=89053145.68545792 | T=66.0->65.0C
+[14:47:59]   cooldown [hal]: inicio T=65.0 C (meta <55.0 C o max 45 s)
+[14:48:04]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:48:04] [26/469] R1 pos=1 | A (intel-python) | nb_stencil2d (G2)
+[14:48:09]   -> OK 1.4093s | chk=8001269.234697156 | T=69.0->69.0C
+[14:48:09]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:48:14]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:48:14] [27/469] R1 pos=2 | B (stock-311) | nb_stencil2d (G2)
+[14:48:19]   -> OK 1.5768s | chk=8001269.234697156 | T=74.0->68.0C
+[14:48:19]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[14:48:24]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:48:24] [28/469] R1 pos=3 | C (latest-314) | nb_stencil2d (G2)
+[14:48:29]   -> OK 1.4211s | chk=8001269.234697156 | T=78.0->69.0C
+[14:48:29]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:48:34]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:48:34] [29/469] R1 pos=1 | A (intel-python) | nb_mandelbrot (G2)
+[14:48:38]   -> OK 1.0574s | chk=456390544 | T=69.0->66.0C
+[14:48:38]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[14:48:43]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:48:43] [30/469] R1 pos=2 | B (stock-311) | nb_mandelbrot (G2)
+[14:48:47]   -> OK 1.0672s | chk=456390544 | T=81.0->69.0C
+[14:48:47]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:48:52]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:48:52] [31/469] R1 pos=3 | C (latest-314) | nb_mandelbrot (G2)
+[14:48:56]   -> OK 1.0886s | chk=456390529 | T=76.0->66.0C
+[14:48:56]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[14:49:01]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:49:01] [32/469] R1 pos=1 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[14:49:05]   -> OK 0.7318s | chk=89053145.68545792 | T=65.0->66.0C
+[14:49:05]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[14:49:10]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:49:10] [33/469] R1 pos=2 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[14:49:12]   -> OK 0.4818s | chk=89053145.68545792 | T=68.0->74.0C
+[14:49:12]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[14:49:17]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:49:17] [34/469] R1 pos=3 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[14:49:21]   -> OK 0.6670s | chk=89053145.68545792 | T=74.0->69.0C
+[14:49:21]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:49:26]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:49:26] [35/469] R1 pos=4 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[14:49:28]   -> OK 0.6172s | chk=89053145.68545792 | T=67.0->69.0C
+[14:49:28]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:49:33]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:49:33] [36/469] R1 pos=1 | D (nogil-314t) | np_matmul (G3)
+[14:49:38]   -> OK 1.5445s | chk=54014313191.82995 | T=65.0->82.0C
+[14:49:38]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[14:49:43]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:49:43] [37/469] R1 pos=2 | A (intel-python) | np_matmul (G3)
+[14:49:48]   -> OK 1.4620s | chk=54014313191.82995 | T=66.0->82.0C
+[14:49:48]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[14:49:53]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:49:53] [38/469] R1 pos=3 | B (stock-311) | np_matmul (G3)
+[14:49:57]   -> OK 1.5626s | chk=54014313191.82995 | T=74.0->84.0C
+[14:49:57]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[14:50:02]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:50:02] [39/469] R1 pos=4 | C (latest-314) | np_matmul (G3)
+[14:50:07]   -> OK 1.5620s | chk=54014313191.82995 | T=76.0->86.0C
+[14:50:07]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[14:50:12]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:50:12] [40/469] R1 pos=1 | D (nogil-314t) | np_solve (G3)
+[14:50:15]   -> OK 0.4424s | chk=0.006172099822419984 | T=71.0->83.0C
+[14:50:15]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[14:50:20]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:50:20] [41/469] R1 pos=2 | A (intel-python) | np_solve (G3)
+[14:50:22]   -> OK 0.4165s | chk=0.006172099822419985 | T=69.0->80.0C
+[14:50:22]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[14:50:27]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:50:27] [42/469] R1 pos=3 | B (stock-311) | np_solve (G3)
+[14:50:30]   -> OK 0.4468s | chk=0.006172099822419984 | T=76.0->84.0C
+[14:50:30]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[14:50:40]   cooldown [hal]: listo (10.0s, T=53.0 C < 55.0 C)
+[14:50:40] [43/469] R1 pos=4 | C (latest-314) | np_solve (G3)
+[14:50:42]   -> OK 0.4435s | chk=0.006172099822419984 | T=68.0->83.0C
+[14:50:42]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[14:50:47]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:50:47] [44/469] R1 pos=1 | D (nogil-314t) | np_eigh (G3)
+[14:50:54]   -> OK 2.7820s | chk=1620.5229048443393 | T=70.0->79.0C
+[14:50:54]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[14:51:04]   cooldown [hal]: listo (10.0s, T=53.0 C < 55.0 C)
+[14:51:04] [45/469] R1 pos=2 | A (intel-python) | np_eigh (G3)
+[14:51:09]   -> OK 1.9382s | chk=1620.5229048443402 | T=69.0->80.0C
+[14:51:09]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[14:51:29]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[14:51:29] [46/469] R1 pos=3 | B (stock-311) | np_eigh (G3)
+[14:51:36]   -> OK 2.7311s | chk=1620.5229048443418 | T=76.0->77.0C
+[14:51:36]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[14:51:51]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[14:51:51] [47/469] R1 pos=4 | C (latest-314) | np_eigh (G3)
+[14:51:58]   -> OK 2.7653s | chk=1620.5229048443418 | T=71.0->77.0C
+[14:51:58]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[14:52:18]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[14:52:18] [48/469] R1 pos=1 | D (nogil-314t) | np_svd (G3)
+[14:52:29]   -> OK 4.4496s | chk=1414.636570706493 | T=76.0->81.0C
+[14:52:29]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[14:53:04]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[14:53:04] [49/469] R1 pos=2 | A (intel-python) | np_svd (G3)
+[14:53:09]   -> OK 1.9533s | chk=1414.636570706493 | T=74.0->79.0C
+[14:53:09]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[14:53:34]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[14:53:34] [50/469] R1 pos=3 | B (stock-311) | np_svd (G3)
+[14:53:44]   -> OK 4.4215s | chk=1414.636570706493 | T=75.0->81.0C
+[14:53:44]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[14:54:29]   cooldown [hal]: listo (45.0s, T=54.0 C < 55.0 C)
+[14:54:29] [51/469] R1 pos=4 | C (latest-314) | np_svd (G3)
+[14:54:40]   -> OK 4.4717s | chk=1414.636570706493 | T=75.0->81.0C
+[14:54:40]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[14:55:25]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[14:55:25] [52/469] R1 pos=1 | D (nogil-314t) | np_fft2 (G3)
+[14:55:27]   -> OK 0.5040s | chk=17593659821.487648 | T=85.0->77.0C
+[14:55:27]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[14:55:37]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[14:55:37] [53/469] R1 pos=2 | A (intel-python) | np_fft2 (G3)
+[14:55:39]   -> OK 0.1573s | chk=17593659821.487648 | T=69.0->69.0C
+[14:55:39]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:55:54]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[14:55:54] [54/469] R1 pos=3 | B (stock-311) | np_fft2 (G3)
+[14:55:56]   -> OK 0.4950s | chk=17593659821.487648 | T=76.0->69.0C
+[14:55:56]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:56:01]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:56:01] [55/469] R1 pos=4 | C (latest-314) | np_fft2 (G3)
+[14:56:04]   -> OK 0.4975s | chk=17593659821.487648 | T=77.0->71.0C
+[14:56:04]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[14:56:14]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[14:56:14] [56/469] R1 pos=1 | D (nogil-314t) | sp_fft2_mt (G3)
+[14:56:16]   -> OK 0.1195s | chk=17593659821.487648 | T=70.0->70.0C
+[14:56:16]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[14:56:21]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:56:21] [57/469] R1 pos=2 | A (intel-python) | sp_fft2_mt (G3)
+[14:56:23]   -> OK 0.1997s | chk=17593659821.487648 | T=76.0->76.0C
+[14:56:23]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[14:56:43]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[14:56:43] [58/469] R1 pos=3 | B (stock-311) | sp_fft2_mt (G3)
+[14:56:45]   -> OK 0.1794s | chk=17593659821.487648 | T=74.0->74.0C
+[14:56:45]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[14:56:50]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:56:50] [59/469] R1 pos=4 | C (latest-314) | sp_fft2_mt (G3)
+[14:56:52]   -> OK 0.1222s | chk=17593659821.487648 | T=75.0->75.0C
+[14:56:52]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[14:56:57]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:56:57] [60/469] R1 pos=1 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[14:56:59]   -> OK 0.6746s | chk=1328959.6312010493 | T=74.0->81.0C
+[14:56:59] [61/469] R1 pos=2 | A (intel-python) | sp_spsolve_poisson (G3)
+[14:57:02]   -> OK 0.6790s | chk=1328959.6312003406 | T=69.0->82.0C
+[14:57:02] [62/469] R1 pos=3 | B (stock-311) | sp_spsolve_poisson (G3)
+[14:57:05]   -> OK 0.7184s | chk=1328959.6312010493 | T=71.0->73.0C
+[14:57:05] [63/469] R1 pos=4 | C (latest-314) | sp_spsolve_poisson (G3)
+[14:57:08]   -> OK 0.7317s | chk=1328959.6312010493 | T=69.0->71.0C
+[14:57:08] [64/469] R1 pos=1 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[14:57:10]   -> OK 0.2040s | chk=0.508408415110315 | T=78.0->78.0C
+[14:57:10] [65/469] R1 pos=2 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[14:57:12]   -> OK 0.1864s | chk=0.5073688951232713 | T=77.0->77.0C
+[14:57:12] [66/469] R1 pos=3 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[14:57:14]   -> OK 0.1779s | chk=0.5080152722137806 | T=76.0->76.0C
+[14:57:14] [67/469] R1 pos=4 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[14:57:16]   -> OK 0.1709s | chk=0.5080152722137806 | T=87.0->87.0C
+[14:57:16] Checkpoint guardado tras ronda 1/7 en /home/rixuko/v2-campaign/resultados
+[14:57:16] --- Ronda 2/7 | orden G1/G3=['B', 'D', 'C', 'A'] | orden G2=['B', 'C', 'A'] ---
+[14:57:16] [68/469] R2 pos=1 | B (stock-311) | py_nbody (G1)
+[14:57:21]   -> OK 3.7128s | chk=-0.0005389275524372891 | T=70.0->93.0C
+[14:57:21] [69/469] R2 pos=2 | D (nogil-314t) | py_nbody (G1)
+[14:57:27]   -> OK 4.4065s | chk=-0.0005389275524372891 | T=79.0->96.0C
+[14:57:27] [70/469] R2 pos=3 | C (latest-314) | py_nbody (G1)
+[14:57:32]   -> OK 3.2459s | chk=-0.0005389275524372891 | T=85.0->97.0C
+[14:57:32] [71/469] R2 pos=4 | A (intel-python) | py_nbody (G1)
+[14:57:37]   -> OK 3.7209s | chk=-0.0005389275524372891 | T=72.0->98.0C
+[14:57:37] [72/469] R2 pos=1 | B (stock-311) | py_mandelbrot (G1)
+[14:57:39]   -> OK 0.8028s | chk=10284689 | T=75.0->75.0C
+[14:57:39] [73/469] R2 pos=2 | D (nogil-314t) | py_mandelbrot (G1)
+[14:57:42]   -> OK 0.9775s | chk=10284689 | T=75.0->75.0C
+[14:57:42] [74/469] R2 pos=3 | C (latest-314) | py_mandelbrot (G1)
+[14:57:44]   -> OK 0.6967s | chk=10284689 | T=67.0->67.0C
+[14:57:44] [75/469] R2 pos=4 | A (intel-python) | py_mandelbrot (G1)
+[14:57:46]   -> OK 0.7671s | chk=10284689 | T=66.0->66.0C
+[14:57:46] [76/469] R2 pos=1 | B (stock-311) | py_spectral_norm (G1)
+[14:57:49]   -> OK 1.7125s | chk=1.2742241313642397 | T=75.0->93.0C
+[14:57:49] [77/469] R2 pos=2 | D (nogil-314t) | py_spectral_norm (G1)
+[14:57:52]   -> OK 1.6963s | chk=1.2742241313642397 | T=71.0->98.0C
+[14:57:52] [78/469] R2 pos=3 | C (latest-314) | py_spectral_norm (G1)
+[14:57:55]   -> OK 1.4123s | chk=1.2742241313642397 | T=77.0->100.0C
+[14:57:55] [79/469] R2 pos=4 | A (intel-python) | py_spectral_norm (G1)
+[14:57:58]   -> OK 1.6128s | chk=1.2742241313642397 | T=67.0->93.0C
+[14:57:58] [80/469] R2 pos=1 | B (stock-311) | py_raytrace_oo (G1)
+[14:58:00]   -> OK 0.2352s | chk=77170.84088696093 | T=68.0->68.0C
+[14:58:00] [81/469] R2 pos=2 | D (nogil-314t) | py_raytrace_oo (G1)
+[14:58:01]   -> OK 0.2325s | chk=77170.84088696093 | T=70.0->70.0C
+[14:58:01] [82/469] R2 pos=3 | C (latest-314) | py_raytrace_oo (G1)
+[14:58:03]   -> OK 0.1834s | chk=77170.84088696093 | T=61.0->61.0C
+[14:58:03] [83/469] R2 pos=4 | A (intel-python) | py_raytrace_oo (G1)
+[14:58:05]   -> OK 0.2328s | chk=77170.84088696093 | T=63.0->63.0C
+[14:58:05] [84/469] R2 pos=1 | B (stock-311) | nb_raycast (G2)
+[14:58:09]   -> OK 0.8849s | chk=956166055.6714256 | T=76.0->73.0C
+[14:58:09]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[14:58:14]   cooldown [hal]: listo (5.0s, T=48.0 C < 55.0 C)
+[14:58:14] [85/469] R2 pos=2 | C (latest-314) | nb_raycast (G2)
+[14:58:17]   -> OK 0.7196s | chk=956166055.6714256 | T=74.0->80.0C
+[14:58:17]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[14:58:22]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[14:58:22] [86/469] R2 pos=3 | A (intel-python) | nb_raycast (G2)
+[14:58:26]   -> OK 0.8849s | chk=956166055.6714256 | T=68.0->75.0C
+[14:58:26]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[14:58:31]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:58:31] [87/469] R2 pos=1 | B (stock-311) | nb_trascendentes_strict (G2)
+[14:58:34]   -> OK 0.3754s | chk=89053145.68545792 | T=75.0->78.0C
+[14:58:34]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[14:58:39]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:58:39] [88/469] R2 pos=2 | C (latest-314) | nb_trascendentes_strict (G2)
+[14:58:41]   -> OK 0.3638s | chk=89053145.68545792 | T=76.0->85.0C
+[14:58:41]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[14:58:46]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:58:46] [89/469] R2 pos=3 | A (intel-python) | nb_trascendentes_strict (G2)
+[14:58:49]   -> OK 0.3633s | chk=89053145.68545792 | T=69.0->77.0C
+[14:58:49]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[14:58:54]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:58:54] [90/469] R2 pos=1 | B (stock-311) | nb_trascendentes_fast (G2)
+[14:58:57]   -> OK 0.3827s | chk=89053145.68545792 | T=76.0->76.0C
+[14:58:57]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[14:59:02]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:59:02] [91/469] R2 pos=2 | C (latest-314) | nb_trascendentes_fast (G2)
+[14:59:04]   -> OK 0.3639s | chk=89053145.68545792 | T=74.0->76.0C
+[14:59:04]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[14:59:09]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[14:59:09] [92/469] R2 pos=3 | A (intel-python) | nb_trascendentes_fast (G2)
+[14:59:12]   -> OK 0.3593s | chk=89053145.68545792 | T=70.0->76.0C
+[14:59:12]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[14:59:17]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[14:59:17] [93/469] R2 pos=1 | B (stock-311) | nb_stencil2d (G2)
+[14:59:22]   -> OK 1.6932s | chk=8001269.234697156 | T=75.0->69.0C
+[14:59:22]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:59:27]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:59:27] [94/469] R2 pos=2 | C (latest-314) | nb_stencil2d (G2)
+[14:59:33]   -> OK 1.7280s | chk=8001269.234697156 | T=77.0->69.0C
+[14:59:33]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[14:59:38]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:59:38] [95/469] R2 pos=3 | A (intel-python) | nb_stencil2d (G2)
+[14:59:43]   -> OK 1.6565s | chk=8001269.234697156 | T=75.0->75.0C
+[14:59:43]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[14:59:48]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[14:59:48] [96/469] R2 pos=1 | B (stock-311) | nb_mandelbrot (G2)
+[14:59:52]   -> OK 1.0586s | chk=456390544 | T=78.0->68.0C
+[14:59:52]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[14:59:57]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[14:59:57] [97/469] R2 pos=2 | C (latest-314) | nb_mandelbrot (G2)
+[15:00:01]   -> OK 1.0591s | chk=456390529 | T=70.0->62.0C
+[15:00:01]   cooldown [hal]: inicio T=62.0 C (meta <55.0 C o max 45 s)
+[15:00:06]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:00:06] [98/469] R2 pos=3 | A (intel-python) | nb_mandelbrot (G2)
+[15:00:10]   -> OK 1.0699s | chk=456390544 | T=73.0->68.0C
+[15:00:10]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:00:15]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:00:15] [99/469] R2 pos=1 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[15:00:18]   -> OK 0.6167s | chk=89053145.68545792 | T=69.0->66.0C
+[15:00:18]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[15:00:23]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:00:23] [100/469] R2 pos=2 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[15:00:26]   -> OK 0.6310s | chk=89053145.68545792 | T=73.0->69.0C
+[15:00:26]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:00:31]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:00:31] [101/469] R2 pos=3 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[15:00:33]   -> OK 0.6272s | chk=89053145.68545792 | T=69.0->69.0C
+[15:00:33]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:00:38]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:00:38] [102/469] R2 pos=4 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[15:00:41]   -> OK 0.3789s | chk=89053145.68545792 | T=73.0->73.0C
+[15:00:41]   cooldown [hal]: inicio T=67.0 C (meta <55.0 C o max 45 s)
+[15:00:46]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:00:46] [103/469] R2 pos=1 | B (stock-311) | np_matmul (G3)
+[15:00:50]   -> OK 1.5366s | chk=54014313191.82995 | T=74.0->83.0C
+[15:00:50]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:00:55]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:00:55] [104/469] R2 pos=2 | D (nogil-314t) | np_matmul (G3)
+[15:01:00]   -> OK 1.5732s | chk=54014313191.82995 | T=70.0->82.0C
+[15:01:00]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:01:05]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:01:05] [105/469] R2 pos=3 | C (latest-314) | np_matmul (G3)
+[15:01:10]   -> OK 1.5579s | chk=54014313191.82995 | T=76.0->85.0C
+[15:01:10]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[15:01:25]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:01:25] [106/469] R2 pos=4 | A (intel-python) | np_matmul (G3)
+[15:01:30]   -> OK 1.4665s | chk=54014313191.82995 | T=59.0->82.0C
+[15:01:30]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:01:35]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:01:35] [107/469] R2 pos=1 | B (stock-311) | np_solve (G3)
+[15:01:37]   -> OK 0.4346s | chk=0.006172099822419984 | T=76.0->84.0C
+[15:01:37]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:01:52]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:01:52] [108/469] R2 pos=2 | D (nogil-314t) | np_solve (G3)
+[15:01:54]   -> OK 0.4345s | chk=0.006172099822419984 | T=76.0->87.0C
+[15:01:54]   cooldown [hal]: inicio T=87.0 C (meta <55.0 C o max 45 s)
+[15:02:04]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:02:04] [109/469] R2 pos=3 | C (latest-314) | np_solve (G3)
+[15:02:07]   -> OK 0.4343s | chk=0.006172099822419984 | T=73.0->84.0C
+[15:02:07]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:02:12]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:02:12] [110/469] R2 pos=4 | A (intel-python) | np_solve (G3)
+[15:02:14]   -> OK 0.4066s | chk=0.006172099822419985 | T=69.0->82.0C
+[15:02:14]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:02:24]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:02:24] [111/469] R2 pos=1 | B (stock-311) | np_eigh (G3)
+[15:02:31]   -> OK 2.5614s | chk=1620.5229048443418 | T=76.0->78.0C
+[15:02:31]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:02:36]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:02:36] [112/469] R2 pos=2 | D (nogil-314t) | np_eigh (G3)
+[15:02:42]   -> OK 2.5310s | chk=1620.5229048443393 | T=78.0->82.0C
+[15:02:42]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:03:22]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[15:03:22] [113/469] R2 pos=3 | C (latest-314) | np_eigh (G3)
+[15:03:29]   -> OK 2.5375s | chk=1620.5229048443418 | T=76.0->80.0C
+[15:03:29]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:03:49]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[15:03:49] [114/469] R2 pos=4 | A (intel-python) | np_eigh (G3)
+[15:03:54]   -> OK 1.8917s | chk=1620.5229048443402 | T=74.0->82.0C
+[15:03:54]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:04:09]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:04:09] [115/469] R2 pos=1 | B (stock-311) | np_svd (G3)
+[15:04:19]   -> OK 4.2628s | chk=1414.636570706493 | T=68.0->81.0C
+[15:04:19]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:04:44]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:04:44] [116/469] R2 pos=2 | D (nogil-314t) | np_svd (G3)
+[15:04:54]   -> OK 4.3276s | chk=1414.636570706493 | T=77.0->83.0C
+[15:04:54]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:05:39]   cooldown [hal]: listo (45.0s, T=54.0 C < 55.0 C)
+[15:05:39] [117/469] R2 pos=3 | C (latest-314) | np_svd (G3)
+[15:05:50]   -> OK 4.5265s | chk=1414.636570706493 | T=74.0->81.0C
+[15:05:50]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:06:35]   cooldown [hal]: tope 45s alcanzado (T=59.0 C)
+[15:06:35] [118/469] R2 pos=4 | A (intel-python) | np_svd (G3)
+[15:06:42]   -> OK 2.5695s | chk=1414.636570706493 | T=92.0->96.0C
+[15:06:42]   cooldown [hal]: inicio T=96.0 C (meta <55.0 C o max 45 s)
+[15:07:27]   cooldown [hal]: tope 45s alcanzado (T=59.0 C)
+[15:07:27] [119/469] R2 pos=1 | B (stock-311) | np_fft2 (G3)
+[15:07:30]   -> OK 0.5458s | chk=17593659821.487648 | T=74.0->71.0C
+[15:07:30]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[15:08:15]   cooldown [hal]: tope 45s alcanzado (T=73.0 C)
+[15:08:15] [120/469] R2 pos=2 | D (nogil-314t) | np_fft2 (G3)
+[15:08:18]   -> OK 0.5684s | chk=17593659821.487648 | T=77.0->83.0C
+[15:08:18]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:08:38]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[15:08:38] [121/469] R2 pos=3 | C (latest-314) | np_fft2 (G3)
+[15:08:41]   -> OK 0.5335s | chk=17593659821.487648 | T=69.0->73.0C
+[15:08:41]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:08:56]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:08:56] [122/469] R2 pos=4 | A (intel-python) | np_fft2 (G3)
+[15:08:58]   -> OK 0.1738s | chk=17593659821.487648 | T=70.0->70.0C
+[15:08:58]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:09:08]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:09:08] [123/469] R2 pos=1 | B (stock-311) | sp_fft2_mt (G3)
+[15:09:10]   -> OK 0.2132s | chk=17593659821.487648 | T=69.0->69.0C
+[15:09:10]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:09:25]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:09:25] [124/469] R2 pos=2 | D (nogil-314t) | sp_fft2_mt (G3)
+[15:09:27]   -> OK 0.1416s | chk=17593659821.487648 | T=70.0->70.0C
+[15:09:27]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:09:32]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:09:32] [125/469] R2 pos=3 | C (latest-314) | sp_fft2_mt (G3)
+[15:09:34]   -> OK 0.1456s | chk=17593659821.487648 | T=76.0->76.0C
+[15:09:34]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:09:39]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:09:39] [126/469] R2 pos=4 | A (intel-python) | sp_fft2_mt (G3)
+[15:09:41]   -> OK 0.2273s | chk=17593659821.487648 | T=67.0->67.0C
+[15:09:41]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:09:46]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:09:46] [127/469] R2 pos=1 | B (stock-311) | sp_spsolve_poisson (G3)
+[15:09:49]   -> OK 0.7264s | chk=1328959.6312010493 | T=84.0->83.0C
+[15:09:49] [128/469] R2 pos=2 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[15:09:52]   -> OK 0.7135s | chk=1328959.6312010493 | T=75.0->76.0C
+[15:09:52] [129/469] R2 pos=3 | C (latest-314) | sp_spsolve_poisson (G3)
+[15:09:55]   -> OK 0.7272s | chk=1328959.6312010493 | T=78.0->76.0C
+[15:09:55] [130/469] R2 pos=4 | A (intel-python) | sp_spsolve_poisson (G3)
+[15:09:58]   -> OK 0.6931s | chk=1328959.6312003406 | T=81.0->81.0C
+[15:09:58] [131/469] R2 pos=1 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[15:10:00]   -> OK 0.1777s | chk=0.5080152722137806 | T=69.0->69.0C
+[15:10:00] [132/469] R2 pos=2 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[15:10:02]   -> OK 0.2011s | chk=0.508408415110315 | T=75.0->75.0C
+[15:10:02] [133/469] R2 pos=3 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[15:10:04]   -> OK 0.1771s | chk=0.5080152722137806 | T=70.0->70.0C
+[15:10:04] [134/469] R2 pos=4 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[15:10:06]   -> OK 0.1909s | chk=0.5073688951232713 | T=75.0->75.0C
+[15:10:06] Checkpoint guardado tras ronda 2/7 en /home/rixuko/v2-campaign/resultados
+[15:10:06] --- Ronda 3/7 | orden G1/G3=['C', 'A', 'D', 'B'] | orden G2=['C', 'A', 'B'] ---
+[15:10:06] [135/469] R3 pos=1 | C (latest-314) | py_nbody (G1)
+[15:10:10]   -> OK 3.2550s | chk=-0.0005389275524372891 | T=87.0->98.0C
+[15:10:10] [136/469] R3 pos=2 | A (intel-python) | py_nbody (G1)
+[15:10:15]   -> OK 3.6091s | chk=-0.0005389275524372891 | T=77.0->97.0C
+[15:10:15] [137/469] R3 pos=3 | D (nogil-314t) | py_nbody (G1)
+[15:10:21]   -> OK 4.4334s | chk=-0.0005389275524372891 | T=79.0->99.0C
+[15:10:21] [138/469] R3 pos=4 | B (stock-311) | py_nbody (G1)
+[15:10:26]   -> OK 3.6739s | chk=-0.0005389275524372891 | T=79.0->99.0C
+[15:10:26] [139/469] R3 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[15:10:29]   -> OK 0.7187s | chk=10284689 | T=84.0->84.0C
+[15:10:29] [140/469] R3 pos=2 | A (intel-python) | py_mandelbrot (G1)
+[15:10:31]   -> OK 0.7722s | chk=10284689 | T=69.0->69.0C
+[15:10:31] [141/469] R3 pos=3 | D (nogil-314t) | py_mandelbrot (G1)
+[15:10:33]   -> OK 0.9772s | chk=10284689 | T=75.0->75.0C
+[15:10:33] [142/469] R3 pos=4 | B (stock-311) | py_mandelbrot (G1)
+[15:10:35]   -> OK 0.8169s | chk=10284689 | T=68.0->68.0C
+[15:10:35] [143/469] R3 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[15:10:38]   -> OK 1.3883s | chk=1.2742241313642397 | T=69.0->85.0C
+[15:10:38] [144/469] R3 pos=2 | A (intel-python) | py_spectral_norm (G1)
+[15:10:41]   -> OK 1.6413s | chk=1.2742241313642397 | T=68.0->86.0C
+[15:10:41] [145/469] R3 pos=3 | D (nogil-314t) | py_spectral_norm (G1)
+[15:10:44]   -> OK 1.6512s | chk=1.2742241313642397 | T=74.0->95.0C
+[15:10:44] [146/469] R3 pos=4 | B (stock-311) | py_spectral_norm (G1)
+[15:10:47]   -> OK 1.7104s | chk=1.2742241313642397 | T=66.0->94.0C
+[15:10:47] [147/469] R3 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[15:10:49]   -> OK 0.1836s | chk=77170.84088696093 | T=74.0->74.0C
+[15:10:49] [148/469] R3 pos=2 | A (intel-python) | py_raytrace_oo (G1)
+[15:10:51]   -> OK 0.2263s | chk=77170.84088696093 | T=63.0->63.0C
+[15:10:51] [149/469] R3 pos=3 | D (nogil-314t) | py_raytrace_oo (G1)
+[15:10:52]   -> OK 0.2344s | chk=77170.84088696093 | T=66.0->66.0C
+[15:10:52] [150/469] R3 pos=4 | B (stock-311) | py_raytrace_oo (G1)
+[15:10:54]   -> OK 0.2292s | chk=77170.84088696093 | T=65.0->65.0C
+[15:10:54] [151/469] R3 pos=1 | C (latest-314) | nb_raycast (G2)
+[15:10:57]   -> OK 0.7212s | chk=956166055.6714256 | T=67.0->80.0C
+[15:10:57]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:11:02]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:11:02] [152/469] R3 pos=2 | A (intel-python) | nb_raycast (G2)
+[15:11:06]   -> OK 0.8792s | chk=956166055.6714256 | T=68.0->78.0C
+[15:11:06]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:11:11]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:11:11] [153/469] R3 pos=3 | B (stock-311) | nb_raycast (G2)
+[15:11:15]   -> OK 0.8805s | chk=956166055.6714256 | T=73.0->80.0C
+[15:11:15]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:11:20]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:11:20] [154/469] R3 pos=1 | C (latest-314) | nb_trascendentes_strict (G2)
+[15:11:23]   -> OK 0.3622s | chk=89053145.68545792 | T=66.0->68.0C
+[15:11:23]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:11:28]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:11:28] [155/469] R3 pos=2 | A (intel-python) | nb_trascendentes_strict (G2)
+[15:11:31]   -> OK 0.3591s | chk=89053145.68545792 | T=71.0->78.0C
+[15:11:31]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:11:36]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:11:36] [156/469] R3 pos=3 | B (stock-311) | nb_trascendentes_strict (G2)
+[15:11:38]   -> OK 0.3621s | chk=89053145.68545792 | T=75.0->78.0C
+[15:11:38]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:11:43]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:11:43] [157/469] R3 pos=1 | C (latest-314) | nb_trascendentes_fast (G2)
+[15:11:46]   -> OK 0.3599s | chk=89053145.68545792 | T=68.0->68.0C
+[15:11:46]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:11:51]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:11:51] [158/469] R3 pos=2 | A (intel-python) | nb_trascendentes_fast (G2)
+[15:11:53]   -> OK 0.3622s | chk=89053145.68545792 | T=70.0->76.0C
+[15:11:53]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:11:58]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:11:58] [159/469] R3 pos=3 | B (stock-311) | nb_trascendentes_fast (G2)
+[15:12:01]   -> OK 0.3654s | chk=89053145.68545792 | T=81.0->83.0C
+[15:12:01]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:12:06]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:12:06] [160/469] R3 pos=1 | C (latest-314) | nb_stencil2d (G2)
+[15:12:12]   -> OK 2.0145s | chk=8001269.234697156 | T=74.0->69.0C
+[15:12:12]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:12:17]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:12:17] [161/469] R3 pos=2 | A (intel-python) | nb_stencil2d (G2)
+[15:12:23]   -> OK 2.0224s | chk=8001269.234697156 | T=71.0->72.0C
+[15:12:23]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:12:28]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:12:28] [162/469] R3 pos=3 | B (stock-311) | nb_stencil2d (G2)
+[15:12:34]   -> OK 2.0021s | chk=8001269.234697156 | T=74.0->70.0C
+[15:12:34]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:12:39]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:12:39] [163/469] R3 pos=1 | C (latest-314) | nb_mandelbrot (G2)
+[15:12:43]   -> OK 1.0559s | chk=456390529 | T=77.0->68.0C
+[15:12:43]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:12:48]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:12:48] [164/469] R3 pos=2 | A (intel-python) | nb_mandelbrot (G2)
+[15:12:52]   -> OK 1.0563s | chk=456390544 | T=74.0->68.0C
+[15:12:52]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:12:57]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:12:57] [165/469] R3 pos=3 | B (stock-311) | nb_mandelbrot (G2)
+[15:13:01]   -> OK 1.0676s | chk=456390544 | T=76.0->66.0C
+[15:13:01]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[15:13:06]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:13:06] [166/469] R3 pos=1 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[15:13:09]   -> OK 0.6447s | chk=89053145.68545792 | T=69.0->72.0C
+[15:13:09]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:13:14]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:13:14] [167/469] R3 pos=2 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[15:13:17]   -> OK 0.4077s | chk=89053145.68545792 | T=75.0->74.0C
+[15:13:17]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[15:13:22]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:13:22] [168/469] R3 pos=3 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[15:13:24]   -> OK 0.6366s | chk=89053145.68545792 | T=69.0->70.0C
+[15:13:24]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:13:29]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:13:29] [169/469] R3 pos=4 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[15:13:32]   -> OK 0.6136s | chk=89053145.68545792 | T=68.0->66.0C
+[15:13:32]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[15:13:37]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:13:37] [170/469] R3 pos=1 | C (latest-314) | np_matmul (G3)
+[15:13:43]   -> OK 1.5668s | chk=54014313191.82995 | T=65.0->81.0C
+[15:13:43]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:13:48]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:13:48] [171/469] R3 pos=2 | A (intel-python) | np_matmul (G3)
+[15:13:52]   -> OK 1.4821s | chk=54014313191.82995 | T=68.0->83.0C
+[15:13:52]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:14:17]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:14:17] [172/469] R3 pos=3 | D (nogil-314t) | np_matmul (G3)
+[15:14:22]   -> OK 1.7445s | chk=54014313191.82995 | T=70.0->82.0C
+[15:14:22]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:14:32]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:14:32] [173/469] R3 pos=4 | B (stock-311) | np_matmul (G3)
+[15:14:38]   -> OK 1.7130s | chk=54014313191.82995 | T=74.0->84.0C
+[15:14:38]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:15:08]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:15:08] [174/469] R3 pos=1 | C (latest-314) | np_solve (G3)
+[15:15:10]   -> OK 0.4642s | chk=0.006172099822419984 | T=74.0->88.0C
+[15:15:10]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[15:15:25]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:15:25] [175/469] R3 pos=2 | A (intel-python) | np_solve (G3)
+[15:15:28]   -> OK 0.4289s | chk=0.006172099822419985 | T=69.0->82.0C
+[15:15:28]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:15:38]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:15:38] [176/469] R3 pos=3 | D (nogil-314t) | np_solve (G3)
+[15:15:40]   -> OK 0.4687s | chk=0.006172099822419984 | T=70.0->83.0C
+[15:15:40]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:15:50]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:15:50] [177/469] R3 pos=4 | B (stock-311) | np_solve (G3)
+[15:15:53]   -> OK 0.4748s | chk=0.006172099822419984 | T=76.0->83.0C
+[15:15:53]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:16:08]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:16:08] [178/469] R3 pos=1 | C (latest-314) | np_eigh (G3)
+[15:16:14]   -> OK 2.5363s | chk=1620.5229048443418 | T=76.0->79.0C
+[15:16:14]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[15:16:59]   cooldown [hal]: listo (45.0s, T=54.0 C < 55.0 C)
+[15:16:59] [179/469] R3 pos=2 | A (intel-python) | np_eigh (G3)
+[15:17:05]   -> OK 2.0399s | chk=1620.5229048443402 | T=82.0->82.0C
+[15:17:05]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:17:30]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:17:30] [180/469] R3 pos=3 | D (nogil-314t) | np_eigh (G3)
+[15:17:37]   -> OK 2.9464s | chk=1620.5229048443393 | T=82.0->77.0C
+[15:17:37]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:17:47]   cooldown [hal]: listo (10.0s, T=53.0 C < 55.0 C)
+[15:17:47] [181/469] R3 pos=4 | B (stock-311) | np_eigh (G3)
+[15:17:55]   -> OK 2.7310s | chk=1620.5229048443418 | T=68.0->77.0C
+[15:17:55]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:18:05]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:18:05] [182/469] R3 pos=1 | C (latest-314) | np_svd (G3)
+[15:18:15]   -> OK 4.3453s | chk=1414.636570706493 | T=73.0->82.0C
+[15:18:15]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:19:00]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:19:00] [183/469] R3 pos=2 | A (intel-python) | np_svd (G3)
+[15:19:05]   -> OK 1.8859s | chk=1414.636570706493 | T=71.0->83.0C
+[15:19:05]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:19:50]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:19:50] [184/469] R3 pos=3 | D (nogil-314t) | np_svd (G3)
+[15:20:00]   -> OK 4.3512s | chk=1414.636570706493 | T=71.0->83.0C
+[15:20:00]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:20:45]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:20:45] [185/469] R3 pos=4 | B (stock-311) | np_svd (G3)
+[15:20:55]   -> OK 4.6500s | chk=1414.636570706493 | T=74.0->82.0C
+[15:20:55]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:21:40]   cooldown [hal]: tope 45s alcanzado (T=56.0 C)
+[15:21:40] [186/469] R3 pos=1 | C (latest-314) | np_fft2 (G3)
+[15:21:43]   -> OK 0.5460s | chk=17593659821.487648 | T=85.0->81.0C
+[15:21:43]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:22:08]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:22:08] [187/469] R3 pos=2 | A (intel-python) | np_fft2 (G3)
+[15:22:10]   -> OK 0.1686s | chk=17593659821.487648 | T=70.0->70.0C
+[15:22:10]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:22:40]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:22:40] [188/469] R3 pos=3 | D (nogil-314t) | np_fft2 (G3)
+[15:22:43]   -> OK 0.5186s | chk=17593659821.487648 | T=73.0->70.0C
+[15:22:43]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:22:48]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:22:48] [189/469] R3 pos=4 | B (stock-311) | np_fft2 (G3)
+[15:22:50]   -> OK 0.5076s | chk=17593659821.487648 | T=77.0->70.0C
+[15:22:50]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:22:55]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:22:55] [190/469] R3 pos=1 | C (latest-314) | sp_fft2_mt (G3)
+[15:22:57]   -> OK 0.1217s | chk=17593659821.487648 | T=68.0->68.0C
+[15:22:57]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:23:02]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:23:02] [191/469] R3 pos=2 | A (intel-python) | sp_fft2_mt (G3)
+[15:23:04]   -> OK 0.2042s | chk=17593659821.487648 | T=69.0->69.0C
+[15:23:04]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:23:09]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:23:09] [192/469] R3 pos=3 | D (nogil-314t) | sp_fft2_mt (G3)
+[15:23:11]   -> OK 0.1262s | chk=17593659821.487648 | T=74.0->74.0C
+[15:23:11]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[15:23:16]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:23:16] [193/469] R3 pos=4 | B (stock-311) | sp_fft2_mt (G3)
+[15:23:18]   -> OK 0.1932s | chk=17593659821.487648 | T=73.0->73.0C
+[15:23:18]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:23:23]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:23:23] [194/469] R3 pos=1 | C (latest-314) | sp_spsolve_poisson (G3)
+[15:23:26]   -> OK 0.7276s | chk=1328959.6312010493 | T=77.0->77.0C
+[15:23:26] [195/469] R3 pos=2 | A (intel-python) | sp_spsolve_poisson (G3)
+[15:23:29]   -> OK 0.6893s | chk=1328959.6312003406 | T=74.0->80.0C
+[15:23:29] [196/469] R3 pos=3 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[15:23:32]   -> OK 0.6864s | chk=1328959.6312010493 | T=73.0->76.0C
+[15:23:32] [197/469] R3 pos=4 | B (stock-311) | sp_spsolve_poisson (G3)
+[15:23:35]   -> OK 0.7197s | chk=1328959.6312010493 | T=74.0->84.0C
+[15:23:35] [198/469] R3 pos=1 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[15:23:37]   -> OK 0.1717s | chk=0.5080152722137806 | T=78.0->78.0C
+[15:23:37] [199/469] R3 pos=2 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[15:23:39]   -> OK 0.1886s | chk=0.5073688951232713 | T=75.0->75.0C
+[15:23:39] [200/469] R3 pos=3 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[15:23:41]   -> OK 0.2003s | chk=0.508408415110315 | T=87.0->87.0C
+[15:23:41] [201/469] R3 pos=4 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[15:23:43]   -> OK 0.1774s | chk=0.5080152722137806 | T=79.0->79.0C
+[15:23:43] Checkpoint guardado tras ronda 3/7 en /home/rixuko/v2-campaign/resultados
+[15:23:43] --- Ronda 4/7 | orden G1/G3=['A', 'C', 'B', 'D'] | orden G2=['A', 'C', 'B'] ---
+[15:23:43] [202/469] R4 pos=1 | A (intel-python) | py_nbody (G1)
+[15:23:48]   -> OK 3.7300s | chk=-0.0005389275524372891 | T=70.0->96.0C
+[15:23:48] [203/469] R4 pos=2 | C (latest-314) | py_nbody (G1)
+[15:23:53]   -> OK 3.0803s | chk=-0.0005389275524372891 | T=69.0->89.0C
+[15:23:53] [204/469] R4 pos=3 | B (stock-311) | py_nbody (G1)
+[15:23:58]   -> OK 3.6850s | chk=-0.0005389275524372891 | T=82.0->100.0C
+[15:23:58] [205/469] R4 pos=4 | D (nogil-314t) | py_nbody (G1)
+[15:24:03]   -> OK 4.3242s | chk=-0.0005389275524372891 | T=73.0->95.0C
+[15:24:03] [206/469] R4 pos=1 | A (intel-python) | py_mandelbrot (G1)
+[15:24:06]   -> OK 0.7650s | chk=10284689 | T=68.0->68.0C
+[15:24:06] [207/469] R4 pos=2 | C (latest-314) | py_mandelbrot (G1)
+[15:24:08]   -> OK 0.6958s | chk=10284689 | T=77.0->77.0C
+[15:24:08] [208/469] R4 pos=3 | B (stock-311) | py_mandelbrot (G1)
+[15:24:10]   -> OK 0.7794s | chk=10284689 | T=66.0->66.0C
+[15:24:10] [209/469] R4 pos=4 | D (nogil-314t) | py_mandelbrot (G1)
+[15:24:12]   -> OK 0.9728s | chk=10284689 | T=71.0->71.0C
+[15:24:12] [210/469] R4 pos=1 | A (intel-python) | py_spectral_norm (G1)
+[15:24:15]   -> OK 1.6316s | chk=1.2742241313642397 | T=69.0->96.0C
+[15:24:15] [211/469] R4 pos=2 | C (latest-314) | py_spectral_norm (G1)
+[15:24:18]   -> OK 1.4088s | chk=1.2742241313642397 | T=74.0->100.0C
+[15:24:18] [212/469] R4 pos=3 | B (stock-311) | py_spectral_norm (G1)
+[15:24:22]   -> OK 2.1334s | chk=1.2742241313642397 | T=65.0->91.0C
+[15:24:22] [213/469] R4 pos=4 | D (nogil-314t) | py_spectral_norm (G1)
+[15:24:25]   -> OK 1.6665s | chk=1.2742241313642397 | T=73.0->94.0C
+[15:24:25] [214/469] R4 pos=1 | A (intel-python) | py_raytrace_oo (G1)
+[15:24:26]   -> OK 0.2309s | chk=77170.84088696093 | T=65.0->65.0C
+[15:24:26] [215/469] R4 pos=2 | C (latest-314) | py_raytrace_oo (G1)
+[15:24:28]   -> OK 0.1827s | chk=77170.84088696093 | T=69.0->69.0C
+[15:24:28] [216/469] R4 pos=3 | B (stock-311) | py_raytrace_oo (G1)
+[15:24:30]   -> OK 0.2294s | chk=77170.84088696093 | T=69.0->69.0C
+[15:24:30] [217/469] R4 pos=4 | D (nogil-314t) | py_raytrace_oo (G1)
+[15:24:31]   -> OK 0.2348s | chk=77170.84088696093 | T=77.0->77.0C
+[15:24:31] [218/469] R4 pos=1 | A (intel-python) | nb_raycast (G2)
+[15:24:35]   -> OK 0.8851s | chk=956166055.6714256 | T=69.0->76.0C
+[15:24:35]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:24:40]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:24:40] [219/469] R4 pos=2 | C (latest-314) | nb_raycast (G2)
+[15:24:44]   -> OK 0.7360s | chk=956166055.6714256 | T=74.0->75.0C
+[15:24:44]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[15:24:49]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:24:49] [220/469] R4 pos=3 | B (stock-311) | nb_raycast (G2)
+[15:24:53]   -> OK 0.8946s | chk=956166055.6714256 | T=75.0->73.0C
+[15:24:53]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:24:58]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:24:58] [221/469] R4 pos=1 | A (intel-python) | nb_trascendentes_strict (G2)
+[15:25:00]   -> OK 0.3644s | chk=89053145.68545792 | T=70.0->81.0C
+[15:25:00]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:25:10]   cooldown [hal]: listo (10.0s, T=53.0 C < 55.0 C)
+[15:25:10] [222/469] R4 pos=2 | C (latest-314) | nb_trascendentes_strict (G2)
+[15:25:13]   -> OK 0.3719s | chk=89053145.68545792 | T=78.0->85.0C
+[15:25:13]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[15:25:18]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:25:18] [223/469] R4 pos=3 | B (stock-311) | nb_trascendentes_strict (G2)
+[15:25:21]   -> OK 0.3663s | chk=89053145.68545792 | T=75.0->78.0C
+[15:25:21]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:25:26]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:25:26] [224/469] R4 pos=1 | A (intel-python) | nb_trascendentes_fast (G2)
+[15:25:28]   -> OK 0.3655s | chk=89053145.68545792 | T=70.0->77.0C
+[15:25:28]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:25:33]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:25:33] [225/469] R4 pos=2 | C (latest-314) | nb_trascendentes_fast (G2)
+[15:25:36]   -> OK 0.3599s | chk=89053145.68545792 | T=77.0->81.0C
+[15:25:36]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:25:41]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:25:41] [226/469] R4 pos=3 | B (stock-311) | nb_trascendentes_fast (G2)
+[15:25:44]   -> OK 0.3625s | chk=89053145.68545792 | T=76.0->77.0C
+[15:25:44]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:25:49]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:25:49] [227/469] R4 pos=1 | A (intel-python) | nb_stencil2d (G2)
+[15:25:54]   -> OK 1.8159s | chk=8001269.234697156 | T=71.0->74.0C
+[15:25:54]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[15:25:59]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:25:59] [228/469] R4 pos=2 | C (latest-314) | nb_stencil2d (G2)
+[15:26:05]   -> OK 1.8383s | chk=8001269.234697156 | T=81.0->72.0C
+[15:26:05]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:26:10]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:26:10] [229/469] R4 pos=3 | B (stock-311) | nb_stencil2d (G2)
+[15:26:16]   -> OK 1.8495s | chk=8001269.234697156 | T=80.0->73.0C
+[15:26:16]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:26:36]   cooldown [hal]: listo (20.0s, T=53.0 C < 55.0 C)
+[15:26:36] [230/469] R4 pos=1 | A (intel-python) | nb_mandelbrot (G2)
+[15:26:40]   -> OK 1.0638s | chk=456390544 | T=74.0->68.0C
+[15:26:40]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:26:50]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:26:50] [231/469] R4 pos=2 | C (latest-314) | nb_mandelbrot (G2)
+[15:26:54]   -> OK 1.0582s | chk=456390529 | T=80.0->68.0C
+[15:26:54]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:27:04]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:27:04] [232/469] R4 pos=3 | B (stock-311) | nb_mandelbrot (G2)
+[15:27:08]   -> OK 1.0922s | chk=456390544 | T=84.0->72.0C
+[15:27:08]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:27:13]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:27:13] [233/469] R4 pos=1 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[15:27:15]   -> OK 0.3947s | chk=89053145.68545792 | T=74.0->74.0C
+[15:27:15]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:27:20]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:27:20] [234/469] R4 pos=2 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[15:27:23]   -> OK 0.6204s | chk=89053145.68545792 | T=70.0->72.0C
+[15:27:23]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:27:33]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:27:33] [235/469] R4 pos=3 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[15:27:36]   -> OK 0.6189s | chk=89053145.68545792 | T=75.0->70.0C
+[15:27:36]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:27:41]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:27:41] [236/469] R4 pos=4 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[15:27:44]   -> OK 0.6335s | chk=89053145.68545792 | T=70.0->68.0C
+[15:27:44]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:27:49]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:27:49] [237/469] R4 pos=1 | A (intel-python) | np_matmul (G3)
+[15:27:53]   -> OK 1.4588s | chk=54014313191.82995 | T=68.0->84.0C
+[15:27:53]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:28:13]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[15:28:13] [238/469] R4 pos=2 | C (latest-314) | np_matmul (G3)
+[15:28:18]   -> OK 1.6112s | chk=54014313191.82995 | T=69.0->83.0C
+[15:28:18]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:28:38]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[15:28:38] [239/469] R4 pos=3 | B (stock-311) | np_matmul (G3)
+[15:28:43]   -> OK 1.6261s | chk=54014313191.82995 | T=75.0->83.0C
+[15:28:43]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:28:58]   cooldown [hal]: listo (15.0s, T=53.0 C < 55.0 C)
+[15:28:58] [240/469] R4 pos=4 | D (nogil-314t) | np_matmul (G3)
+[15:29:03]   -> OK 1.5799s | chk=54014313191.82995 | T=75.0->85.0C
+[15:29:03]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[15:29:18]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:29:18] [241/469] R4 pos=1 | A (intel-python) | np_solve (G3)
+[15:29:20]   -> OK 0.4161s | chk=0.006172099822419985 | T=75.0->84.0C
+[15:29:20]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:30:05]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:30:05] [242/469] R4 pos=2 | C (latest-314) | np_solve (G3)
+[15:30:08]   -> OK 0.4921s | chk=0.006172099822419984 | T=77.0->89.0C
+[15:30:08]   cooldown [hal]: inicio T=89.0 C (meta <55.0 C o max 45 s)
+[15:30:48]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[15:30:48] [243/469] R4 pos=3 | B (stock-311) | np_solve (G3)
+[15:30:51]   -> OK 0.4271s | chk=0.006172099822419984 | T=74.0->86.0C
+[15:30:51]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[15:31:06]   cooldown [hal]: listo (15.0s, T=53.0 C < 55.0 C)
+[15:31:06] [244/469] R4 pos=4 | D (nogil-314t) | np_solve (G3)
+[15:31:08]   -> OK 0.4360s | chk=0.006172099822419984 | T=71.0->84.0C
+[15:31:08]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:31:23]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:31:23] [245/469] R4 pos=1 | A (intel-python) | np_eigh (G3)
+[15:31:28]   -> OK 1.9195s | chk=1620.5229048443402 | T=72.0->83.0C
+[15:31:28]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:31:53]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:31:53] [246/469] R4 pos=2 | C (latest-314) | np_eigh (G3)
+[15:32:00]   -> OK 2.6765s | chk=1620.5229048443418 | T=76.0->82.0C
+[15:32:00]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:32:45]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:32:45] [247/469] R4 pos=3 | B (stock-311) | np_eigh (G3)
+[15:32:52]   -> OK 2.7323s | chk=1620.5229048443418 | T=68.0->80.0C
+[15:32:52]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:33:17]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:33:17] [248/469] R4 pos=4 | D (nogil-314t) | np_eigh (G3)
+[15:33:23]   -> OK 2.7654s | chk=1620.5229048443393 | T=76.0->80.0C
+[15:33:23]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:33:48]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[15:33:48] [249/469] R4 pos=1 | A (intel-python) | np_svd (G3)
+[15:33:54]   -> OK 2.0091s | chk=1414.636570706493 | T=70.0->80.0C
+[15:33:54]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:34:24]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:34:24] [250/469] R4 pos=2 | C (latest-314) | np_svd (G3)
+[15:34:35]   -> OK 4.7888s | chk=1414.636570706493 | T=76.0->81.0C
+[15:34:35]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:35:20]   cooldown [hal]: listo (45.0s, T=54.0 C < 55.0 C)
+[15:35:20] [251/469] R4 pos=3 | B (stock-311) | np_svd (G3)
+[15:35:31]   -> OK 4.7679s | chk=1414.636570706493 | T=75.0->83.0C
+[15:35:31]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:36:16]   cooldown [hal]: tope 45s alcanzado (T=56.0 C)
+[15:36:16] [252/469] R4 pos=4 | D (nogil-314t) | np_svd (G3)
+[15:36:27]   -> OK 4.6442s | chk=1414.636570706493 | T=77.0->83.0C
+[15:36:27]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:37:12]   cooldown [hal]: tope 45s alcanzado (T=58.0 C)
+[15:37:12] [253/469] R4 pos=1 | A (intel-python) | np_fft2 (G3)
+[15:37:14]   -> OK 0.1206s | chk=17593659821.487648 | T=74.0->74.0C
+[15:37:14]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[15:37:59]   cooldown [hal]: tope 45s alcanzado (T=72.0 C)
+[15:37:59] [254/469] R4 pos=2 | C (latest-314) | np_fft2 (G3)
+[15:38:02]   -> OK 0.5088s | chk=17593659821.487648 | T=77.0->73.0C
+[15:38:02]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:38:32]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:38:32] [255/469] R4 pos=3 | B (stock-311) | np_fft2 (G3)
+[15:38:34]   -> OK 0.4962s | chk=17593659821.487648 | T=82.0->77.0C
+[15:38:34]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:38:49]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:38:49] [256/469] R4 pos=4 | D (nogil-314t) | np_fft2 (G3)
+[15:38:52]   -> OK 0.4790s | chk=17593659821.487648 | T=79.0->77.0C
+[15:38:52]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:39:27]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[15:39:27] [257/469] R4 pos=1 | A (intel-python) | sp_fft2_mt (G3)
+[15:39:29]   -> OK 0.1991s | chk=17593659821.487648 | T=69.0->69.0C
+[15:39:29]   cooldown [hal]: inicio T=67.0 C (meta <55.0 C o max 45 s)
+[15:40:09]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[15:40:09] [258/469] R4 pos=2 | C (latest-314) | sp_fft2_mt (G3)
+[15:40:11]   -> OK 0.1175s | chk=17593659821.487648 | T=71.0->71.0C
+[15:40:11]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[15:40:21]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:40:21] [259/469] R4 pos=3 | B (stock-311) | sp_fft2_mt (G3)
+[15:40:23]   -> OK 0.1902s | chk=17593659821.487648 | T=71.0->71.0C
+[15:40:23]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[15:40:33]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:40:33] [260/469] R4 pos=4 | D (nogil-314t) | sp_fft2_mt (G3)
+[15:40:35]   -> OK 0.1120s | chk=17593659821.487648 | T=77.0->77.0C
+[15:40:35]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:40:50]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:40:50] [261/469] R4 pos=1 | A (intel-python) | sp_spsolve_poisson (G3)
+[15:40:53]   -> OK 0.6763s | chk=1328959.6312003406 | T=74.0->83.0C
+[15:40:53] [262/469] R4 pos=2 | C (latest-314) | sp_spsolve_poisson (G3)
+[15:40:56]   -> OK 0.7254s | chk=1328959.6312010493 | T=83.0->85.0C
+[15:40:56] [263/469] R4 pos=3 | B (stock-311) | sp_spsolve_poisson (G3)
+[15:40:59]   -> OK 0.7238s | chk=1328959.6312010493 | T=77.0->79.0C
+[15:40:59] [264/469] R4 pos=4 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[15:41:02]   -> OK 0.7222s | chk=1328959.6312010493 | T=75.0->73.0C
+[15:41:02] [265/469] R4 pos=1 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[15:41:04]   -> OK 0.1925s | chk=0.5073688951232713 | T=73.0->73.0C
+[15:41:04] [266/469] R4 pos=2 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[15:41:06]   -> OK 0.1789s | chk=0.5080152722137806 | T=82.0->82.0C
+[15:41:06] [267/469] R4 pos=3 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[15:41:08]   -> OK 0.1803s | chk=0.5080152722137806 | T=71.0->71.0C
+[15:41:08] [268/469] R4 pos=4 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[15:41:10]   -> OK 0.2086s | chk=0.508408415110315 | T=75.0->75.0C
+[15:41:10] Checkpoint guardado tras ronda 4/7 en /home/rixuko/v2-campaign/resultados
+[15:41:10] --- Ronda 5/7 | orden G1/G3=['D', 'C', 'B', 'A'] | orden G2=['C', 'B', 'A'] ---
+[15:41:10] [269/469] R5 pos=1 | D (nogil-314t) | py_nbody (G1)
+[15:41:16]   -> OK 4.4642s | chk=-0.0005389275524372891 | T=74.0->96.0C
+[15:41:16] [270/469] R5 pos=2 | C (latest-314) | py_nbody (G1)
+[15:41:20]   -> OK 3.1097s | chk=-0.0005389275524372891 | T=75.0->98.0C
+[15:41:20] [271/469] R5 pos=3 | B (stock-311) | py_nbody (G1)
+[15:41:26]   -> OK 3.7041s | chk=-0.0005389275524372891 | T=77.0->100.0C
+[15:41:26] [272/469] R5 pos=4 | A (intel-python) | py_nbody (G1)
+[15:41:31]   -> OK 3.8283s | chk=-0.0005389275524372891 | T=71.0->87.0C
+[15:41:31] [273/469] R5 pos=1 | D (nogil-314t) | py_mandelbrot (G1)
+[15:41:33]   -> OK 0.9847s | chk=10284689 | T=70.0->70.0C
+[15:41:33] [274/469] R5 pos=2 | C (latest-314) | py_mandelbrot (G1)
+[15:41:36]   -> OK 0.7194s | chk=10284689 | T=75.0->75.0C
+[15:41:36] [275/469] R5 pos=3 | B (stock-311) | py_mandelbrot (G1)
+[15:41:38]   -> OK 0.7929s | chk=10284689 | T=68.0->68.0C
+[15:41:38] [276/469] R5 pos=4 | A (intel-python) | py_mandelbrot (G1)
+[15:41:40]   -> OK 0.8277s | chk=10284689 | T=67.0->67.0C
+[15:41:40] [277/469] R5 pos=1 | D (nogil-314t) | py_spectral_norm (G1)
+[15:41:43]   -> OK 1.6899s | chk=1.2742241313642397 | T=66.0->85.0C
+[15:41:43] [278/469] R5 pos=2 | C (latest-314) | py_spectral_norm (G1)
+[15:41:46]   -> OK 1.4052s | chk=1.2742241313642397 | T=70.0->89.0C
+[15:41:46] [279/469] R5 pos=3 | B (stock-311) | py_spectral_norm (G1)
+[15:41:49]   -> OK 1.7356s | chk=1.2742241313642397 | T=67.0->94.0C
+[15:41:49] [280/469] R5 pos=4 | A (intel-python) | py_spectral_norm (G1)
+[15:41:53]   -> OK 1.6414s | chk=1.2742241313642397 | T=67.0->96.0C
+[15:41:53] [281/469] R5 pos=1 | D (nogil-314t) | py_raytrace_oo (G1)
+[15:41:54]   -> OK 0.2391s | chk=77170.84088696093 | T=68.0->68.0C
+[15:41:54] [282/469] R5 pos=2 | C (latest-314) | py_raytrace_oo (G1)
+[15:41:56]   -> OK 0.1812s | chk=77170.84088696093 | T=70.0->70.0C
+[15:41:56] [283/469] R5 pos=3 | B (stock-311) | py_raytrace_oo (G1)
+[15:41:58]   -> OK 0.2370s | chk=77170.84088696093 | T=64.0->64.0C
+[15:41:58] [284/469] R5 pos=4 | A (intel-python) | py_raytrace_oo (G1)
+[15:41:59]   -> OK 0.2332s | chk=77170.84088696093 | T=62.0->62.0C
+[15:41:59] [285/469] R5 pos=1 | C (latest-314) | nb_raycast (G2)
+[15:42:03]   -> OK 0.7347s | chk=956166055.6714256 | T=74.0->79.0C
+[15:42:03]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[15:42:08]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:42:08] [286/469] R5 pos=2 | B (stock-311) | nb_raycast (G2)
+[15:42:12]   -> OK 0.8953s | chk=956166055.6714256 | T=74.0->72.0C
+[15:42:12]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:42:17]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:42:17] [287/469] R5 pos=3 | A (intel-python) | nb_raycast (G2)
+[15:42:21]   -> OK 0.8904s | chk=956166055.6714256 | T=70.0->77.0C
+[15:42:21]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:42:26]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:42:26] [288/469] R5 pos=1 | C (latest-314) | nb_trascendentes_strict (G2)
+[15:42:29]   -> OK 0.3790s | chk=89053145.68545792 | T=78.0->88.0C
+[15:42:29]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[15:42:34]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:42:34] [289/469] R5 pos=2 | B (stock-311) | nb_trascendentes_strict (G2)
+[15:42:36]   -> OK 0.3678s | chk=89053145.68545792 | T=75.0->81.0C
+[15:42:36]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:42:41]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:42:41] [290/469] R5 pos=3 | A (intel-python) | nb_trascendentes_strict (G2)
+[15:42:44]   -> OK 0.3633s | chk=89053145.68545792 | T=71.0->78.0C
+[15:42:44]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:42:49]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:42:49] [291/469] R5 pos=1 | C (latest-314) | nb_trascendentes_fast (G2)
+[15:42:52]   -> OK 0.3629s | chk=89053145.68545792 | T=76.0->82.0C
+[15:42:52]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[15:42:57]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:42:57] [292/469] R5 pos=2 | B (stock-311) | nb_trascendentes_fast (G2)
+[15:42:59]   -> OK 0.3658s | chk=89053145.68545792 | T=76.0->80.0C
+[15:42:59]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:43:04]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:43:04] [293/469] R5 pos=3 | A (intel-python) | nb_trascendentes_fast (G2)
+[15:43:07]   -> OK 0.3670s | chk=89053145.68545792 | T=70.0->78.0C
+[15:43:07]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:43:12]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:43:12] [294/469] R5 pos=1 | C (latest-314) | nb_stencil2d (G2)
+[15:43:17]   -> OK 1.4087s | chk=8001269.234697156 | T=75.0->74.0C
+[15:43:17]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[15:43:22]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:43:22] [295/469] R5 pos=2 | B (stock-311) | nb_stencil2d (G2)
+[15:43:27]   -> OK 1.3866s | chk=8001269.234697156 | T=78.0->73.0C
+[15:43:27]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:43:32]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:43:32] [296/469] R5 pos=3 | A (intel-python) | nb_stencil2d (G2)
+[15:43:37]   -> OK 1.4456s | chk=8001269.234697156 | T=73.0->76.0C
+[15:43:37]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:43:42]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:43:42] [297/469] R5 pos=1 | C (latest-314) | nb_mandelbrot (G2)
+[15:43:46]   -> OK 1.0644s | chk=456390529 | T=79.0->81.0C
+[15:43:46]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:44:31]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:44:31] [298/469] R5 pos=2 | B (stock-311) | nb_mandelbrot (G2)
+[15:44:35]   -> OK 1.0545s | chk=456390544 | T=82.0->71.0C
+[15:44:35]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[15:44:40]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:44:40] [299/469] R5 pos=3 | A (intel-python) | nb_mandelbrot (G2)
+[15:44:44]   -> OK 1.0545s | chk=456390544 | T=76.0->71.0C
+[15:44:44]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[15:44:49]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:44:49] [300/469] R5 pos=1 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[15:44:52]   -> OK 0.6507s | chk=89053145.68545792 | T=77.0->71.0C
+[15:44:52]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[15:45:02]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:45:02] [301/469] R5 pos=2 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[15:45:05]   -> OK 0.6222s | chk=89053145.68545792 | T=68.0->68.0C
+[15:45:05]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:45:10]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:45:10] [302/469] R5 pos=3 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[15:45:12]   -> OK 0.6211s | chk=89053145.68545792 | T=70.0->68.0C
+[15:45:12]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:45:17]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:45:17] [303/469] R5 pos=4 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[15:45:20]   -> OK 0.4142s | chk=89053145.68545792 | T=74.0->76.0C
+[15:45:20]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:45:25]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:45:25] [304/469] R5 pos=1 | D (nogil-314t) | np_matmul (G3)
+[15:45:30]   -> OK 1.5764s | chk=54014313191.82995 | T=81.0->84.0C
+[15:45:30]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[15:45:45]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:45:45] [305/469] R5 pos=2 | C (latest-314) | np_matmul (G3)
+[15:45:49]   -> OK 1.5783s | chk=54014313191.82995 | T=71.0->83.0C
+[15:45:49]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:46:29]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[15:46:29] [306/469] R5 pos=3 | B (stock-311) | np_matmul (G3)
+[15:46:34]   -> OK 1.5639s | chk=54014313191.82995 | T=68.0->86.0C
+[15:46:34]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[15:46:39]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:46:39] [307/469] R5 pos=4 | A (intel-python) | np_matmul (G3)
+[15:46:44]   -> OK 1.5068s | chk=54014313191.82995 | T=75.0->83.0C
+[15:46:44]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:46:54]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:46:54] [308/469] R5 pos=1 | D (nogil-314t) | np_solve (G3)
+[15:46:56]   -> OK 0.4553s | chk=0.006172099822419984 | T=70.0->83.0C
+[15:46:56]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:47:06]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:47:06] [309/469] R5 pos=2 | C (latest-314) | np_solve (G3)
+[15:47:09]   -> OK 0.4608s | chk=0.006172099822419984 | T=76.0->83.0C
+[15:47:09]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:47:14]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:47:14] [310/469] R5 pos=3 | B (stock-311) | np_solve (G3)
+[15:47:16]   -> OK 0.4518s | chk=0.006172099822419984 | T=70.0->83.0C
+[15:47:16]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:47:26]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:47:26] [311/469] R5 pos=4 | A (intel-python) | np_solve (G3)
+[15:47:29]   -> OK 0.4234s | chk=0.006172099822419985 | T=76.0->80.0C
+[15:47:29]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:47:34]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:47:34] [312/469] R5 pos=1 | D (nogil-314t) | np_eigh (G3)
+[15:47:41]   -> OK 2.7882s | chk=1620.5229048443393 | T=77.0->79.0C
+[15:47:41]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[15:48:01]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[15:48:01] [313/469] R5 pos=2 | C (latest-314) | np_eigh (G3)
+[15:48:08]   -> OK 2.7465s | chk=1620.5229048443418 | T=78.0->77.0C
+[15:48:08]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:48:43]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[15:48:43] [314/469] R5 pos=3 | B (stock-311) | np_eigh (G3)
+[15:48:50]   -> OK 2.8201s | chk=1620.5229048443418 | T=68.0->76.0C
+[15:48:50]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:49:00]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:49:00] [315/469] R5 pos=4 | A (intel-python) | np_eigh (G3)
+[15:49:05]   -> OK 1.9825s | chk=1620.5229048443402 | T=68.0->80.0C
+[15:49:05]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:49:35]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:49:35] [316/469] R5 pos=1 | D (nogil-314t) | np_svd (G3)
+[15:49:46]   -> OK 4.5252s | chk=1414.636570706493 | T=83.0->81.0C
+[15:49:46]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:50:16]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:50:16] [317/469] R5 pos=2 | C (latest-314) | np_svd (G3)
+[15:50:26]   -> OK 4.4745s | chk=1414.636570706493 | T=77.0->81.0C
+[15:50:26]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:51:06]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[15:51:06] [318/469] R5 pos=3 | B (stock-311) | np_svd (G3)
+[15:51:17]   -> OK 4.5005s | chk=1414.636570706493 | T=70.0->81.0C
+[15:51:17]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:52:02]   cooldown [hal]: tope 45s alcanzado (T=55.0 C)
+[15:52:02] [319/469] R5 pos=4 | A (intel-python) | np_svd (G3)
+[15:52:07]   -> OK 2.0149s | chk=1414.636570706493 | T=72.0->79.0C
+[15:52:07]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[15:52:37]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[15:52:37] [320/469] R5 pos=1 | D (nogil-314t) | np_fft2 (G3)
+[15:52:40]   -> OK 0.5318s | chk=17593659821.487648 | T=76.0->73.0C
+[15:52:40]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:52:45]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:52:45] [321/469] R5 pos=2 | C (latest-314) | np_fft2 (G3)
+[15:52:48]   -> OK 0.5320s | chk=17593659821.487648 | T=77.0->76.0C
+[15:52:48]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:53:03]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:53:03] [322/469] R5 pos=3 | B (stock-311) | np_fft2 (G3)
+[15:53:05]   -> OK 0.5183s | chk=17593659821.487648 | T=76.0->70.0C
+[15:53:05]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:53:10]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:53:10] [323/469] R5 pos=4 | A (intel-python) | np_fft2 (G3)
+[15:53:12]   -> OK 0.1739s | chk=17593659821.487648 | T=68.0->68.0C
+[15:53:12]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:53:17]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:53:17] [324/469] R5 pos=1 | D (nogil-314t) | sp_fft2_mt (G3)
+[15:53:19]   -> OK 0.1408s | chk=17593659821.487648 | T=76.0->76.0C
+[15:53:19]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[15:53:24]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:53:24] [325/469] R5 pos=2 | C (latest-314) | sp_fft2_mt (G3)
+[15:53:26]   -> OK 0.1419s | chk=17593659821.487648 | T=70.0->70.0C
+[15:53:26]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:53:31]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:53:31] [326/469] R5 pos=3 | B (stock-311) | sp_fft2_mt (G3)
+[15:53:33]   -> OK 0.2088s | chk=17593659821.487648 | T=68.0->68.0C
+[15:53:33]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:53:38]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:53:38] [327/469] R5 pos=4 | A (intel-python) | sp_fft2_mt (G3)
+[15:53:40]   -> OK 0.2226s | chk=17593659821.487648 | T=76.0->76.0C
+[15:53:40]   cooldown [hal]: inicio T=66.0 C (meta <55.0 C o max 45 s)
+[15:53:45]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:53:45] [328/469] R5 pos=1 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[15:53:48]   -> OK 0.6856s | chk=1328959.6312010493 | T=70.0->70.0C
+[15:53:48] [329/469] R5 pos=2 | C (latest-314) | sp_spsolve_poisson (G3)
+[15:53:51]   -> OK 0.7219s | chk=1328959.6312010493 | T=75.0->77.0C
+[15:53:51] [330/469] R5 pos=3 | B (stock-311) | sp_spsolve_poisson (G3)
+[15:53:54]   -> OK 0.7288s | chk=1328959.6312010493 | T=84.0->85.0C
+[15:53:54] [331/469] R5 pos=4 | A (intel-python) | sp_spsolve_poisson (G3)
+[15:53:57]   -> OK 0.6998s | chk=1328959.6312003406 | T=75.0->81.0C
+[15:53:57] [332/469] R5 pos=1 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[15:53:59]   -> OK 0.1995s | chk=0.508408415110315 | T=76.0->76.0C
+[15:53:59] [333/469] R5 pos=2 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[15:54:01]   -> OK 0.1726s | chk=0.5080152722137806 | T=78.0->78.0C
+[15:54:01] [334/469] R5 pos=3 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[15:54:03]   -> OK 0.1789s | chk=0.5080152722137806 | T=85.0->85.0C
+[15:54:03] [335/469] R5 pos=4 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[15:54:05]   -> OK 0.1916s | chk=0.5073688951232713 | T=72.0->72.0C
+[15:54:05] Checkpoint guardado tras ronda 5/7 en /home/rixuko/v2-campaign/resultados
+[15:54:05] --- Ronda 6/7 | orden G1/G3=['B', 'D', 'A', 'C'] | orden G2=['B', 'A', 'C'] ---
+[15:54:05] [336/469] R6 pos=1 | B (stock-311) | py_nbody (G1)
+[15:54:10]   -> OK 3.5700s | chk=-0.0005389275524372891 | T=71.0->89.0C
+[15:54:10] [337/469] R6 pos=2 | D (nogil-314t) | py_nbody (G1)
+[15:54:15]   -> OK 4.3617s | chk=-0.0005389275524372891 | T=74.0->90.0C
+[15:54:15] [338/469] R6 pos=3 | A (intel-python) | py_nbody (G1)
+[15:54:20]   -> OK 3.5483s | chk=-0.0005389275524372891 | T=77.0->97.0C
+[15:54:20] [339/469] R6 pos=4 | C (latest-314) | py_nbody (G1)
+[15:54:25]   -> OK 3.1209s | chk=-0.0005389275524372891 | T=80.0->97.0C
+[15:54:25] [340/469] R6 pos=1 | B (stock-311) | py_mandelbrot (G1)
+[15:54:27]   -> OK 0.7848s | chk=10284689 | T=76.0->76.0C
+[15:54:27] [341/469] R6 pos=2 | D (nogil-314t) | py_mandelbrot (G1)
+[15:54:30]   -> OK 0.9703s | chk=10284689 | T=70.0->70.0C
+[15:54:30] [342/469] R6 pos=3 | A (intel-python) | py_mandelbrot (G1)
+[15:54:32]   -> OK 0.8040s | chk=10284689 | T=82.0->82.0C
+[15:54:32] [343/469] R6 pos=4 | C (latest-314) | py_mandelbrot (G1)
+[15:54:34]   -> OK 0.6964s | chk=10284689 | T=66.0->66.0C
+[15:54:34] [344/469] R6 pos=1 | B (stock-311) | py_spectral_norm (G1)
+[15:54:37]   -> OK 1.7148s | chk=1.2742241313642397 | T=66.0->95.0C
+[15:54:37] [345/469] R6 pos=2 | D (nogil-314t) | py_spectral_norm (G1)
+[15:54:40]   -> OK 1.6430s | chk=1.2742241313642397 | T=72.0->93.0C
+[15:54:40] [346/469] R6 pos=3 | A (intel-python) | py_spectral_norm (G1)
+[15:54:43]   -> OK 1.6615s | chk=1.2742241313642397 | T=74.0->97.0C
+[15:54:43] [347/469] R6 pos=4 | C (latest-314) | py_spectral_norm (G1)
+[15:54:46]   -> OK 1.3938s | chk=1.2742241313642397 | T=71.0->100.0C
+[15:54:46] [348/469] R6 pos=1 | B (stock-311) | py_raytrace_oo (G1)
+[15:54:48]   -> OK 0.2301s | chk=77170.84088696093 | T=72.0->72.0C
+[15:54:48] [349/469] R6 pos=2 | D (nogil-314t) | py_raytrace_oo (G1)
+[15:54:49]   -> OK 0.2335s | chk=77170.84088696093 | T=73.0->73.0C
+[15:54:49] [350/469] R6 pos=3 | A (intel-python) | py_raytrace_oo (G1)
+[15:54:51]   -> OK 0.2283s | chk=77170.84088696093 | T=71.0->71.0C
+[15:54:51] [351/469] R6 pos=4 | C (latest-314) | py_raytrace_oo (G1)
+[15:54:53]   -> OK 0.1810s | chk=77170.84088696093 | T=62.0->62.0C
+[15:54:53] [352/469] R6 pos=1 | B (stock-311) | nb_raycast (G2)
+[15:54:57]   -> OK 0.8788s | chk=956166055.6714256 | T=75.0->80.0C
+[15:54:57]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[15:55:02]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:55:02] [353/469] R6 pos=2 | A (intel-python) | nb_raycast (G2)
+[15:55:05]   -> OK 0.8790s | chk=956166055.6714256 | T=69.0->78.0C
+[15:55:05]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:55:10]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:55:10] [354/469] R6 pos=3 | C (latest-314) | nb_raycast (G2)
+[15:55:14]   -> OK 0.7201s | chk=956166055.6714256 | T=73.0->85.0C
+[15:55:14]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[15:55:19]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:55:19] [355/469] R6 pos=1 | B (stock-311) | nb_trascendentes_strict (G2)
+[15:55:22]   -> OK 0.3639s | chk=89053145.68545792 | T=81.0->85.0C
+[15:55:22]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[15:55:27]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:55:27] [356/469] R6 pos=2 | A (intel-python) | nb_trascendentes_strict (G2)
+[15:55:29]   -> OK 0.3585s | chk=89053145.68545792 | T=71.0->78.0C
+[15:55:29]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:55:34]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:55:34] [357/469] R6 pos=3 | C (latest-314) | nb_trascendentes_strict (G2)
+[15:55:37]   -> OK 0.3643s | chk=89053145.68545792 | T=79.0->85.0C
+[15:55:37]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[15:55:42]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[15:55:42] [358/469] R6 pos=1 | B (stock-311) | nb_trascendentes_fast (G2)
+[15:55:44]   -> OK 0.3618s | chk=89053145.68545792 | T=75.0->77.0C
+[15:55:44]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:55:49]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:55:49] [359/469] R6 pos=2 | A (intel-python) | nb_trascendentes_fast (G2)
+[15:55:52]   -> OK 0.3640s | chk=89053145.68545792 | T=69.0->75.0C
+[15:55:52]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[15:55:57]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[15:55:57] [360/469] R6 pos=3 | C (latest-314) | nb_trascendentes_fast (G2)
+[15:56:00]   -> OK 0.3622s | chk=89053145.68545792 | T=75.0->78.0C
+[15:56:00]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[15:56:05]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:56:05] [361/469] R6 pos=1 | B (stock-311) | nb_stencil2d (G2)
+[15:56:11]   -> OK 1.9707s | chk=8001269.234697156 | T=81.0->69.0C
+[15:56:11]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:56:16]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:56:16] [362/469] R6 pos=2 | A (intel-python) | nb_stencil2d (G2)
+[15:56:22]   -> OK 1.9626s | chk=8001269.234697156 | T=73.0->73.0C
+[15:56:22]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[15:56:27]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:56:27] [363/469] R6 pos=3 | C (latest-314) | nb_stencil2d (G2)
+[15:56:33]   -> OK 1.9887s | chk=8001269.234697156 | T=79.0->70.0C
+[15:56:33]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:56:38]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:56:38] [364/469] R6 pos=1 | B (stock-311) | nb_mandelbrot (G2)
+[15:56:42]   -> OK 1.0544s | chk=456390544 | T=79.0->68.0C
+[15:56:42]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:56:47]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:56:47] [365/469] R6 pos=2 | A (intel-python) | nb_mandelbrot (G2)
+[15:56:51]   -> OK 1.0570s | chk=456390544 | T=74.0->68.0C
+[15:56:51]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[15:56:56]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[15:56:56] [366/469] R6 pos=3 | C (latest-314) | nb_mandelbrot (G2)
+[15:56:59]   -> OK 1.0668s | chk=456390529 | T=81.0->72.0C
+[15:56:59]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[15:57:04]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:57:04] [367/469] R6 pos=1 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[15:57:07]   -> OK 0.6254s | chk=89053145.68545792 | T=69.0->70.0C
+[15:57:07]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:57:12]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:57:12] [368/469] R6 pos=2 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[15:57:15]   -> OK 0.6351s | chk=89053145.68545792 | T=69.0->70.0C
+[15:57:15]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[15:57:20]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:57:20] [369/469] R6 pos=3 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[15:57:22]   -> OK 0.4049s | chk=89053145.68545792 | T=70.0->70.0C
+[15:57:22]   cooldown [hal]: inicio T=64.0 C (meta <55.0 C o max 45 s)
+[15:57:27]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:57:27] [370/469] R6 pos=4 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[15:57:30]   -> OK 0.6272s | chk=89053145.68545792 | T=75.0->69.0C
+[15:57:30]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[15:57:35]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:57:35] [371/469] R6 pos=1 | B (stock-311) | np_matmul (G3)
+[15:57:40]   -> OK 1.5404s | chk=54014313191.82995 | T=67.0->83.0C
+[15:57:40]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:57:45]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:57:45] [372/469] R6 pos=2 | D (nogil-314t) | np_matmul (G3)
+[15:57:50]   -> OK 1.6461s | chk=54014313191.82995 | T=74.0->88.0C
+[15:57:50]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[15:58:00]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:58:00] [373/469] R6 pos=3 | A (intel-python) | np_matmul (G3)
+[15:58:05]   -> OK 1.4975s | chk=54014313191.82995 | T=81.0->83.0C
+[15:58:05]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:58:20]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:58:20] [374/469] R6 pos=4 | C (latest-314) | np_matmul (G3)
+[15:58:24]   -> OK 1.5763s | chk=54014313191.82995 | T=71.0->83.0C
+[15:58:24]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:58:34]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:58:34] [375/469] R6 pos=1 | B (stock-311) | np_solve (G3)
+[15:58:37]   -> OK 0.4571s | chk=0.006172099822419984 | T=70.0->83.0C
+[15:58:37]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:58:42]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:58:42] [376/469] R6 pos=2 | D (nogil-314t) | np_solve (G3)
+[15:58:44]   -> OK 0.4486s | chk=0.006172099822419984 | T=75.0->86.0C
+[15:58:44]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[15:58:54]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[15:58:54] [377/469] R6 pos=3 | A (intel-python) | np_solve (G3)
+[15:58:57]   -> OK 0.4223s | chk=0.006172099822419985 | T=69.0->81.0C
+[15:58:57]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[15:59:02]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[15:59:02] [378/469] R6 pos=4 | C (latest-314) | np_solve (G3)
+[15:59:04]   -> OK 0.4517s | chk=0.006172099822419984 | T=73.0->83.0C
+[15:59:04]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[15:59:09]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[15:59:09] [379/469] R6 pos=1 | B (stock-311) | np_eigh (G3)
+[15:59:16]   -> OK 2.7610s | chk=1620.5229048443418 | T=76.0->77.0C
+[15:59:16]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:59:36]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[15:59:36] [380/469] R6 pos=2 | D (nogil-314t) | np_eigh (G3)
+[15:59:43]   -> OK 2.7793s | chk=1620.5229048443393 | T=73.0->77.0C
+[15:59:43]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[15:59:58]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[15:59:58] [381/469] R6 pos=3 | A (intel-python) | np_eigh (G3)
+[16:00:04]   -> OK 1.9606s | chk=1620.5229048443402 | T=75.0->79.0C
+[16:00:04]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:00:14]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:00:14] [382/469] R6 pos=4 | C (latest-314) | np_eigh (G3)
+[16:00:21]   -> OK 2.7788s | chk=1620.5229048443418 | T=69.0->79.0C
+[16:00:21]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:01:01]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[16:01:01] [383/469] R6 pos=1 | B (stock-311) | np_svd (G3)
+[16:01:11]   -> OK 4.5047s | chk=1414.636570706493 | T=76.0->80.0C
+[16:01:11]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[16:01:56]   cooldown [hal]: listo (45.0s, T=54.0 C < 55.0 C)
+[16:01:56] [384/469] R6 pos=2 | D (nogil-314t) | np_svd (G3)
+[16:02:07]   -> OK 4.5555s | chk=1414.636570706493 | T=73.0->80.0C
+[16:02:07]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[16:02:47]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[16:02:47] [385/469] R6 pos=3 | A (intel-python) | np_svd (G3)
+[16:02:52]   -> OK 1.9890s | chk=1414.636570706493 | T=70.0->79.0C
+[16:02:52]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:03:12]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:03:12] [386/469] R6 pos=4 | C (latest-314) | np_svd (G3)
+[16:03:23]   -> OK 4.5489s | chk=1414.636570706493 | T=76.0->80.0C
+[16:03:23]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[16:03:58]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[16:03:58] [387/469] R6 pos=1 | B (stock-311) | np_fft2 (G3)
+[16:04:00]   -> OK 0.4965s | chk=17593659821.487648 | T=72.0->72.0C
+[16:04:00]   cooldown [hal]: inicio T=72.0 C (meta <55.0 C o max 45 s)
+[16:04:05]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:04:05] [388/469] R6 pos=2 | D (nogil-314t) | np_fft2 (G3)
+[16:04:08]   -> OK 0.5110s | chk=17593659821.487648 | T=77.0->77.0C
+[16:04:08]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[16:04:33]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:04:33] [389/469] R6 pos=3 | A (intel-python) | np_fft2 (G3)
+[16:04:35]   -> OK 0.1682s | chk=17593659821.487648 | T=68.0->68.0C
+[16:04:35]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[16:04:40]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:04:40] [390/469] R6 pos=4 | C (latest-314) | np_fft2 (G3)
+[16:04:42]   -> OK 0.5153s | chk=17593659821.487648 | T=78.0->71.0C
+[16:04:42]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[16:04:47]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:04:47] [391/469] R6 pos=1 | B (stock-311) | sp_fft2_mt (G3)
+[16:04:49]   -> OK 0.1841s | chk=17593659821.487648 | T=76.0->76.0C
+[16:04:49]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[16:04:59]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:04:59] [392/469] R6 pos=2 | D (nogil-314t) | sp_fft2_mt (G3)
+[16:05:01]   -> OK 0.1243s | chk=17593659821.487648 | T=71.0->71.0C
+[16:05:01]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[16:05:06]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:05:06] [393/469] R6 pos=3 | A (intel-python) | sp_fft2_mt (G3)
+[16:05:08]   -> OK 0.2006s | chk=17593659821.487648 | T=77.0->77.0C
+[16:05:08]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[16:05:13]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:05:13] [394/469] R6 pos=4 | C (latest-314) | sp_fft2_mt (G3)
+[16:05:15]   -> OK 0.1292s | chk=17593659821.487648 | T=77.0->77.0C
+[16:05:15]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[16:05:20]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:05:20] [395/469] R6 pos=1 | B (stock-311) | sp_spsolve_poisson (G3)
+[16:05:23]   -> OK 0.7260s | chk=1328959.6312010493 | T=74.0->83.0C
+[16:05:23] [396/469] R6 pos=2 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[16:05:26]   -> OK 0.6860s | chk=1328959.6312010493 | T=77.0->85.0C
+[16:05:26] [397/469] R6 pos=3 | A (intel-python) | sp_spsolve_poisson (G3)
+[16:05:29]   -> OK 0.6875s | chk=1328959.6312003406 | T=69.0->80.0C
+[16:05:29] [398/469] R6 pos=4 | C (latest-314) | sp_spsolve_poisson (G3)
+[16:05:32]   -> OK 0.7301s | chk=1328959.6312010493 | T=77.0->84.0C
+[16:05:32] [399/469] R6 pos=1 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[16:05:34]   -> OK 0.1778s | chk=0.5080152722137806 | T=73.0->73.0C
+[16:05:34] [400/469] R6 pos=2 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[16:05:36]   -> OK 0.1994s | chk=0.508408415110315 | T=79.0->79.0C
+[16:05:36] [401/469] R6 pos=3 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[16:05:38]   -> OK 0.1912s | chk=0.5073688951232713 | T=75.0->75.0C
+[16:05:38] [402/469] R6 pos=4 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[16:05:40]   -> OK 0.1826s | chk=0.5080152722137806 | T=74.0->74.0C
+[16:05:40] Checkpoint guardado tras ronda 6/7 en /home/rixuko/v2-campaign/resultados
+[16:05:40] --- Ronda 7/7 | orden G1/G3=['B', 'A', 'C', 'D'] | orden G2=['C', 'A', 'B'] ---
+[16:05:40] [403/469] R7 pos=1 | B (stock-311) | py_nbody (G1)
+[16:05:45]   -> OK 3.6091s | chk=-0.0005389275524372891 | T=68.0->87.0C
+[16:05:45] [404/469] R7 pos=2 | A (intel-python) | py_nbody (G1)
+[16:05:50]   -> OK 3.5666s | chk=-0.0005389275524372891 | T=77.0->99.0C
+[16:05:50] [405/469] R7 pos=3 | C (latest-314) | py_nbody (G1)
+[16:05:54]   -> OK 3.1280s | chk=-0.0005389275524372891 | T=75.0->97.0C
+[16:05:54] [406/469] R7 pos=4 | D (nogil-314t) | py_nbody (G1)
+[16:06:00]   -> OK 4.3681s | chk=-0.0005389275524372891 | T=69.0->86.0C
+[16:06:00] [407/469] R7 pos=1 | B (stock-311) | py_mandelbrot (G1)
+[16:06:02]   -> OK 0.7855s | chk=10284689 | T=69.0->69.0C
+[16:06:02] [408/469] R7 pos=2 | A (intel-python) | py_mandelbrot (G1)
+[16:06:05]   -> OK 0.8205s | chk=10284689 | T=73.0->73.0C
+[16:06:05] [409/469] R7 pos=3 | C (latest-314) | py_mandelbrot (G1)
+[16:06:07]   -> OK 0.6963s | chk=10284689 | T=76.0->76.0C
+[16:06:07] [410/469] R7 pos=4 | D (nogil-314t) | py_mandelbrot (G1)
+[16:06:09]   -> OK 0.9946s | chk=10284689 | T=76.0->76.0C
+[16:06:09] [411/469] R7 pos=1 | B (stock-311) | py_spectral_norm (G1)
+[16:06:12]   -> OK 1.7206s | chk=1.2742241313642397 | T=65.0->85.0C
+[16:06:12] [412/469] R7 pos=2 | A (intel-python) | py_spectral_norm (G1)
+[16:06:15]   -> OK 1.6095s | chk=1.2742241313642397 | T=71.0->96.0C
+[16:06:15] [413/469] R7 pos=3 | C (latest-314) | py_spectral_norm (G1)
+[16:06:18]   -> OK 1.4160s | chk=1.2742241313642397 | T=69.0->91.0C
+[16:06:18] [414/469] R7 pos=4 | D (nogil-314t) | py_spectral_norm (G1)
+[16:06:21]   -> OK 1.6629s | chk=1.2742241313642397 | T=68.0->93.0C
+[16:06:21] [415/469] R7 pos=1 | B (stock-311) | py_raytrace_oo (G1)
+[16:06:23]   -> OK 0.2325s | chk=77170.84088696093 | T=64.0->64.0C
+[16:06:23] [416/469] R7 pos=2 | A (intel-python) | py_raytrace_oo (G1)
+[16:06:25]   -> OK 0.2353s | chk=77170.84088696093 | T=64.0->64.0C
+[16:06:25] [417/469] R7 pos=3 | C (latest-314) | py_raytrace_oo (G1)
+[16:06:26]   -> OK 0.1781s | chk=77170.84088696093 | T=70.0->70.0C
+[16:06:26] [418/469] R7 pos=4 | D (nogil-314t) | py_raytrace_oo (G1)
+[16:06:28]   -> OK 0.2338s | chk=77170.84088696093 | T=70.0->70.0C
+[16:06:28] [419/469] R7 pos=1 | C (latest-314) | nb_raycast (G2)
+[16:06:31]   -> OK 0.7205s | chk=956166055.6714256 | T=66.0->79.0C
+[16:06:31]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:06:36]   cooldown [hal]: listo (5.0s, T=49.0 C < 55.0 C)
+[16:06:36] [420/469] R7 pos=2 | A (intel-python) | nb_raycast (G2)
+[16:06:40]   -> OK 0.8813s | chk=956166055.6714256 | T=68.0->77.0C
+[16:06:40]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[16:06:45]   cooldown [hal]: listo (5.0s, T=49.0 C < 55.0 C)
+[16:06:45] [421/469] R7 pos=3 | B (stock-311) | nb_raycast (G2)
+[16:06:49]   -> OK 0.8792s | chk=956166055.6714256 | T=77.0->76.0C
+[16:06:49]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[16:06:54]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[16:06:54] [422/469] R7 pos=1 | C (latest-314) | nb_trascendentes_strict (G2)
+[16:06:57]   -> OK 0.3620s | chk=89053145.68545792 | T=73.0->78.0C
+[16:06:57]   cooldown [hal]: inicio T=78.0 C (meta <55.0 C o max 45 s)
+[16:07:02]   cooldown [hal]: listo (5.0s, T=50.0 C < 55.0 C)
+[16:07:02] [423/469] R7 pos=2 | A (intel-python) | nb_trascendentes_strict (G2)
+[16:07:04]   -> OK 0.3639s | chk=89053145.68545792 | T=68.0->77.0C
+[16:07:04]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[16:07:09]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[16:07:09] [424/469] R7 pos=3 | B (stock-311) | nb_trascendentes_strict (G2)
+[16:07:12]   -> OK 0.3619s | chk=89053145.68545792 | T=74.0->77.0C
+[16:07:12]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[16:07:17]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[16:07:17] [425/469] R7 pos=1 | C (latest-314) | nb_trascendentes_fast (G2)
+[16:07:19]   -> OK 0.3585s | chk=89053145.68545792 | T=74.0->75.0C
+[16:07:19]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[16:07:24]   cooldown [hal]: listo (5.0s, T=51.0 C < 55.0 C)
+[16:07:24] [426/469] R7 pos=2 | A (intel-python) | nb_trascendentes_fast (G2)
+[16:07:27]   -> OK 0.4291s | chk=89053145.68545792 | T=69.0->75.0C
+[16:07:27]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[16:07:32]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[16:07:32] [427/469] R7 pos=3 | B (stock-311) | nb_trascendentes_fast (G2)
+[16:07:35]   -> OK 0.3593s | chk=89053145.68545792 | T=74.0->75.0C
+[16:07:35]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[16:07:40]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:07:40] [428/469] R7 pos=1 | C (latest-314) | nb_stencil2d (G2)
+[16:07:45]   -> OK 1.7767s | chk=8001269.234697156 | T=75.0->69.0C
+[16:07:45]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[16:07:50]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:07:50] [429/469] R7 pos=2 | A (intel-python) | nb_stencil2d (G2)
+[16:07:56]   -> OK 1.7843s | chk=8001269.234697156 | T=70.0->73.0C
+[16:07:56]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[16:08:01]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:08:01] [430/469] R7 pos=3 | B (stock-311) | nb_stencil2d (G2)
+[16:08:07]   -> OK 1.7874s | chk=8001269.234697156 | T=77.0->73.0C
+[16:08:07]   cooldown [hal]: inicio T=73.0 C (meta <55.0 C o max 45 s)
+[16:08:12]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:08:12] [431/469] R7 pos=1 | C (latest-314) | nb_mandelbrot (G2)
+[16:08:16]   -> OK 1.0552s | chk=456390529 | T=70.0->64.0C
+[16:08:16]   cooldown [hal]: inicio T=64.0 C (meta <55.0 C o max 45 s)
+[16:08:21]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:08:21] [432/469] R7 pos=2 | A (intel-python) | nb_mandelbrot (G2)
+[16:08:25]   -> OK 1.0549s | chk=456390544 | T=73.0->68.0C
+[16:08:25]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[16:08:30]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:08:30] [433/469] R7 pos=3 | B (stock-311) | nb_mandelbrot (G2)
+[16:08:33]   -> OK 1.0650s | chk=456390544 | T=81.0->71.0C
+[16:08:33]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[16:08:38]   cooldown [hal]: listo (5.0s, T=52.0 C < 55.0 C)
+[16:08:38] [434/469] R7 pos=1 | B (stock-311) | np_ufuncs_trascendentes (G3)
+[16:08:41]   -> OK 0.6209s | chk=89053145.68545792 | T=74.0->70.0C
+[16:08:41]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[16:08:46]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:08:46] [435/469] R7 pos=2 | A (intel-python) | np_ufuncs_trascendentes (G3)
+[16:08:49]   -> OK 0.4009s | chk=89053145.68545792 | T=71.0->71.0C
+[16:08:49]   cooldown [hal]: inicio T=67.0 C (meta <55.0 C o max 45 s)
+[16:08:54]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:08:54] [436/469] R7 pos=3 | C (latest-314) | np_ufuncs_trascendentes (G3)
+[16:08:56]   -> OK 0.6210s | chk=89053145.68545792 | T=69.0->69.0C
+[16:08:56]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[16:09:01]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:09:01] [437/469] R7 pos=4 | D (nogil-314t) | np_ufuncs_trascendentes (G3)
+[16:09:04]   -> OK 0.6435s | chk=89053145.68545792 | T=77.0->76.0C
+[16:09:04]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[16:09:09]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:09:09] [438/469] R7 pos=1 | B (stock-311) | np_matmul (G3)
+[16:09:14]   -> OK 1.6063s | chk=54014313191.82995 | T=69.0->82.0C
+[16:09:14]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:09:19]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:09:19] [439/469] R7 pos=2 | A (intel-python) | np_matmul (G3)
+[16:09:24]   -> OK 1.4742s | chk=54014313191.82995 | T=69.0->82.0C
+[16:09:24]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:09:39]   cooldown [hal]: listo (15.0s, T=53.0 C < 55.0 C)
+[16:09:39] [440/469] R7 pos=3 | C (latest-314) | np_matmul (G3)
+[16:09:44]   -> OK 1.6183s | chk=54014313191.82995 | T=71.0->84.0C
+[16:09:44]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:09:49]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:09:49] [441/469] R7 pos=4 | D (nogil-314t) | np_matmul (G3)
+[16:09:53]   -> OK 1.6129s | chk=54014313191.82995 | T=76.0->86.0C
+[16:09:53]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:10:03]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:10:03] [442/469] R7 pos=1 | B (stock-311) | np_solve (G3)
+[16:10:06]   -> OK 0.4533s | chk=0.006172099822419984 | T=69.0->84.0C
+[16:10:06]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:10:16]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:10:16] [443/469] R7 pos=2 | A (intel-python) | np_solve (G3)
+[16:10:18]   -> OK 0.4207s | chk=0.006172099822419985 | T=83.0->79.0C
+[16:10:18]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:10:28]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:10:28] [444/469] R7 pos=3 | C (latest-314) | np_solve (G3)
+[16:10:31]   -> OK 0.4509s | chk=0.006172099822419984 | T=71.0->83.0C
+[16:10:31]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:10:36]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:10:36] [445/469] R7 pos=4 | D (nogil-314t) | np_solve (G3)
+[16:10:38]   -> OK 0.4470s | chk=0.006172099822419984 | T=71.0->83.0C
+[16:10:38]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:10:43]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:10:43] [446/469] R7 pos=1 | B (stock-311) | np_eigh (G3)
+[16:10:50]   -> OK 2.8124s | chk=1620.5229048443418 | T=73.0->76.0C
+[16:10:50]   cooldown [hal]: inicio T=76.0 C (meta <55.0 C o max 45 s)
+[16:11:10]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:11:10] [447/469] R7 pos=2 | A (intel-python) | np_eigh (G3)
+[16:11:16]   -> OK 1.9482s | chk=1620.5229048443402 | T=76.0->79.0C
+[16:11:16]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:11:26]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:11:26] [448/469] R7 pos=3 | C (latest-314) | np_eigh (G3)
+[16:11:33]   -> OK 2.7785s | chk=1620.5229048443418 | T=76.0->79.0C
+[16:11:33]   cooldown [hal]: inicio T=79.0 C (meta <55.0 C o max 45 s)
+[16:12:03]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[16:12:03] [449/469] R7 pos=4 | D (nogil-314t) | np_eigh (G3)
+[16:12:10]   -> OK 2.7861s | chk=1620.5229048443393 | T=77.0->77.0C
+[16:12:10]   cooldown [hal]: inicio T=77.0 C (meta <55.0 C o max 45 s)
+[16:12:35]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:12:35] [450/469] R7 pos=1 | B (stock-311) | np_svd (G3)
+[16:12:45]   -> OK 4.5202s | chk=1414.636570706493 | T=76.0->82.0C
+[16:12:45]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:13:20]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[16:13:20] [451/469] R7 pos=2 | A (intel-python) | np_svd (G3)
+[16:13:26]   -> OK 2.0085s | chk=1414.636570706493 | T=74.0->80.0C
+[16:13:26]   cooldown [hal]: inicio T=80.0 C (meta <55.0 C o max 45 s)
+[16:14:01]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[16:14:01] [452/469] R7 pos=3 | C (latest-314) | np_svd (G3)
+[16:14:11]   -> OK 4.5211s | chk=1414.636570706493 | T=74.0->81.0C
+[16:14:11]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[16:14:46]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[16:14:46] [453/469] R7 pos=4 | D (nogil-314t) | np_svd (G3)
+[16:14:57]   -> OK 4.5684s | chk=1414.636570706493 | T=83.0->81.0C
+[16:14:57]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[16:15:37]   cooldown [hal]: listo (40.0s, T=54.0 C < 55.0 C)
+[16:15:37] [454/469] R7 pos=1 | B (stock-311) | np_fft2 (G3)
+[16:15:39]   -> OK 0.5060s | chk=17593659821.487648 | T=76.0->70.0C
+[16:15:39]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[16:15:54]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:15:54] [455/469] R7 pos=2 | A (intel-python) | np_fft2 (G3)
+[16:15:56]   -> OK 0.1560s | chk=17593659821.487648 | T=69.0->69.0C
+[16:15:56]   cooldown [hal]: inicio T=69.0 C (meta <55.0 C o max 45 s)
+[16:16:06]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:16:06] [456/469] R7 pos=3 | C (latest-314) | np_fft2 (G3)
+[16:16:09]   -> OK 0.5099s | chk=17593659821.487648 | T=70.0->70.0C
+[16:16:09]   cooldown [hal]: inicio T=70.0 C (meta <55.0 C o max 45 s)
+[16:16:14]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:16:14] [457/469] R7 pos=4 | D (nogil-314t) | np_fft2 (G3)
+[16:16:16]   -> OK 0.5035s | chk=17593659821.487648 | T=76.0->71.0C
+[16:16:16]   cooldown [hal]: inicio T=71.0 C (meta <55.0 C o max 45 s)
+[16:16:21]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:16:21] [458/469] R7 pos=1 | B (stock-311) | sp_fft2_mt (G3)
+[16:16:23]   -> OK 0.1854s | chk=17593659821.487648 | T=65.0->65.0C
+[16:16:23]   cooldown [hal]: inicio T=65.0 C (meta <55.0 C o max 45 s)
+[16:16:33]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:16:33] [459/469] R7 pos=2 | A (intel-python) | sp_fft2_mt (G3)
+[16:16:35]   -> OK 0.2054s | chk=17593659821.487648 | T=73.0->73.0C
+[16:16:35]   cooldown [hal]: inicio T=68.0 C (meta <55.0 C o max 45 s)
+[16:16:40]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:16:40] [460/469] R7 pos=3 | C (latest-314) | sp_fft2_mt (G3)
+[16:16:42]   -> OK 0.1225s | chk=17593659821.487648 | T=75.0->75.0C
+[16:16:42]   cooldown [hal]: inicio T=75.0 C (meta <55.0 C o max 45 s)
+[16:16:47]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:16:47] [461/469] R7 pos=4 | D (nogil-314t) | sp_fft2_mt (G3)
+[16:16:49]   -> OK 0.1233s | chk=17593659821.487648 | T=74.0->74.0C
+[16:16:49]   cooldown [hal]: inicio T=74.0 C (meta <55.0 C o max 45 s)
+[16:16:54]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:16:54] [462/469] R7 pos=1 | B (stock-311) | sp_spsolve_poisson (G3)
+[16:16:57]   -> OK 0.7275s | chk=1328959.6312010493 | T=82.0->83.0C
+[16:16:57] [463/469] R7 pos=2 | A (intel-python) | sp_spsolve_poisson (G3)
+[16:17:00]   -> OK 0.6868s | chk=1328959.6312003406 | T=76.0->80.0C
+[16:17:00] [464/469] R7 pos=3 | C (latest-314) | sp_spsolve_poisson (G3)
+[16:17:03]   -> OK 0.7213s | chk=1328959.6312010493 | T=69.0->77.0C
+[16:17:03] [465/469] R7 pos=4 | D (nogil-314t) | sp_spsolve_poisson (G3)
+[16:17:06]   -> OK 0.6902s | chk=1328959.6312010493 | T=76.0->77.0C
+[16:17:06] [466/469] R7 pos=1 | B (stock-311) | sp_rosenbrock_lbfgsb (G3)
+[16:17:08]   -> OK 0.1783s | chk=0.5080152722137806 | T=71.0->71.0C
+[16:17:08] [467/469] R7 pos=2 | A (intel-python) | sp_rosenbrock_lbfgsb (G3)
+[16:17:10]   -> OK 0.1893s | chk=0.5073688951232713 | T=77.0->77.0C
+[16:17:10] [468/469] R7 pos=3 | C (latest-314) | sp_rosenbrock_lbfgsb (G3)
+[16:17:12]   -> OK 0.1703s | chk=0.5080152722137806 | T=76.0->76.0C
+[16:17:12] [469/469] R7 pos=4 | D (nogil-314t) | sp_rosenbrock_lbfgsb (G3)
+[16:17:14]   -> OK 0.2032s | chk=0.508408415110315 | T=81.0->81.0C
+[16:17:14] Checkpoint guardado tras ronda 7/7 en /home/rixuko/v2-campaign/resultados
+[16:17:14] Resultado final [A/base]: /home/rixuko/v2-campaign/resultados/v2-hal-A-base.json
+[16:17:14] Resultado final [B/base]: /home/rixuko/v2-campaign/resultados/v2-hal-B-base.json
+[16:17:14] Resultado final [C/base]: /home/rixuko/v2-campaign/resultados/v2-hal-C-base.json
+[16:17:14] Resultado final [D/base]: /home/rixuko/v2-campaign/resultados/v2-hal-D-base.json
+[16:17:14] === Iniciando pasada 'jit1 (C Grupo 1)' | machine=hal (fisicos=6) | envs=['C'] | benches=4 | reps=7 | variant=jit1 | threads=physical | jit=on | smoke=False | cooldown=False ===
+[16:17:15] --- Ronda 1/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:17:15] [1/28] R1 pos=1 | C (latest-314) | py_nbody (G1)
+[16:17:20]   -> OK 3.5041s | chk=-0.0005389275524372891 | T=73.0->86.0C
+[16:17:20] [2/28] R1 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:17:22]   -> OK 0.5579s | chk=10284689 | T=74.0->74.0C
+[16:17:22] [3/28] R1 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:17:25]   -> OK 1.2712s | chk=1.2742241313642397 | T=80.0->97.0C
+[16:17:25] [4/28] R1 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:17:26]   -> OK 0.1816s | chk=77170.84088696093 | T=71.0->71.0C
+[16:17:26] Checkpoint guardado tras ronda 1/7 en /home/rixuko/v2-campaign/resultados
+[16:17:26] --- Ronda 2/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:17:26] [5/28] R2 pos=1 | C (latest-314) | py_nbody (G1)
+[16:17:31]   -> OK 3.3722s | chk=-0.0005389275524372891 | T=81.0->95.0C
+[16:17:31] [6/28] R2 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:17:33]   -> OK 0.5596s | chk=10284689 | T=77.0->77.0C
+[16:17:33] [7/28] R2 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:17:36]   -> OK 1.2817s | chk=1.2742241313642397 | T=80.0->98.0C
+[16:17:36] [8/28] R2 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:17:37]   -> OK 0.1770s | chk=77170.84088696093 | T=76.0->76.0C
+[16:17:37] Checkpoint guardado tras ronda 2/7 en /home/rixuko/v2-campaign/resultados
+[16:17:37] --- Ronda 3/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:17:37] [9/28] R3 pos=1 | C (latest-314) | py_nbody (G1)
+[16:17:42]   -> OK 3.4390s | chk=-0.0005389275524372891 | T=87.0->100.0C
+[16:17:42] [10/28] R3 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:17:44]   -> OK 0.5775s | chk=10284689 | T=82.0->82.0C
+[16:17:44] [11/28] R3 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:17:47]   -> OK 1.2739s | chk=1.2742241313642397 | T=70.0->94.0C
+[16:17:47] [12/28] R3 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:17:49]   -> OK 0.1844s | chk=77170.84088696093 | T=67.0->67.0C
+[16:17:49] Checkpoint guardado tras ronda 3/7 en /home/rixuko/v2-campaign/resultados
+[16:17:49] --- Ronda 4/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:17:49] [13/28] R4 pos=1 | C (latest-314) | py_nbody (G1)
+[16:17:53]   -> OK 3.3455s | chk=-0.0005389275524372891 | T=69.0->83.0C
+[16:17:53] [14/28] R4 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:17:55]   -> OK 0.5560s | chk=10284689 | T=69.0->69.0C
+[16:17:55] [15/28] R4 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:17:58]   -> OK 1.2755s | chk=1.2742241313642397 | T=65.0->83.0C
+[16:17:58] [16/28] R4 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:18:00]   -> OK 0.1804s | chk=77170.84088696093 | T=79.0->79.0C
+[16:18:00] Checkpoint guardado tras ronda 4/7 en /home/rixuko/v2-campaign/resultados
+[16:18:00] --- Ronda 5/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:18:00] [17/28] R5 pos=1 | C (latest-314) | py_nbody (G1)
+[16:18:05]   -> OK 3.4013s | chk=-0.0005389275524372891 | T=72.0->87.0C
+[16:18:05] [18/28] R5 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:18:07]   -> OK 0.5560s | chk=10284689 | T=74.0->74.0C
+[16:18:07] [19/28] R5 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:18:09]   -> OK 1.2780s | chk=1.2742241313642397 | T=73.0->89.0C
+[16:18:09] [20/28] R5 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:18:11]   -> OK 0.1785s | chk=77170.84088696093 | T=70.0->70.0C
+[16:18:11] Checkpoint guardado tras ronda 5/7 en /home/rixuko/v2-campaign/resultados
+[16:18:11] --- Ronda 6/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:18:11] [21/28] R6 pos=1 | C (latest-314) | py_nbody (G1)
+[16:18:16]   -> OK 3.3806s | chk=-0.0005389275524372891 | T=67.0->91.0C
+[16:18:16] [22/28] R6 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:18:18]   -> OK 0.5546s | chk=10284689 | T=74.0->74.0C
+[16:18:18] [23/28] R6 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:18:21]   -> OK 1.2738s | chk=1.2742241313642397 | T=68.0->92.0C
+[16:18:21] [24/28] R6 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:18:22]   -> OK 0.1781s | chk=77170.84088696093 | T=73.0->73.0C
+[16:18:22] Checkpoint guardado tras ronda 6/7 en /home/rixuko/v2-campaign/resultados
+[16:18:22] --- Ronda 7/7 | orden G1/G3=['C'] | orden G2=['C'] ---
+[16:18:22] [25/28] R7 pos=1 | C (latest-314) | py_nbody (G1)
+[16:18:27]   -> OK 3.4261s | chk=-0.0005389275524372891 | T=66.0->79.0C
+[16:18:27] [26/28] R7 pos=1 | C (latest-314) | py_mandelbrot (G1)
+[16:18:29]   -> OK 0.5545s | chk=10284689 | T=65.0->65.0C
+[16:18:29] [27/28] R7 pos=1 | C (latest-314) | py_spectral_norm (G1)
+[16:18:32]   -> OK 1.3063s | chk=1.2742241313642397 | T=72.0->100.0C
+[16:18:32] [28/28] R7 pos=1 | C (latest-314) | py_raytrace_oo (G1)
+[16:18:33]   -> OK 0.1784s | chk=77170.84088696093 | T=73.0->73.0C
+[16:18:33] Checkpoint guardado tras ronda 7/7 en /home/rixuko/v2-campaign/resultados
+[16:18:33] Resultado final [C/jit1]: /home/rixuko/v2-campaign/resultados/v2-hal-C-jit1.json
+[16:18:33] === Fin run_v2.py | exitosos/skipped=497 | fallidos=0 ===
+=== PASADA BASE+JIT exit=0 2026-11-29T22:18:34Z ===
+[16:18:35] === Iniciando pasada 'ootb' | machine=hal (fisicos=6) | envs=['A', 'B', 'C', 'D'] | benches=2 | reps=7 | variant=ootb | threads=ootb | jit=off | smoke=False | cooldown=True ===
+[16:18:35] --- Ronda 1/7 | orden G1/G3=['D', 'A', 'B', 'C'] | orden G2=['A', 'B', 'C'] ---
+[16:18:35] [1/49] R1 pos=1 | D (nogil-314t) | np_matmul (G3)
+[16:18:40]   -> OK 1.6882s | chk=54014313191.82995 | T=73.0->85.0C
+[16:18:40]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[16:18:45]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:18:45] [2/49] R1 pos=2 | A (intel-python) | np_matmul (G3)
+[16:18:49]   -> OK 1.4714s | chk=54014313191.82995 | T=67.0->82.0C
+[16:18:49]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:18:54]   cooldown [hal]: listo (5.0s, T=53.0 C < 55.0 C)
+[16:18:54] [3/49] R1 pos=3 | B (stock-311) | np_matmul (G3)
+[16:18:59]   -> OK 1.6547s | chk=54014313191.82995 | T=76.0->86.0C
+[16:18:59]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:19:09]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:19:09] [4/49] R1 pos=4 | C (latest-314) | np_matmul (G3)
+[16:19:14]   -> OK 1.6894s | chk=54014313191.82995 | T=71.0->88.0C
+[16:19:14]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:19:24]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:19:24] [5/49] R1 pos=1 | A (intel-python) | nb_raycast (G2)
+[16:19:28]   -> OK 0.8254s | chk=956166055.6714256 | T=75.0->84.0C
+[16:19:28]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:19:38]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:19:38] [6/49] R1 pos=2 | B (stock-311) | nb_raycast (G2)
+[16:19:42]   -> OK 0.8241s | chk=956166055.6714256 | T=79.0->83.0C
+[16:19:42]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:19:52]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:19:52] [7/49] R1 pos=3 | C (latest-314) | nb_raycast (G2)
+[16:19:55]   -> OK 0.6405s | chk=956166055.6714256 | T=77.0->81.0C
+[16:19:55]   cooldown [hal]: inicio T=81.0 C (meta <55.0 C o max 45 s)
+[16:20:05]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:20:05] Checkpoint guardado tras ronda 1/7 en /home/rixuko/v2-campaign/resultados
+[16:20:05] --- Ronda 2/7 | orden G1/G3=['B', 'D', 'C', 'A'] | orden G2=['B', 'C', 'A'] ---
+[16:20:05] [8/49] R2 pos=1 | B (stock-311) | np_matmul (G3)
+[16:20:10]   -> OK 1.6854s | chk=54014313191.82995 | T=71.0->86.0C
+[16:20:10]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:20:25]   cooldown [hal]: listo (15.0s, T=53.0 C < 55.0 C)
+[16:20:25] [9/49] R2 pos=2 | D (nogil-314t) | np_matmul (G3)
+[16:20:30]   -> OK 1.6787s | chk=54014313191.82995 | T=68.0->86.0C
+[16:20:30]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:20:45]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:20:45] [10/49] R2 pos=3 | C (latest-314) | np_matmul (G3)
+[16:20:51]   -> OK 1.6845s | chk=54014313191.82995 | T=70.0->85.0C
+[16:20:51]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[16:21:01]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:21:01] [11/49] R2 pos=4 | A (intel-python) | np_matmul (G3)
+[16:21:05]   -> OK 1.4910s | chk=54014313191.82995 | T=76.0->83.0C
+[16:21:05]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:21:30]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:21:30] [12/49] R2 pos=1 | B (stock-311) | nb_raycast (G2)
+[16:21:34]   -> OK 0.8285s | chk=956166055.6714256 | T=81.0->84.0C
+[16:21:34]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:21:39]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:21:39] [13/49] R2 pos=2 | C (latest-314) | nb_raycast (G2)
+[16:21:42]   -> OK 0.6393s | chk=956166055.6714256 | T=82.0->89.0C
+[16:21:42]   cooldown [hal]: inicio T=89.0 C (meta <55.0 C o max 45 s)
+[16:21:57]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:21:57] [14/49] R2 pos=3 | A (intel-python) | nb_raycast (G2)
+[16:22:01]   -> OK 0.8267s | chk=956166055.6714256 | T=75.0->84.0C
+[16:22:01]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:22:11]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:22:11] Checkpoint guardado tras ronda 2/7 en /home/rixuko/v2-campaign/resultados
+[16:22:11] --- Ronda 3/7 | orden G1/G3=['C', 'A', 'D', 'B'] | orden G2=['C', 'A', 'B'] ---
+[16:22:11] [15/49] R3 pos=1 | C (latest-314) | np_matmul (G3)
+[16:22:16]   -> OK 1.6869s | chk=54014313191.82995 | T=77.0->88.0C
+[16:22:16]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:22:31]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:22:31] [16/49] R3 pos=2 | A (intel-python) | np_matmul (G3)
+[16:22:36]   -> OK 1.4943s | chk=54014313191.82995 | T=71.0->82.0C
+[16:22:36]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:22:56]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:22:56] [17/49] R3 pos=3 | D (nogil-314t) | np_matmul (G3)
+[16:23:01]   -> OK 1.6900s | chk=54014313191.82995 | T=77.0->89.0C
+[16:23:01]   cooldown [hal]: inicio T=89.0 C (meta <55.0 C o max 45 s)
+[16:23:16]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:23:16] [18/49] R3 pos=4 | B (stock-311) | np_matmul (G3)
+[16:23:21]   -> OK 1.6901s | chk=54014313191.82995 | T=70.0->89.0C
+[16:23:21]   cooldown [hal]: inicio T=89.0 C (meta <55.0 C o max 45 s)
+[16:23:51]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[16:23:51] [19/49] R3 pos=1 | C (latest-314) | nb_raycast (G2)
+[16:23:55]   -> OK 0.6424s | chk=956166055.6714256 | T=82.0->82.0C
+[16:23:55]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:24:00]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:24:00] [20/49] R3 pos=2 | A (intel-python) | nb_raycast (G2)
+[16:24:03]   -> OK 0.8309s | chk=956166055.6714256 | T=76.0->84.0C
+[16:24:03]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:24:23]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:24:23] [21/49] R3 pos=3 | B (stock-311) | nb_raycast (G2)
+[16:24:27]   -> OK 0.8307s | chk=956166055.6714256 | T=80.0->82.0C
+[16:24:27]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:24:32]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:24:32] Checkpoint guardado tras ronda 3/7 en /home/rixuko/v2-campaign/resultados
+[16:24:32] --- Ronda 4/7 | orden G1/G3=['A', 'C', 'B', 'D'] | orden G2=['A', 'C', 'B'] ---
+[16:24:32] [22/49] R4 pos=1 | A (intel-python) | np_matmul (G3)
+[16:24:37]   -> OK 1.4951s | chk=54014313191.82995 | T=70.0->84.0C
+[16:24:37]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:25:12]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[16:25:12] [23/49] R4 pos=2 | C (latest-314) | np_matmul (G3)
+[16:25:17]   -> OK 1.6808s | chk=54014313191.82995 | T=83.0->86.0C
+[16:25:17]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:25:42]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:25:42] [24/49] R4 pos=3 | B (stock-311) | np_matmul (G3)
+[16:25:47]   -> OK 1.7066s | chk=54014313191.82995 | T=72.0->88.0C
+[16:25:47]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:25:57]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:25:57] [25/49] R4 pos=4 | D (nogil-314t) | np_matmul (G3)
+[16:26:02]   -> OK 1.6976s | chk=54014313191.82995 | T=76.0->89.0C
+[16:26:02]   cooldown [hal]: inicio T=89.0 C (meta <55.0 C o max 45 s)
+[16:26:27]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:26:27] [26/49] R4 pos=1 | A (intel-python) | nb_raycast (G2)
+[16:26:31]   -> OK 0.8277s | chk=956166055.6714256 | T=75.0->86.0C
+[16:26:31]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:26:51]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:26:51] [27/49] R4 pos=2 | C (latest-314) | nb_raycast (G2)
+[16:26:54]   -> OK 0.6352s | chk=956166055.6714256 | T=81.0->85.0C
+[16:26:54]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[16:26:59]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:26:59] [28/49] R4 pos=3 | B (stock-311) | nb_raycast (G2)
+[16:27:03]   -> OK 0.8339s | chk=956166055.6714256 | T=81.0->89.0C
+[16:27:03]   cooldown [hal]: inicio T=89.0 C (meta <55.0 C o max 45 s)
+[16:27:13]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:27:13] Checkpoint guardado tras ronda 4/7 en /home/rixuko/v2-campaign/resultados
+[16:27:13] --- Ronda 5/7 | orden G1/G3=['D', 'C', 'B', 'A'] | orden G2=['C', 'B', 'A'] ---
+[16:27:13] [29/49] R5 pos=1 | D (nogil-314t) | np_matmul (G3)
+[16:27:18]   -> OK 1.7108s | chk=54014313191.82995 | T=70.0->88.0C
+[16:27:18]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:27:38]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:27:38] [30/49] R5 pos=2 | C (latest-314) | np_matmul (G3)
+[16:27:43]   -> OK 1.6859s | chk=54014313191.82995 | T=69.0->86.0C
+[16:27:43]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:27:58]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:27:58] [31/49] R5 pos=3 | B (stock-311) | np_matmul (G3)
+[16:28:03]   -> OK 1.7069s | chk=54014313191.82995 | T=70.0->88.0C
+[16:28:03]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:28:28]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:28:28] [32/49] R5 pos=4 | A (intel-python) | np_matmul (G3)
+[16:28:33]   -> OK 1.4892s | chk=54014313191.82995 | T=70.0->83.0C
+[16:28:33]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:28:53]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:28:53] [33/49] R5 pos=1 | C (latest-314) | nb_raycast (G2)
+[16:28:56]   -> OK 0.6431s | chk=956166055.6714256 | T=80.0->82.0C
+[16:28:56]   cooldown [hal]: inicio T=82.0 C (meta <55.0 C o max 45 s)
+[16:29:21]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:29:21] [34/49] R5 pos=2 | B (stock-311) | nb_raycast (G2)
+[16:29:25]   -> OK 0.8262s | chk=956166055.6714256 | T=83.0->83.0C
+[16:29:25]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:29:35]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:29:35] [35/49] R5 pos=3 | A (intel-python) | nb_raycast (G2)
+[16:29:39]   -> OK 0.8269s | chk=956166055.6714256 | T=76.0->84.0C
+[16:29:39]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:29:44]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:29:44] Checkpoint guardado tras ronda 5/7 en /home/rixuko/v2-campaign/resultados
+[16:29:44] --- Ronda 6/7 | orden G1/G3=['B', 'D', 'A', 'C'] | orden G2=['B', 'A', 'C'] ---
+[16:29:44] [36/49] R6 pos=1 | B (stock-311) | np_matmul (G3)
+[16:29:49]   -> OK 1.6898s | chk=54014313191.82995 | T=71.0->86.0C
+[16:29:49]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:30:24]   cooldown [hal]: listo (35.0s, T=54.0 C < 55.0 C)
+[16:30:24] [37/49] R6 pos=2 | D (nogil-314t) | np_matmul (G3)
+[16:30:29]   -> OK 1.6869s | chk=54014313191.82995 | T=72.0->86.0C
+[16:30:29]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:30:49]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:30:49] [38/49] R6 pos=3 | A (intel-python) | np_matmul (G3)
+[16:30:54]   -> OK 1.4793s | chk=54014313191.82995 | T=74.0->83.0C
+[16:30:54]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:31:14]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:31:14] [39/49] R6 pos=4 | C (latest-314) | np_matmul (G3)
+[16:31:19]   -> OK 1.6906s | chk=54014313191.82995 | T=76.0->90.0C
+[16:31:19]   cooldown [hal]: inicio T=90.0 C (meta <55.0 C o max 45 s)
+[16:31:49]   cooldown [hal]: listo (30.0s, T=54.0 C < 55.0 C)
+[16:31:49] [40/49] R6 pos=1 | B (stock-311) | nb_raycast (G2)
+[16:31:53]   -> OK 0.8253s | chk=956166055.6714256 | T=82.0->85.0C
+[16:31:53]   cooldown [hal]: inicio T=85.0 C (meta <55.0 C o max 45 s)
+[16:32:08]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:32:08] [41/49] R6 pos=2 | A (intel-python) | nb_raycast (G2)
+[16:32:11]   -> OK 0.8267s | chk=956166055.6714256 | T=75.0->83.0C
+[16:32:11]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:32:21]   cooldown [hal]: listo (10.0s, T=54.0 C < 55.0 C)
+[16:32:21] [42/49] R6 pos=3 | C (latest-314) | nb_raycast (G2)
+[16:32:25]   -> OK 0.6328s | chk=956166055.6714256 | T=87.0->84.0C
+[16:32:25]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:32:55]   cooldown [hal]: listo (30.0s, T=53.0 C < 55.0 C)
+[16:32:55] Checkpoint guardado tras ronda 6/7 en /home/rixuko/v2-campaign/resultados
+[16:32:55] --- Ronda 7/7 | orden G1/G3=['B', 'A', 'C', 'D'] | orden G2=['C', 'A', 'B'] ---
+[16:32:55] [43/49] R7 pos=1 | B (stock-311) | np_matmul (G3)
+[16:33:00]   -> OK 1.6832s | chk=54014313191.82995 | T=71.0->86.0C
+[16:33:00]   cooldown [hal]: inicio T=86.0 C (meta <55.0 C o max 45 s)
+[16:33:20]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:33:20] [44/49] R7 pos=2 | A (intel-python) | np_matmul (G3)
+[16:33:25]   -> OK 1.4781s | chk=54014313191.82995 | T=75.0->83.0C
+[16:33:25]   cooldown [hal]: inicio T=83.0 C (meta <55.0 C o max 45 s)
+[16:33:45]   cooldown [hal]: listo (20.0s, T=54.0 C < 55.0 C)
+[16:33:45] [45/49] R7 pos=3 | C (latest-314) | np_matmul (G3)
+[16:33:50]   -> OK 1.6815s | chk=54014313191.82995 | T=72.0->88.0C
+[16:33:50]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:34:15]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:34:15] [46/49] R7 pos=4 | D (nogil-314t) | np_matmul (G3)
+[16:34:20]   -> OK 1.6964s | chk=54014313191.82995 | T=70.0->88.0C
+[16:34:20]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:34:45]   cooldown [hal]: listo (25.0s, T=54.0 C < 55.0 C)
+[16:34:45] [47/49] R7 pos=1 | C (latest-314) | nb_raycast (G2)
+[16:34:48]   -> OK 0.6354s | chk=956166055.6714256 | T=81.0->88.0C
+[16:34:48]   cooldown [hal]: inicio T=88.0 C (meta <55.0 C o max 45 s)
+[16:35:03]   cooldown [hal]: listo (15.0s, T=54.0 C < 55.0 C)
+[16:35:03] [48/49] R7 pos=2 | A (intel-python) | nb_raycast (G2)
+[16:35:07]   -> OK 0.8249s | chk=956166055.6714256 | T=75.0->84.0C
+[16:35:07]   cooldown [hal]: inicio T=84.0 C (meta <55.0 C o max 45 s)
+[16:35:12]   cooldown [hal]: listo (5.0s, T=54.0 C < 55.0 C)
+[16:35:12] [49/49] R7 pos=3 | B (stock-311) | nb_raycast (G2)
+[16:35:16]   -> OK 0.8274s | chk=956166055.6714256 | T=81.0->86.0C
+[16:35:16] Checkpoint guardado tras ronda 7/7 en /home/rixuko/v2-campaign/resultados
+[16:35:16] Resultado final [A/ootb]: /home/rixuko/v2-campaign/resultados/v2-hal-A-ootb.json
+[16:35:16] Resultado final [B/ootb]: /home/rixuko/v2-campaign/resultados/v2-hal-B-ootb.json
+[16:35:16] Resultado final [C/ootb]: /home/rixuko/v2-campaign/resultados/v2-hal-C-ootb.json
+[16:35:16] Resultado final [D/ootb]: /home/rixuko/v2-campaign/resultados/v2-hal-D-ootb.json
+[16:35:16] === Fin run_v2.py | exitosos/skipped=49 | fallidos=0 ===
+=== PASADA OOTB exit=0 2026-11-29T22:35:16Z ===
+=== CAMPANA V2 HAL fin 2026-11-29T22:35:16Z ===
