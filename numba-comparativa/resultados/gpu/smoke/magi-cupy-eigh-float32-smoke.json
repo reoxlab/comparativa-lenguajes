@@ -1,0 +1,62 @@
+{
+  "machine": "magi",
+  "bench": "eigh",
+  "variant": "cupy",
+  "dtype": "float32",
+  "size": {
+    "A": [
+      1000,
+      1000
+    ]
+  },
+  "reps": 2,
+  "smoke": true,
+  "seed": 12345,
+  "times_s": {
+    "t_h2d": [
+      0.0008338139741681516,
+      0.0009730180026963353
+    ],
+    "t_compute": [
+      0.026042240142822266,
+      0.02618297576904297
+    ],
+    "t_d2h": [
+      0.002696873969398439,
+      0.002409205015283078
+    ],
+    "t_e2e": [
+      0.02958637196570635,
+      0.02958063397090882
+    ]
+  },
+  "medians_s": {
+    "t_h2d": 0.0009034159884322435,
+    "t_compute": 0.026112607955932617,
+    "t_d2h": 0.0025530394923407584,
+    "t_e2e": 0.029583502968307585
+  },
+  "warmup_s": 0.1672475790255703,
+  "checksums": {
+    "eig_l2": 540.2874511211924,
+    "eig_min": -12.770825386047363,
+    "eig_max": 500.3265075683594,
+    "orthogonality": 1.8682970411861644e-06
+  },
+  "versions": {
+    "cupy": "14.2.0",
+    "device": "NVIDIA GeForce GTX 1070",
+    "device_count": 1
+  },
+  "extra": {
+    "cublas_math_mode": 0
+  },
+  "telemetry": {
+    "pre": "NVIDIA GeForce GTX 1070, 43, 1860 MHz, 4006 MHz, 209 MiB",
+    "post": "NVIDIA GeForce GTX 1070, 46, 1860 MHz, 3802 MHz, 343 MiB"
+  },
+  "governor": "performance",
+  "tf32": "off",
+  "xla_preallocate": "false",
+  "timestamp_utc": "2026-11-30T01:44:23Z"
+}
