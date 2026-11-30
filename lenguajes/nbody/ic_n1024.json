@@ -1,0 +1,10 @@
+{
+  "seed": 12345,
+  "G": 1.0,
+  "eps": 0.01,
+  "N": 1024,
+  "U_initial": -0.5957143283449647,
+  "K_initial": 0.29785716417248237,
+  "virial_ratio": 1.0,
+  "recipe": "uniform sphere r<=1 (rejection), gaussian velocities, barycentre centred, net momentum removed, rescaled to 2K/|U|=1"
+}
