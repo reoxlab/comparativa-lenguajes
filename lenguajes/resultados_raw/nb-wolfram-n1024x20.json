@@ -1,0 +1,16 @@
+{
+	"language":"Wolfram",
+	"N":1024,
+	"steps":20,
+	"dt":1.0e-3,
+	"eps":1.0e-2,
+	"reps":1,
+	"times_s":[
+		0.917284
+	],
+	"E_initial":-0.2978571641724822,
+	"E_final":-0.2978572339853178,
+	"rel_drift":2.343836040255381e-7,
+	"closure_err":null,
+	"checksum":-0.2978572339852942
+}
