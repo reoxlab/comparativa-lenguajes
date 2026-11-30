@@ -1,0 +1,1 @@
+{"language": "Cython", "lambda": 3.6, "N": 200, "tol": 1e-10, "maxit": 50, "reps": 1, "times_s": [0.000154789], "iterations": 49, "residual": null, "converged": false, "umax": null, "checksum": null, "max_abs_err": null, "umax_exact": null}
